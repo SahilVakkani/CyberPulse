@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T06:47:02Z",
+ "generated_at": "2026-11-28T15:59:33Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "malware"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,33 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T06:46:59Z",
+   "published": "2026-11-28T15:59:29Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "2607e0272e790e8e",
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "published": "2026-11-28T15:32:49Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "ed56aac972a34714",
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss…",
+   "published": "2026-11-28T08:08:11Z",
+   "tags": [
+    "cloud-identity"
    ]
   },
   {
@@ -7172,116 +7196,6 @@
    "published": "2026-11-14T17:02:39Z",
    "tags": [
     "general"
-   ]
-  },
-  {
-   "id": "cebf5210eaf1ead0",
-   "title": "Ruohang Feng: PostgreSQL Just Patched 52 CVEs in a Single Minor Release",
-   "link": "https://www.reddit.com/r/netsec/comments/1xw5ldq/ruohang_feng_postgresql_just_patched_52_cves_in_a/",
-   "source": "Reddit r/netsec",
-   "type": "community",
-   "summary": "submitted by /u/macroKnoll37 [link] [comments]",
-   "published": "2026-11-14T15:48:48Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e253199b5be00456",
-   "title": "US disrupts North Korean campaign behind $400 million crypto theft",
-   "link": "https://www.bleepingcomputer.com/news/security/us-disrupts-north-korean-campaign-behind-400-million-crypto-theft/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The U.S. government has disrupted a North Korean social engineering campaign called 'FaceStealer', responsible for stealing more than $400 million in cryptocurrency. [...]",
-   "published": "2026-11-14T15:15:49Z",
-   "tags": [
-    "malware",
-    "phishing"
-   ]
-  },
-  {
-   "id": "3772cdf174b05671",
-   "title": "Is AI Making Us Worse at Cybersecurity?",
-   "link": "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Overreliance on AI could erode the creativity, clear communication, and critical thinking security teams need when there’s no playbook. The post Is AI Making Us Worse at Cybersecurity? appeared first on SecurityWeek .",
-   "published": "2026-11-14T14:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b58e8e6c37edfa61",
-   "title": "Attackers Exploit UnrealIRCd Flaw That Enables Server-Level Command Injection",
-   "link": "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added a high-severity security flaw impacting UnrealIRCd, an open-source Internet Relay Chat (IRC) server, to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.…",
-   "published": "2026-11-14T12:38:35Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f694138aff43c168",
-   "title": "Apple Reveals How Secure Exclaves Shield Camera and Microphone Data",
-   "link": "https://www.securityweek.com/apple-reveals-how-secure-exclaves-shield-camera-and-microphone-data/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The tech giant has detailed the architecture designed to isolate ambient sensor data from the main OS on HomeView and new iPhones. The post Apple Reveals How Secure Exclaves Shield Camera and Microphone Data appeared first on SecurityWeek .",
-   "published": "2026-11-14T11:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "bf602b395233a12c",
-   "title": "WFX Phantom: The GitHub Actions Secret Stealer That Deletes Its Tracks",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xvy2c2/wfx_phantom_the_github_actions_secret_stealer/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-14T09:14:40Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "dd6e665a22f7d17d",
-   "title": "CTO at NCSC Summary: week ending November 15th",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xvy1fx/cto_at_ncsc_summary_week_ending_november_15th/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-14T09:13:01Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "9cdb1de4d4867300",
-   "title": "No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update",
-   "link": "https://www.securityweek.com/no-signs-of-hacking-in-faa-ground-stop-as-fbi-reportedly-probes-software-update/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Officials say there is no evidence of a cyberattack behind the nationwide FAA outage, which may have been caused by a software update. The post No Signs of Hacking in FAA Ground Stop as FBI Reportedly Probes Software Update appeared first on SecurityWeek .",
-   "published": "2026-11-14T08:40:22Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3a009a85a8399a0e",
-   "title": "How to Evaluate AI Agent Cybersecurity Capabilities",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xvvtz1/how_to_evaluate_ai_agent_cybersecurity/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/radkawar [link] [comments]",
-   "published": "2026-11-14T06:56:55Z",
-   "tags": [
-    "threat-hunting"
    ]
   }
  ],

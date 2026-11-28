@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T15:59:33Z",
+ "generated_at": "2026-11-28T22:27:40Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "malware"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,21 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-28T15:59:29Z",
+   "published": "2026-11-28T22:27:36Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "259243c742ec04c6",
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "published": "2026-11-28T17:45:59Z",
+   "tags": [
+    "threat-actors"
    ]
   },
   {
@@ -1055,6 +1067,18 @@
    ]
   },
   {
+   "id": "7968afa19ba35d1b",
+   "title": "AI Is Exposing Problems Security Has Lived With for Years",
+   "link": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "published": "2026-11-25T14:06:06Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
    "id": "7c0a3009349718ce",
    "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
@@ -1416,6 +1440,18 @@
    "published": "2026-11-25T00:00:00Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "cd4d25c27a801ea8",
+   "title": "What Chasing the Holy Grail of Hacking Was Like",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
+   "published": "2026-11-24T23:30:19Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -7161,42 +7197,6 @@
    "tags": [
     "threat-hunting"
    ]
-  },
-  {
-   "id": "f316d41a09fed9d0",
-   "title": "Meta Fined $887 Million in Italy Over Android Gallery Photos and Videos on Facebook",
-   "link": "https://www.securityweek.com/meta-fined-887-million-in-italy-over-android-gallery-photos-and-videos-on-facebook/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The directive protects smartphones as part of a person’s private sphere and requires “free and informed consent” for such access, the authority said. The post Meta Fined $887 Million in Italy Over Android Gallery Photos and Videos on Facebook appeared first on SecurityWeek .",
-   "published": "2026-11-14T19:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "403e4bdfaeb6831b",
-   "title": "Cursor confirms security breach led to malicious Claude Code extension",
-   "link": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-   "published": "2026-11-14T17:27:25Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "10621b32b80dd191",
-   "title": "Upcoming Speaking Engagements",
-   "link": "https://www.schneier.com/blog/archives/2026/11/upcoming-speaking-engagements-62.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at the Catalyst Summit in Brampton, Ontario, Canada, on Wednesday, November 18, 2026. I’m speaking at QT Qonference 2026 in Toronto, Ontario, Canada, on Thursday, November 19, 2026. The list is…",
-   "published": "2026-11-14T17:02:39Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -7371,7 +7371,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 41
+   "count": 43
   },
   {
    "name": "The Record",

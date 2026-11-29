@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:11:44Z",
+ "generated_at": "2026-11-29T12:23:50Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "malware"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,57 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T03:11:39Z",
+   "published": "2026-11-29T12:23:47Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "c7cbc2a21f73753c",
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33544",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here.",
+   "published": "2026-11-29T09:24:12Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "420db5dbddf40365",
+   "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33542",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "YARA-X&#;x26;#;39;s 1.24.0 release brings 8 improvements and 15 bugfixes.",
+   "published": "2026-11-29T09:23:32Z",
+   "tags": [
+    "threat-hunting"
+   ]
+  },
+  {
+   "id": "f7561e1d6c4e36d7",
+   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "link": "https://isc.sans.edu/diary/rss/33540",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs.",
+   "published": "2026-11-29T09:21:14Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "8ca8ad8d11133602",
+   "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+   "link": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The incident is under investigation with the White House’s National Security Council and Homeland Security Council. The post Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted appeared first on SecurityWeek .",
+   "published": "2026-11-29T08:30:58Z",
+   "tags": [
+    "cloud-identity"
    ]
   },
   {
@@ -6863,339 +6911,6 @@
    "published": "2026-11-15T12:51:33Z",
    "tags": [
     "general"
-   ]
-  },
-  {
-   "id": "a314255af5a6e093",
-   "title": "GhostShares 2: Grok Apps Exposed xAI’s Business Secrets and People’s Private Data",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwttpd/ghostshares_2_grok_apps_exposed_xais_business/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T12:03:04Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "92a6fcfc8cf396aa",
-   "title": "When Everything Becomes Open-Source",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwtqm8/when_everything_becomes_opensource/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T11:59:13Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "061d9a9a4913f620",
-   "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwtoer/artex_and_beyond_aienabled_penetration_testing/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T11:55:36Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "3806f6b9d9aa233d",
-   "title": "Adapting to AI penetration testing orchestrators: The Modern Security Model",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwtnp5/adapting_to_ai_penetration_testing_orchestrators/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T11:54:23Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "178358d6982033df",
-   "title": "An update on our recent security incident · Cursor",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwtm6h/an_update_on_our_recent_security_incident_cursor/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T11:51:51Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "04c1c102f5a737e8",
-   "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
-   "link": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post. The Garante, Italy's data protection authority, found that the feature was enabled by default and that the app…",
-   "published": "2026-11-15T11:27:31Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2393b6dba995f2dd",
-   "title": "WILKINS and his co-conspirators embedded malware into several video games, which were in turn downloaded by thousands of individuals.",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwruhn/wilkins_and_his_coconspirators_embedded_malware/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T10:02:59Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "960f41318ea903dd",
-   "title": "Cursor Says Stolen Fireworks AI Key Led to Trojanized Claude Code Extension Incident",
-   "link": "https://thehackernews.com/2026/11/stolen-fireworks-ai-key-led-to-cursor.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The compromise of Anthropic's official Claude Code extension on Cursor's extension marketplace was the result of the theft of an access key that was exposed in the wake of a breach targeting Fireworks AI. \"An attacker obtained an access key we had issued to Fireworks,\" Cursor…",
-   "published": "2026-11-15T08:22:04Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "3a7ddbe9323cdc10",
-   "title": "BinQL: a CodeQL extension for binary formats",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwpcbh/binql_a_codeql_extension_for_binary_formats/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T07:24:01Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "2ca7d291f624646f",
-   "title": "APEC hacked: Was it China or is it a false-flag ?",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwou6j/apec_hacked_was_it_china_or_is_it_a_falseflag/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:53:38Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "9e2c154fa5a94c36",
-   "title": "SignDrop: Windows Common Log FileSystem Authentication 0day Local Privilege Escalation Vulnerability",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoobf/signdrop_windows_common_log_filesystem/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:43:46Z",
-   "tags": [
-    "threat-hunting",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e763d601afd1acef",
-   "title": "Implementation of the assembly loader in .NET Framework v4 can be abused to load a file from a flat memory buffer resulting in bypass of WDAC policy and code injection into a Protected Process Light…",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwonva/implementation_of_the_assembly_loader_in_net/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:43:03Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "3170c8bfac1ef498",
-   "title": "🔎 𝗞𝗤𝗟 𝗼𝗳 𝘁𝗵𝗲 𝗪𝗲𝗲𝗸 | 𝗛𝘂𝗻𝘁𝗶𝗻𝗴 𝗳𝗼𝗿 𝗦𝘂𝘀𝗽𝗶𝗰𝗶𝗼𝘂𝘀 𝗖𝗹𝗶𝗲𝗻𝘁 𝗦𝗲𝗰𝗿𝗲𝘁 𝗔𝘂𝘁𝗵𝗲𝗻𝘁𝗶𝗰𝗮𝘁𝗶𝗼𝗻 𝗔𝘁𝘁𝗲𝗺𝗽𝘁𝘀",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoj2x/𝗞𝗤𝗟_𝗼𝗳_𝘁𝗵𝗲_𝗪𝗲𝗲𝗸_𝗛𝘂𝗻𝘁𝗶𝗻𝗴_𝗳𝗼𝗿_𝗦𝘂𝘀𝗽𝗶𝗰𝗶𝗼𝘂𝘀_𝗖𝗹𝗶𝗲𝗻𝘁/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:34:57Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "b99086d01ddf69bd",
-   "title": "Fake Google Meet Updates, Abused RMM Tools, the AgtaBackup RAT Ecosystem & Campaign",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoima/fake_google_meet_updates_abused_rmm_tools_the/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:34:13Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "c0898f291ddafd87",
-   "title": "From Job Offer to Ring 0: Lazarus, CVE-2026-68820 and FudModule 3.1",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoi9n/from_job_offer_to_ring_0_lazarus_cve202668820_and/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:33:36Z",
-   "tags": [
-    "threat-hunting",
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "964660b2fffc9ae8",
-   "title": "NTLM signing security improvements in Windows",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwohhv/ntlm_signing_security_improvements_in_windows/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:32:17Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "d986709a00c66dd4",
-   "title": "Tendril: C# & Beacon Object File Based Persistence Tool",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwog9e/tendril_c_beacon_object_file_based_persistence/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:30:15Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "67d62b2a7cc547dd",
-   "title": "s1l3nc3r: MDE (EDR) for Linux Silencer",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwofob/s1l3nc3r_mde_edr_for_linux_silencer/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:29:15Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "d5d43f34f7a25fea",
-   "title": "idasignwriter: IDA Pro Plugin for pattern creation",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoecq/idasignwriter_ida_pro_plugin_for_pattern_creation/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:27:02Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "fd74fc29e527de17",
-   "title": "nukerat: A post exploitation framework / C2 for advanced Red Team operations",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwod4k/nukerat_a_post_exploitation_framework_c2_for/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:24:59Z",
-   "tags": [
-    "threat-hunting",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "b4f08ad9056e44d2",
-   "title": "Mi Scusi, My SCSI: Abusing iSCSI Target Server",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwocpz/mi_scusi_my_scsi_abusing_iscsi_target_server/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:24:19Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "cc4b7d359914c4f9",
-   "title": "North Korea is minting meme coins to launder the Binance hack",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoc40/north_korea_is_minting_meme_coins_to_launder_the/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:23:19Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "08ab7b16f3b5245a",
-   "title": "Proof of concept for Admin to SYSTEM on Windows via HTTP.sys NTLM token capture.",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwob8t/proof_of_concept_for_admin_to_system_on_windows/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:21:55Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "62b6e4017994eefc",
-   "title": "If you download something from a dotless website in Windows, you will NOT get a MotW. And as such, everything from the site is trusted as if it were a local file.",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwoaqo/if_you_download_something_from_a_dotless_website/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:21:06Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "514df339e6f89437",
-   "title": "Hunting Lazarus Part X: DEV#POPPER Returns, Stealing Browser Credentials (Technical Record)",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwo95y/hunting_lazarus_part_x_devpopper_returns_stealing/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:18:39Z",
-   "tags": [
-    "threat-hunting",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "6f3163683d561b80",
-   "title": "North Korean Hackers Use Secretly Recorded Webcam Library of900+ Tech Workers in $400M “FaceStealer” Crypto Theft Scheme",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwo8eh/north_korean_hackers_use_secretly_recorded_webcam/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:17:23Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "04ed60ebf0733bb8",
-   "title": "Joint Advisory on the Use of Frontier AI Models for Code Review",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xwo5tl/joint_advisory_on_the_use_of_frontier_ai_models/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-15T06:13:25Z",
-   "tags": [
-    "threat-hunting"
    ]
   }
  ],

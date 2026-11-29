@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:23:50Z",
+ "generated_at": "2026-11-29T20:48:03Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "malware"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,31 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-29T12:23:47Z",
+   "published": "2026-11-29T20:47:58Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "00939d404edad11c",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
+   "published": "2026-11-29T15:16:42Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "efd756497fadcc75",
+   "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+   "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
+   "published": "2026-11-29T14:20:29Z",
    "tags": [
     "general"
    ]
@@ -6836,79 +6860,6 @@
    "type": "community",
    "summary": "submitted by /u/coldBlock73 [link] [comments]",
    "published": "2026-11-15T20:50:37Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2c03608b01c679a9",
-   "title": "Top Command and Control Tools of 2026",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xx600n/top_command_and_control_tools_of_2026/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/____none____ [link] [comments]",
-   "published": "2026-11-15T20:34:30Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "4201db3ac6828cb2",
-   "title": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The FBI is warning that hackers are using an AI-powered penetration testing framework called ARTEX to automate cyberattacks against organizations worldwide, including a recent ConnectWise supply-chain breach that compromised Microsoft 365 customer environments. [...]",
-   "published": "2026-11-15T18:29:53Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "989c0561410e90b3",
-   "title": "YARA-X 1.23.0 Release, (Sun, Nov 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33496",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "YARA-X&#;x26;#;39;s 1.23.0 release brings 4 improvements and 16 bugfixes.",
-   "published": "2026-11-15T18:17:27Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "dbff9ca7e21deb04",
-   "title": "Sharing ARTEX detection signature pack - from IOC w/playbook process",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xx24yn/sharing_artex_detection_signature_pack_from_ioc/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/mmd0xFF [link] [comments]",
-   "published": "2026-11-15T18:00:54Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "bbb8a67270856461",
-   "title": "TSMC employee data breach linked to cloud provider",
-   "link": "https://www.bleepingcomputer.com/news/security/tsmc-employee-data-breach-linked-to-cloud-provider/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) confirmed that personal employee data has been leaked online after a threat actor put 6.9GB of information allegedly stolen from the company up for auction. [...]",
-   "published": "2026-11-15T15:23:48Z",
-   "tags": [
-    "cloud-identity",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "c8b26857299e57fb",
-   "title": "Pentagon Renames CDAO ‘Super Intelligence Office’",
-   "link": "https://www.securityweek.com/pentagon-renames-cdao-super-intelligence-office/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The move follows President Trump’s order to replace “artificial intelligence” with “super intelligence” in executive branch communications. The post Pentagon Renames CDAO ‘Super Intelligence Office’ appeared first on SecurityWeek .",
-   "published": "2026-11-15T12:51:33Z",
    "tags": [
     "general"
    ]

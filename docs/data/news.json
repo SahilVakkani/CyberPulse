@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:30:32Z",
+ "generated_at": "2026-11-30T13:04:12Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "malware"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,178 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-11-30T02:30:27Z",
+   "published": "2026-11-30T13:04:06Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "e8786a8927fc2dd3",
+   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
+   "published": "2026-11-30T12:39:54Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "538c30b3c88e9967",
+   "title": "Hackers trigger password resets in College Board breach",
+   "link": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "College Board suspects hackers used AI tools to gain access to its account registration and financial aid systems.",
+   "published": "2026-11-30T12:16:32Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "f4a18e057393d37e",
+   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform…",
+   "published": "2026-11-30T12:04:14Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "b9185c6623af1243",
+   "title": "Reclaiming AI for the Public Good",
+   "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it…",
+   "published": "2026-11-30T12:03:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ca4672140bbbae46",
+   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+   "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
+   "published": "2026-11-30T12:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8447ac01055b9cd8",
+   "title": "Com group leader gets 14.5 years for blackmailing young girls",
+   "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "published": "2026-11-30T11:24:10Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "1a7aa26c3e9193a4",
+   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained…",
+   "published": "2026-11-30T10:43:14Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "a16c980f95350e8f",
+   "title": "RuneScape dev discloses breach, warns players to change passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+   "published": "2026-11-30T10:10:14Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4fbf34829f3683df",
+   "title": "Boston Scientific Data Breach Exposes 177,000 People",
+   "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
+   "published": "2026-11-30T10:02:45Z",
+   "tags": [
+    "phishing"
+   ]
+  },
+  {
+   "id": "5d885b0f565e29e0",
+   "title": "easyDNS data breach exposes customer personal info, AWS keys",
+   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "published": "2026-11-30T08:53:56Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "53c93a9854fb470c",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK…",
+   "published": "2026-11-30T08:51:11Z",
+   "tags": [
+    "malware",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "9413ce11cce457bd",
+   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
+   "published": "2026-11-30T08:22:53Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "93e8cb33f729ed51",
+   "title": "A week in security (November 23 – November 29)",
+   "link": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "A list of topics we covered in the week of November 23 to November 29 of 2026",
+   "published": "2026-11-30T08:01:00Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "3d5994da4325ada8",
+   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286,…",
+   "published": "2026-11-30T05:46:07Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -6534,347 +6703,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "a1dd8f56b81d84a7",
-   "title": "Microsoft: Windows Server 2016 reaches end of support in 60 days",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-60-days/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has reminded customers again that Windows Server 2016 will stop receiving security updates after it reaches the end of support in two months. [...]",
-   "published": "2026-11-16T12:53:18Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "75f4117ff7753014",
-   "title": "How to prepare your digital accounts for after your death",
-   "link": "https://www.malwarebytes.com/blog/how-to/2026/11/how-to-prepare-your-digital-accounts-for-after-your-death",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Make it easier for loved ones to manage your online accounts, preserve important files, and follow your wishes.",
-   "published": "2026-11-16T12:52:51Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "79abf73e84bb561b",
-   "title": "Telegram Widgets Hit by RCE Demos, Malware Warning Days After Launch",
-   "link": "https://www.securityweek.com/telegram-widgets-hit-by-rce-demos-malware-warning-days-after-launch/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Kaspersky suspects exploitation of Telegram’s new widgets to deliver WebRAT, as researchers demo RCE and Pavel Durov disputes the claims. The post Telegram Widgets Hit by RCE Demos, Malware Warning Days After Launch appeared first on SecurityWeek .",
-   "published": "2026-11-16T12:48:03Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "119c79e2a8170634",
-   "title": "Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login",
-   "link": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Six flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over a controller without logging in, Dutch security consultancy Midnight Blue said earlier this week. No patch is available, and the researchers say the newest firmware, version 5.4.0,…",
-   "published": "2026-11-16T12:34:21Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8c37ef3c2776f4da",
-   "title": "Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware",
-   "link": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines. \"On launch, the NSIS-based installer executable dropped a file named '7z.dll' into a temporary directory and ran it through…",
-   "published": "2026-11-16T12:33:18Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "85e7b1ab4fdf2798",
-   "title": "How to prepare your data for your death (Lock and Code S07E23)",
-   "link": "https://www.malwarebytes.com/blog/podcast/2026/11/how-to-prepare-your-data-for-your-death-lock-and-code-s07e23",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "This week on the Lock and Code podcast, we speak with Jed Brubaker about how people can organize and prepare their data before they die.",
-   "published": "2026-11-16T12:20:44Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "78086d8dacc99ca4",
-   "title": "Usable Security at Luxury Hotels",
-   "link": "https://www.schneier.com/blog/archives/2026/11/usable-security-at-luxury-hotels.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "Interesting case study from luxury hotels. Attackers used a fake booking request to gain access to a reservations inbox, where they copied genuine refund requests and got fraudulent ones approved. This is a good illustration why “just don’t click on links” is bad advice. It…",
-   "published": "2026-11-16T12:04:42Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7a50b6f63907df2f",
-   "title": "Australian retail giant Coles investigates cybersecurity incident",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-retail-giant-coles-investigates-cybersecurity-incident/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Coles Group Limited, Australia's second-largest retailer, is investigating what it described as a \"cyber security incident\" that has not impacted the company's stores. [...]",
-   "published": "2026-11-16T11:18:09Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f67825a82ae87958",
-   "title": "Recent UnrealIRCd Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Tracked as CVE-2026-114713, the high-severity flaw allows attackers to execute commands with server/IRCOp privileges. The post Recent UnrealIRCd Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "published": "2026-11-16T11:15:48Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "2b1b80c8b882e016",
-   "title": "Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers",
-   "link": "https://www.securityweek.com/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Vulncheck disclosed 14 vulnerabilities affecting Copeland XWEB EVO controllers, including two that threat actors quickly targeted. The post Hackers Probe Newly Disclosed Flaws in Copeland Refrigeration Controllers appeared first on SecurityWeek .",
-   "published": "2026-11-16T11:05:42Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "9d8b7182f62bc88b",
-   "title": "Uber Data Breach Impacts 150,000 People",
-   "link": "https://www.securityweek.com/uber-data-breach-impacts-150000-people/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Hackers compromised a third-party services provider and stole names, addresses, and driver’s license numbers. The post Uber Data Breach Impacts 150,000 People appeared first on SecurityWeek .",
-   "published": "2026-11-16T11:02:48Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b9812e4ced013f91",
-   "title": "Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/anthropics-claude-fable-52-blocks-fewer-security-tasks-while-mythos-gets-better-at-finding-bugs/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Anthropic recently rolled out Claude Mythos 5.2 to selected partners and Fable 5.2 to regular users, with improvements to coding and reasoning. But we also noticed some interesting cybersecurity changes. [...]",
-   "published": "2026-11-16T11:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3b1ebac31945534a",
-   "title": "Is it safe to upload my passport or ID online?",
-   "link": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "Sometimes we have no choice but to share some of our most sensitive identification documents and biometrics with third-party services. Here’s how to minimize the risk.",
-   "published": "2026-11-16T09:55:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f0b3319bef6277d6",
-   "title": "SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity",
-   "link": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A financially motivated threat activity cluster tracked as REF3364 has been attributed to a Linux-focused cryptocurrency mining operation that tampers with the readings used to detect high GPU workloads. Central to the intrusion is a toolkit called SANSAR, a Rust-based…",
-   "published": "2026-11-16T09:32:57Z",
-   "tags": [
-    "malware",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "7d4f6584a3c99034",
-   "title": "New NoisyTCP vulnerability lets attackers crash Linux servers",
-   "link": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "An 11-year-old Linux kernel vulnerability, dubbed NoisyTCP, affects almost all Linux distributions and lets attackers crash systems running Nginx, Apache, and SSH servers with default configurations. [...]",
-   "published": "2026-11-16T09:30:04Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "aaca3d274aab1044",
-   "title": "Tor Updates DoS Defenses Again as Relay Attacks Continue",
-   "link": "https://www.securityweek.com/tor-updates-dos-defenses-again-as-relay-attacks-continue/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Tor 0.4.9.17 patches several security issues, including one related to how built-in DoS protections deal with IPv6. The post Tor Updates DoS Defenses Again as Relay Attacks Continue appeared first on SecurityWeek .",
-   "published": "2026-11-16T08:55:32Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "a60b8a453d05816c",
-   "title": "Microsoft pushes Windows emergency updates to fix activation failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-new-windows-emergency-updates-fix-activation-licensing-failures/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has released emergency out-of-band updates to fix Windows activation and licensing failures caused by this month's security updates. [...]",
-   "published": "2026-11-16T08:26:52Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "47ca43e224a0c950",
-   "title": "Microsoft Rules Out Cyberattack in Outage, Warns of Phishing Campaign",
-   "link": "https://www.securityweek.com/microsoft-rules-out-cyberattack-in-outage-warns-of-phishing-campaign/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Phishing emails posing as Microsoft 365 service notices referenced the real outage incident and threatened to delete held messages. The post Microsoft Rules Out Cyberattack in Outage, Warns of Phishing Campaign appeared first on SecurityWeek .",
-   "published": "2026-11-16T08:15:12Z",
-   "tags": [
-    "phishing"
-   ]
-  },
-  {
-   "id": "0c129e9a6874ad13",
-   "title": "A week in security (November 9 – November 15)",
-   "link": "https://www.malwarebytes.com/blog/uncategorized/2026/11/a-week-in-security-november-9-november-15-2",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "A list of topics we covered in the week of November 9 to November 15 of 2026",
-   "published": "2026-11-16T08:01:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "95146185bd4f9571",
-   "title": "Ahead of the Threat Podcast: Season 3, Episode 2 – Stan Duijf and Paul Foster",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xxjhe0/ahead_of_the_threat_podcast_season_3_episode_2/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-16T07:44:46Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "710937bcc980018a",
-   "title": "CrowdStrike to Acquire Fiddler to Deliver Falcon Observe for AI Agent Observability",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-to-acquire-fiddler/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-11-16T07:42:57Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3d108817ca566bf2",
-   "title": "Five Years Chasing Gootloader – ⌛☃❀✵Gootloader Details ✵❀☃⌛",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xxjg41/five_years_chasing_gootloader_gootloader_details/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-16T07:42:21Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "f159cf23a7b20d4c",
-   "title": "Amazon Uncovers AI Agent Campaign Targeting LiteLLM, Dify, and Other Apps for API Keys",
-   "link": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers' AI agents have been hunting for weak spots in internet-exposed AI apps such as LiteLLM, One API, and Dify to steal the AI provider keys stored inside, according to the agents' own records. The records, which Amazon's threat intelligence team captured with decoy…",
-   "published": "2026-11-16T07:34:21Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "eb9de4818ae16063",
-   "title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
-   "link": "https://securelist.com/retadup-delivers-coffeeloader/121908/",
-   "source": "Securelist (Kaspersky)",
-   "type": "vendor-research",
-   "summary": "A new version of CoffeeLoader is spreading through Retadup, an old USB worm whose infrastructure was seized by law enforcement back in 2019.",
-   "published": "2026-11-16T07:00:37Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "1a13d7025b37d20c",
-   "title": "BO Team Exploits Log4Shell in VMware vCenter, Compromises Russian Firm's Code-Signing Server",
-   "link": "https://thehackernews.com/2026/11/bo-team-exploits-log4shell-in-vmware.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "An investigation into suspicious activity within a Russian software developer's network has uncovered a months-long compromise of its development infrastructure and a software code-signing server. The activity, documented by Kaspersky's ICS CERT team after it was contacted by…",
-   "published": "2026-11-16T06:53:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9b3303f8995b0ee0",
-   "title": "vm2's own repo lists its next sandbox escapes: a deferred nesting fix, a \"monitoring\" entry in ATTACKS.md, and species shims for Promise and Array but not typed arrays",
-   "link": "https://www.reddit.com/r/netsec/comments/1xxibhv/vm2s_own_repo_lists_its_next_sandbox_escapes_a/",
-   "source": "Reddit r/netsec",
-   "type": "community",
-   "summary": "Author here. I had written up six vm2 CVEs one at a time, then read all six in a row. Read that way they stop looking like separate bugs. Short version: vm2's bridge is a hand-written wrap list, so it is always one language feature behind. Every fix is one of three moves: add…",
-   "published": "2026-11-16T06:32:20Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ba29730fcdd369c6",
-   "title": "Inside the AI-Powered Marketplace Turning Infected Computers Into Searchable Profiles",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xxgurs/inside_the_aipowered_marketplace_turning_infected/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "A new AI-powered infostealer marketplace investigated by Hudson Rock turns infected computers into searchable profiles, revealing who the victims are, what they do, and what valuable information their computers might contain. submitted by /u/Malwarebeasts [link] [comments]",
-   "published": "2026-11-16T05:07:37Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "ee89a69b3102f294",
-   "title": "Barracuda XDR Integration Credentials",
-   "link": "https://www.reddit.com/r/blueteamsec/comments/1xxgp5m/barracuda_xdr_integration_credentials/",
-   "source": "Reddit r/blueteamsec",
-   "type": "community",
-   "summary": "submitted by /u/digicat [link] [comments]",
-   "published": "2026-11-16T04:59:49Z",
-   "tags": [
-    "threat-hunting"
-   ]
   }
  ],
  "kev": [
@@ -7128,14 +6956,14 @@
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 6
+   "count": 5
   },
   {
    "name": "ESET WeLiveSecurity",
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 3
+   "count": 2
   },
   {
    "name": "Check Point Research",

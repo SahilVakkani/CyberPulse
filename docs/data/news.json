@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:30:18Z",
+ "generated_at": "2026-12-05T18:54:42Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "cloud-identity"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "cloud-identity"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "cloud-identity"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "cloud-identity"
    ]
@@ -117,9 +117,93 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T10:30:15Z",
+   "published": "2026-12-05T18:54:36Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "9926459b9adc0e53",
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "link": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
+   "published": "2026-12-05T18:48:22Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "adfec11ac3ac94f2",
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least…",
+   "published": "2026-12-05T17:28:53Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "3a40f2d15c4d6348",
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "published": "2026-12-05T15:05:15Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "09ee055036343232",
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "[...]",
+   "published": "2026-12-05T14:10:19Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "2ce1bfce29ede572",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an…",
+   "published": "2026-12-05T11:17:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "615036abdf2c70e1",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more…",
+   "published": "2026-12-05T11:16:48Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "d4d78b40951e2af8",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below…",
+   "published": "2026-12-05T11:04:59Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -579,18 +663,6 @@
    "type": "vendor-research",
    "summary": "",
    "published": "2026-12-04T10:07:52Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2ce1bfce29ede572",
-   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an…",
-   "published": "2026-12-04T09:56:39Z",
    "tags": [
     "general"
    ]
@@ -6220,104 +6292,6 @@
    "tags": [
     "cloud-identity"
    ]
-  },
-  {
-   "id": "1e1dbef95d66a94a",
-   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
-   "published": "2026-11-21T18:01:58Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "4b6021947b3ef390",
-   "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-   "link": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
-   "published": "2026-11-21T15:17:27Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "efef5bd50b96f7db",
-   "title": "FBI reportedly hacked again, this time targeting nationwide police database",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-reportedly-hacked-again-this-time-targeting-nationwide-police-database/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "FBI systems have reportedly been breached for the second time in two months, this time targeting the agency's National Crime Information Center (NCIC), which is used to share information between local, state, and federal law enforcement agencies. [...]",
-   "published": "2026-11-21T14:26:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "45e8d2f82c3e3e03",
-   "title": "President Trump Taps Kirsten Davies as National Cyber Director",
-   "link": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "White House says the battle-tested cyber leader will drive an America First cyber strategy. The post President Trump Taps Kirsten Davies as National Cyber Director appeared first on SecurityWeek .",
-   "published": "2026-11-21T13:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6231e48f3bee97e2",
-   "title": "Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day",
-   "link": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "A threat actor used autonomous Cairn AI agents to discover and exploit a critical MONAI Label vulnerability. The post Amazon: China-Linked Hackers’ AI Agents Exploited Medical Software Zero-Day appeared first on SecurityWeek .",
-   "published": "2026-11-21T12:08:50Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "0ad755f2681c3730",
-   "title": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-   "link": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack could be extended to reach the credentials Muse stores for the user's connected…",
-   "published": "2026-11-21T11:53:07Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "761885e6c02d6550",
-   "title": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-   "link": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that the flaw could be used to steal data from affected applications and has released…",
-   "published": "2026-11-21T11:05:53Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "16765aea3bd9ae9d",
-   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "link": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence said this week. The flaw allows an attacker with no account…",
-   "published": "2026-11-21T11:03:17Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -6650,7 +6624,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -6658,7 +6632,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

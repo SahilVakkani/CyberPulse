@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:36:54Z",
+ "generated_at": "2026-12-06T17:41:59Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "cloud-identity"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "cloud-identity"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "cloud-identity"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
    "tags": [
     "cloud-identity"
    ]
@@ -117,7 +117,31 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T08:36:51Z",
+   "published": "2026-12-06T17:41:55Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "af6bbfa027ecd5ce",
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "published": "2026-12-06T17:23:14Z",
+   "tags": [
+    "dfir"
+   ]
+  },
+  {
+   "id": "3873e33ee28e048a",
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "published": "2026-12-06T15:13:25Z",
    "tags": [
     "general"
    ]
@@ -6278,30 +6302,6 @@
    "type": "community",
    "summary": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.",
    "published": "2026-11-22T18:40:18Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "855a50efe0f3bb9d",
-   "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "E-commerce platform Cleverbridge is warning that hackers breached its systems and stole customers' payment card information, including credit card numbers and CVV security codes. [...]",
-   "published": "2026-11-22T15:43:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2361e0929a29e0d7",
-   "title": "Signal to block Siri, Gemini AI from capturing chats on iOS, Android",
-   "link": "https://www.bleepingcomputer.com/news/security/signal-to-block-siri-gemini-ai-from-capturing-chats-on-ios-android/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Signal has announced new protections that block screenshots on iOS 27 and prevent AI assistants from capturing conversations on supported Android devices. [...]",
-   "published": "2026-11-22T15:15:25Z",
    "tags": [
     "general"
    ]

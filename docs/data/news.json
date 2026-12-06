@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T18:54:42Z",
+ "generated_at": "2026-12-06T00:48:19Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "cloud-identity"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "cloud-identity"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "cloud-identity"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
    "tags": [
     "cloud-identity"
    ]
@@ -117,7 +117,32 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-05T18:54:36Z",
+   "published": "2026-12-06T00:48:14Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8483b137831ad3cf",
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "published": "2026-12-05T20:33:30Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "9b8de0da4a23b9c1",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "published": "2026-12-05T19:29:11Z",
    "tags": [
     "general"
    ]
@@ -130,6 +155,18 @@
    "type": "news",
    "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
    "published": "2026-12-05T18:48:22Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "50afcaf81d82fd0a",
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet…",
+   "published": "2026-12-05T18:12:30Z",
    "tags": [
     "general"
    ]
@@ -290,6 +327,30 @@
    "published": "2026-12-04T19:18:19Z",
    "tags": [
     "vulnerabilities"
+   ]
+  },
+  {
+   "id": "a6a8896269f952a5",
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "published": "2026-12-04T18:59:17Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "19945d1a6ce4dfc0",
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "published": "2026-12-04T18:15:04Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -6280,18 +6341,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "9f2af01a2aa93e76",
-   "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
-   "published": "2026-11-21T22:59:58Z",
-   "tags": [
-    "cloud-identity"
-   ]
   }
  ],
  "kev": [
@@ -6466,7 +6515,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 40
+   "count": 42
   },
   {
    "name": "The Record",

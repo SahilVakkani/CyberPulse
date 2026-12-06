@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:41:59Z",
+ "generated_at": "2026-12-06T23:58:48Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "cloud-identity"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "cloud-identity"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "cloud-identity"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
    "tags": [
     "cloud-identity"
    ]
@@ -117,7 +117,55 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-06T17:41:55Z",
+   "published": "2026-12-06T23:58:45Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "def52dc26a1174f6",
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "published": "2026-12-06T21:27:55Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "5493a6ec489d63e3",
+   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "link": "https://isc.sans.edu/diary/rss/33578",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "A new major Wireshark version was released: version 5.",
+   "published": "2026-12-06T21:21:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "aed2d28d20a6af93",
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "published": "2026-12-06T21:01:30Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "79b7166fde9a4797",
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "published": "2026-12-06T18:36:49Z",
    "tags": [
     "general"
    ]
@@ -6276,32 +6324,6 @@
    "type": "community",
    "summary": "",
    "published": "2026-11-23T02:00:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e84afceb005f0d48",
-   "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "GL.iNet has confirmed that hackers exploited a vulnerability in its cloud remote management services to install custom malware on customers' routers and KVM devices, with some affected users reporting backdoors and reverse shells giving remote access to infected devices. [...]",
-   "published": "2026-11-22T18:45:37Z",
-   "tags": [
-    "malware",
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "f6ee8bdc262f5053",
-   "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-   "link": "https://isc.sans.edu/diary/rss/33530",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "BLUF: Debian and Ubuntu dropped a config directive in the rsyslogd package in early 2023.",
-   "published": "2026-11-22T18:40:18Z",
    "tags": [
     "general"
    ]

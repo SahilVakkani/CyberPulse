@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:29:47Z",
+ "generated_at": "2026-12-08T07:15:04Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "cloud-identity"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "cloud-identity"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "cloud-identity"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,118 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-07T21:29:41Z",
+   "published": "2026-12-08T07:14:58Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "a6d1c22ba81fb5cb",
+   "title": "Kaspersky Security Bulletin 2026. Statistics",
+   "link": "https://securelist.com/kaspersky-security-bulletin-2026-statistics/122209/",
+   "source": "Securelist (Kaspersky)",
+   "type": "vendor-research",
+   "summary": "Kaspersky Security Bulletin 2026 contains global and regional statistics on malware and potentially unwanted software for the period from November 2025 to October 2026.",
+   "published": "2026-12-08T07:05:39Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "f849f25593a2473e",
+   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+   "link": "https://isc.sans.edu/diary/rss/33586",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-08T02:00:03Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "6a72d12fd233fffc",
+   "title": "AARP takes systems offline over AI-related security concerns",
+   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "published": "2026-12-08T01:25:53Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "7e96157f97ef3c1b",
+   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+   "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
+   "published": "2026-12-07T23:00:42Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "ea24c16257a0ecc7",
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+   "published": "2026-12-07T22:53:21Z",
+   "tags": [
+    "vulnerabilities",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "6f738bba5922a48e",
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "published": "2026-12-07T22:32:02Z",
+   "tags": [
+    "malware",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "cf2ee3bf2ebd8072",
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "published": "2026-12-07T22:15:18Z",
+   "tags": [
+    "vulnerabilities",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "2a97e2a3b2a6ebb7",
+   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+   "link": "https://isc.sans.edu/diary/rss/33584",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to…",
+   "published": "2026-12-07T21:49:52Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "167a8a0811fe2883",
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+   "published": "2026-12-07T21:35:47Z",
    "tags": [
     "general"
    ]
@@ -6179,78 +6290,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "a0a25e5ec0683ad7",
-   "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
-   "link": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime. \"It lets agents write dynamic eBPF controls to shield systems from exploits, giving…",
-   "published": "2026-11-24T06:02:57Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "14a00d8221c42a6b",
-   "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The critical vulnerabilities are listed below -…",
-   "published": "2026-11-24T06:02:45Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "74976701e7615db5",
-   "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-   "link": "https://isc.sans.edu/diary/rss/33550",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "This subnet is assigned to a web hosting and virtual private server (VPS) provider BANATSYNC SRL with AS198364, located in Timisoara, Romania. This graph shows the DShield sensor activity over the past 90 days for this subnet and it is still ongoing as of this writing.",
-   "published": "2026-11-24T02:32:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "732957406cb22dd9",
-   "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
-   "link": "https://isc.sans.edu/diary/rss/33552",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-11-24T02:00:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "5e4209ae374025b4",
-   "title": "Hackers breach Austrian Foreign Ministry website, access diplomats' contact details",
-   "link": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Austria's Foreign Ministry said late last week that hackers breached one of its websites and accessed the names and official contact information of employees at its Vienna headquarters and at Austria’s diplomatic missions abroad.",
-   "published": "2026-11-24T00:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6a57f5edfd55bc34",
-   "title": "Industrial Serial Gateways Broadcast That They're Insecure",
-   "link": "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Critical OT access devices will often tell you, and anyone else, whether they're protected by authentication — and many aren't.",
-   "published": "2026-11-23T22:02:46Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -6425,7 +6464,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 40
+   "count": 41
   },
   {
    "name": "The Record",
@@ -6483,7 +6522,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Cisco Talos",
@@ -6504,7 +6543,7 @@
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 3
+   "count": 4
   },
   {
    "name": "ESET WeLiveSecurity",

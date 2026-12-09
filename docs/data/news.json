@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:40:55Z",
+ "generated_at": "2026-12-09T04:36:25Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "cloud-identity"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "cloud-identity"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,179 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-08T19:40:51Z",
+   "published": "2026-12-09T04:36:21Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "34063eab3c2285d6",
+   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+   "link": "https://isc.sans.edu/diary/rss/33590",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-09T02:00:02Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "bc27b9dab8998e39",
+   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "published": "2026-12-09T02:00:00Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "a1a2256693cab4e7",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "type": "news",
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to…",
+   "published": "2026-12-09T00:42:14Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d889040e26031521",
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+   "published": "2026-12-08T22:56:57Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e686b76762616d4a",
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "published": "2026-12-08T22:35:06Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "dfc49212c98e4535",
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+   "published": "2026-12-08T22:26:09Z",
+   "tags": [
+    "cloud-identity",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "7b2ff2109bf270ed",
+   "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+   "link": "https://isc.sans.edu/diary/rss/33588",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday…",
+   "published": "2026-12-08T22:19:54Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "22e2fb28a2b55c54",
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+   "published": "2026-12-08T21:55:55Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "69d7bd5c165b96de",
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+   "source": "Cisco Talos",
+   "type": "vendor-research",
+   "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in…",
+   "published": "2026-12-08T21:47:53Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "fe5433e1a1e53ad6",
+   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "published": "2026-12-08T21:38:32Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "4fa53557e6425b65",
+   "title": "UK unveils rules to ban children under 16 from social media starting in May",
+   "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+   "published": "2026-12-08T21:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "fd2e93ce955a9adb",
+   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+   "published": "2026-12-08T21:19:05Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "2bc4ae3d49c21a0f",
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "published": "2026-12-08T20:55:48Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4cbac8b793340025",
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+   "published": "2026-12-08T19:55:16Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -130,6 +300,18 @@
    "type": "news",
    "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses,…",
    "published": "2026-12-08T19:34:56Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "dedb8d5ba319d93c",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on…",
+   "published": "2026-12-08T19:31:32Z",
    "tags": [
     "general"
    ]
@@ -4785,7 +4967,7 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
    "source": "CISA Cybersecurity Advisories",
    "type": "government",
-   "summary": "Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and scale of intrusions relative to traditional offensive cyber campaigns. AOFs are large language model…",
+   "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and…",
    "published": "2026-11-30T12:00:00Z",
    "tags": [
     "vulnerabilities",
@@ -6256,140 +6438,6 @@
    "tags": [
     "malware"
    ]
-  },
-  {
-   "id": "f3fa36a7a7e1a1fe",
-   "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
-   "link": "https://isc.sans.edu/diary/rss/33554",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-11-25T02:00:03Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "44ee8f3c74836845",
-   "title": "Treasury's FinCEN takes systems offline after cybersecurity incident",
-   "link": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The Treasury Department has taken some systems offline after a cyberattack after a cybersecurity incident which “resulted in unauthorized access to a limited subset of its systems.”",
-   "published": "2026-11-25T00:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "cd4d25c27a801ea8",
-   "title": "What Chasing the Holy Grail of Hacking Was Like",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vulnerability research.",
-   "published": "2026-11-24T23:30:19Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "5a7ed17eceba38be",
-   "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
-   "link": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance. The post NGINX HTTP/2 Use-After-Free: CVE-2026-123633 appeared first on Unit 42 .",
-   "published": "2026-11-24T23:00:14Z",
-   "tags": [
-    "threat-actors",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "ae79bb5847a54156",
-   "title": "An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says",
-   "link": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "It was not clear what specific information was compromised or who was responsible. The post An Unclassified CIA System Was Breached in a Cyberattack, AP Source Says appeared first on SecurityWeek .",
-   "published": "2026-11-24T22:41:58Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6a6218931c47e3bc",
-   "title": "Satellites Have a Ground-Level Cybersecurity Problem",
-   "link": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Weaknesses in the ground-based infrastructure supporting satellite services are becoming more consequential as a new space race gathers pace.",
-   "published": "2026-11-24T22:05:34Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7f8f5938b05b8fb0",
-   "title": "Webworm APT Slithers Into Networks With Customized SoftEther VPN",
-   "link": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The China-aligned espionage group rebuilt the open source VPN software from source, stripping out the artifacts that would normally expose it to defenders.",
-   "published": "2026-11-24T21:48:06Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "6c270107d3982041",
-   "title": "Rackspace shuts down Spot cloud platform after security breach",
-   "link": "https://www.bleepingcomputer.com/news/security/rackspace-shuts-down-spot-cloud-platform-after-security-breach/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Rackspace is shutting down its Rackspace Spot cloud platform after a security breach allowed hackers to access customer Kubernetes clusters and secrets, giving customers until December 8 to migrate their services and download their data. [...]",
-   "published": "2026-11-24T21:37:30Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "3b8d0a7e0d039061",
-   "title": "'God Mode' Flaws Could Wreak Border-Control Havoc",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems.",
-   "published": "2026-11-24T21:36:11Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "2f99e3ac2673fbf0",
-   "title": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
-   "link": "https://therecord.media/mycolorado-app-down-data-breach",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Cybercriminals likely stole data from 150,000 users of myColorado, which residents typically use for digital identification, document storage and accessing state government services.",
-   "published": "2026-11-24T20:52:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "0bc0f9692115f3dd",
-   "title": "New Inception extortion gang launches large-scale vishing campaign",
-   "link": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A newly formed data extortion group named 'Inception' has been linked to a large-scale campaign that targets single sign-on (SSO) credentials of multiple global brands and firms. [...]",
-   "published": "2026-11-24T20:21:20Z",
-   "tags": [
-    "ransomware",
-    "phishing"
-   ]
   }
  ],
  "kev": [
@@ -6550,7 +6598,7 @@
    "type": "news",
    "home": "https://krebsonsecurity.com",
    "status": "ok",
-   "count": 1
+   "count": 2
   },
   {
    "name": "SecurityWeek",
@@ -6585,7 +6633,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Microsoft Security Response Center",
@@ -6622,14 +6670,14 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Cisco Talos",
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 6
+   "count": 7
   },
   {
    "name": "SentinelOne Labs",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T05:28:39Z",
+ "generated_at": "2026-12-14T23:14:06Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,624 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-14T05:28:35Z",
+   "published": "2026-12-14T23:14:00Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "d982b6e35cee3bdd",
+   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+   "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
+   "published": "2026-12-14T23:00:26Z",
+   "tags": [
+    "threat-actors",
+    "ransomware"
+   ]
+  },
+  {
+   "id": "a0ba47e25fe0a8bf",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "published": "2026-12-14T21:56:54Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "8b4c150c767e6708",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "published": "2026-12-14T20:59:49Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "f3c1d6a9e2d94859",
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "published": "2026-12-14T20:49:59Z",
+   "tags": [
+    "malware",
+    "vulnerabilities",
+    "phishing"
+   ]
+  },
+  {
+   "id": "ff6e448e6386d31e",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "source": "The Record",
+   "type": "news",
+   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "published": "2026-12-14T20:00:00Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "0d092bdeb2f413ba",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "published": "2026-12-14T19:32:22Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "2e3d2a824b631c5c",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic…",
+   "published": "2026-12-14T18:45:07Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "58079d2cbe56325c",
+   "title": "Upcoming Speaking Engagements",
+   "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
+   "published": "2026-12-14T17:09:37Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "6be4848a93396b83",
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "link": "https://therecord.media/akira-ransomware-takedown",
+   "source": "The Record",
+   "type": "news",
+   "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+   "published": "2026-12-14T17:09:00Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "9fcdb2188011bf2f",
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in…",
+   "published": "2026-12-14T17:01:55Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "1f785d3760824dba",
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on…",
+   "published": "2026-12-14T16:52:05Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "898ba13ce58d7a3c",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.…",
+   "published": "2026-12-14T16:36:17Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "09d2f4c809da20c8",
+   "title": "14th December– Threat Intelligence Report",
+   "link": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/",
+   "source": "Check Point Research",
+   "type": "vendor-research",
+   "summary": "For the latest discoveries in cyber research for the week of 14th December, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES Attackers targeted Greek state IT infrastructure supporting online tax services and hundreds of government applications,…",
+   "published": "2026-12-14T15:52:09Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "3992292084d6774e",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some…",
+   "published": "2026-12-14T15:37:39Z",
+   "tags": [
+    "malware",
+    "vulnerabilities",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "dfc31c910864cb04",
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+   "published": "2026-12-14T15:33:19Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "99e383f41b93d26d",
+   "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
+   "link": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
+   "source": "Elastic Security Labs",
+   "type": "vendor-research",
+   "summary": "A bundle-root WDL.py replaced the installed validator and ran as the MCP server user, so we took a real test AWS session and replayed it.",
+   "published": "2026-12-14T15:30:00Z",
+   "tags": [
+    "threat-hunting",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "147f053cda64f0a9",
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027.…",
+   "published": "2026-12-14T15:01:11Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "3739b82a48336aec",
+   "title": "Gift card outages leave some families unable to pay for groceries",
+   "link": "https://www.malwarebytes.com/blog/news/2026/12/gift-card-outages-leave-some-families-unable-to-pay-for-groceries",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "Three gift card providers in Europe reported security incidents. One outage even shut down Red Cross grocery cards for days.",
+   "published": "2026-12-14T14:55:24Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "56c1b8662fd7cc56",
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "link": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate…",
+   "published": "2026-12-14T14:45:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "f205f8addb90f2c6",
+   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+   "link": "https://therecord.media/iran-cyberattacks-france-eu",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+   "published": "2026-12-14T14:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "b39a79c95080f1d2",
+   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+   "published": "2026-12-14T14:27:10Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "d696ab801f36e449",
+   "title": "Social Security Administration cuts links to state systems",
+   "link": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”",
+   "published": "2026-12-14T14:24:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "c66761e38d579d85",
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+   "published": "2026-12-14T14:20:20Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "866887b8bf38059e",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "published": "2026-12-14T14:04:56Z",
+   "tags": [
+    "vulnerabilities",
+    "phishing"
+   ]
+  },
+  {
+   "id": "31e7110cd77f6797",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+   "published": "2026-12-14T13:30:05Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "2e4e0e7733c5d12f",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company…",
+   "published": "2026-12-14T13:16:33Z",
+   "tags": [
+    "malware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "44d4ce5377d12013",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly…",
+   "published": "2026-12-14T13:16:08Z",
+   "tags": [
+    "malware",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "2c60047e90684b90",
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+   "published": "2026-12-14T12:53:26Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "3c502d57a017c198",
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
+   "published": "2026-12-14T12:53:15Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "500de5c2965fe0bf",
+   "title": "Ledger flaw could let attackers spend your bitcoin remotely",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/ledger-flaw-could-let-attackers-spend-your-bitcoin-remotely",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "Ledger says some bitcoin owners need to move their funds, even if they’ve already updated the app. Here’s who’s affected.",
+   "published": "2026-12-14T12:28:52Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "1ac1c1c88ca960d7",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+   "published": "2026-12-14T12:19:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "6e879cc02750c3e2",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+   "published": "2026-12-14T12:06:52Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "366391dfd5e0a8e6",
+   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+   "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated…",
+   "published": "2026-12-14T12:04:40Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "2695eb3bd9fb881e",
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains.…",
+   "published": "2026-12-14T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "b498d000705fa838",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "published": "2026-12-14T11:46:23Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "7c671f72088225d3",
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might…",
+   "published": "2026-12-14T11:40:03Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "5ff47bf4859482d9",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+   "published": "2026-12-14T11:03:06Z",
+   "tags": [
+    "ransomware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "7ee9d368aae004f3",
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
+   "published": "2026-12-14T11:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e79eb756a4d3f885",
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company…",
+   "published": "2026-12-14T10:59:08Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "35d88e5af934db76",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
+   "published": "2026-12-14T10:40:07Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e783a32bf3059e9f",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed,…",
+   "published": "2026-12-14T10:03:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "7ff28479fbe6fbd1",
+   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+   "link": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/",
+   "source": "Securelist (Kaspersky)",
+   "type": "vendor-research",
+   "summary": "A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.",
+   "published": "2026-12-14T10:00:49Z",
+   "tags": [
+    "malware",
+    "vulnerabilities",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "fc1e3e0a311a4030",
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "link": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with…",
+   "published": "2026-12-14T09:28:23Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "f6507bc35208c30a",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
+   "published": "2026-12-14T09:26:25Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "0d972e5b3035891f",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
+   "published": "2026-12-14T09:02:47Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "17c50380101bd944",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+   "published": "2026-12-14T08:44:29Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "94c8a04fa13a2a56",
+   "title": "A week in security (December 7 – December 13)",
+   "link": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-7-december-13-2",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "A list of topics we covered in the week of December 7 to December 13 of 2026",
+   "published": "2026-12-14T08:01:00Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "3e56e12bb5cf3228",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.…",
+   "published": "2026-12-14T07:57:25Z",
+   "tags": [
+    "malware",
+    "vulnerabilities",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "42c9ac6e168d1465",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and…",
+   "published": "2026-12-14T07:48:35Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "06a85b7f21924239",
+   "title": "Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)",
+   "link": "https://isc.sans.edu/diary/rss/33622",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "Here is an interesting phishing email that I received a couple of days ago. The mail was themed \"December Salaris Bonus\" with an attached HTML file that contained no malware binary but a nice credential stealin kit.",
+   "published": "2026-12-14T06:30:32Z",
+   "tags": [
+    "malware",
+    "phishing"
    ]
   },
   {
@@ -322,7 +937,7 @@
    "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
    "source": "Dark Reading",
    "type": "news",
-   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
    "published": "2026-12-11T21:13:30Z",
    "tags": [
     "ransomware"
@@ -427,11 +1042,11 @@
   },
   {
    "id": "9a083be75ede1562",
-   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
    "source": "Dark Reading",
    "type": "news",
-   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+   "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "published": "2026-12-11T18:24:17Z",
    "tags": [
     "vulnerabilities"
@@ -1632,7 +2247,7 @@
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
    "source": "CISA Cybersecurity Advisories",
    "type": "government",
-   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on…",
+   "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition…",
    "published": "2026-12-10T12:00:00Z",
    "tags": [
     "vulnerabilities"
@@ -6997,563 +7612,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "baac7fb13ae45756",
-   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
-   "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
-   "published": "2026-11-30T23:02:20Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "20a4663b755eb863",
-   "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-   "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
-   "published": "2026-11-30T22:09:52Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "6da5018ecf07d4c0",
-   "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-   "link": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .",
-   "published": "2026-11-30T22:00:04Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "2def65af9a4a8cbe",
-   "title": "Google to stop blocking search history for users who opt not to share it for AI training",
-   "link": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Since the summer, Google users who didn't want their search results to train AI have lost those results. After protests, the company says it has a new, user-friendly policy.",
-   "published": "2026-11-30T21:30:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "54d68ac6d42f0f4a",
-   "title": "Turnitin confirms student data exposed in education platform breach",
-   "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
-   "published": "2026-11-30T21:26:26Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "b4ac4b64127006b2",
-   "title": "Ghana warns of cyberattacks on financial system amid banking disruptions",
-   "link": "https://therecord.media/ghana-cyberattack-financial-system",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Ghana’s financial system is facing multiple cybersecurity incidents that have impacted dozens of banks, the country’s central bank warned.",
-   "published": "2026-11-30T21:15:00Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "5b29f335800fd040",
-   "title": "The CISO's Evolving Role: From Risk to Resilience",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
-   "published": "2026-11-30T20:48:18Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "673003d00ddaad4f",
-   "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
-   "published": "2026-11-30T20:18:59Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "54346e3ca581f1a6",
-   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "link": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-   "published": "2026-11-30T19:36:32Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "7ff1590fc7207426",
-   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-   "link": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-   "published": "2026-11-30T19:15:23Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "a4f4766283a1bc3c",
-   "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
-   "link": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "pCloud says attackers could see user emails and an encrypted copy of pCloud Pass data but not the master passwords protecting it. The post pCloud Says Hackers Accessed Encrypted Password Manager Data appeared first on SecurityWeek .",
-   "published": "2026-11-30T18:55:41Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "fe5e955290a45ae5",
-   "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The SQL injection bug could allow unauthenticated users to execute commands on the Cacti server. The post ‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "published": "2026-11-30T18:38:45Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "7813c8af0ad22a07",
-   "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The attackers accessed systems used for account creation and financial aid application submissions and initiated password resets in some cases. The post SAT Administrator College Board Breached in AI-Assisted Attack appeared first on SecurityWeek .",
-   "published": "2026-11-30T18:27:07Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b4b4304da4422384",
-   "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert…",
-   "published": "2026-11-30T17:53:41Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "979b01f6c50a4258",
-   "title": "Will AI Break Cryptography This Week?",
-   "link": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident Review Group (CIRG) will review any cryptanalytic results discovered by AI systems. The list of names implies that the sorts of…",
-   "published": "2026-11-30T17:45:16Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "36ca70b15eec0f2f",
-   "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
-   "link": "https://therecord.media/cyberattack-college-board-ai",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The nonprofit behind the SAT and AP exams suffered a cyberattack involving hackers using “sophisticated AI tools.”",
-   "published": "2026-11-30T16:45:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b1fc74a6628a0ef6",
-   "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs…",
-   "published": "2026-11-30T16:38:52Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "29b054e24c462f45",
-   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-   "link": "https://isc.sans.edu/diary/rss/33556",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "There are many reasons why someone would obfuscate backdoors. Few of them are \"good\". Many websites offer easy-to-use web-based tools to obfuscate PHP code. One of our readers, Patrick Scholing from DNSBunker.org, spotted an interesting one that does a bit more than simply…",
-   "published": "2026-11-30T16:34:34Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "852a324e96efe69b",
-   "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-   "published": "2026-11-30T16:20:14Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "caa96ee1b4812f07",
-   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-   "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last…",
-   "published": "2026-11-30T16:02:56Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "8ba2d9ec8f472eba",
-   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
-   "link": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The widely used Kazakh education software BilimClass suffered a breach over the weekend that briefly prompted a shutdown.",
-   "published": "2026-11-30T15:55:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "97af748c920c757d",
-   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-   "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-   "published": "2026-11-30T15:48:50Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "159ce0fc46d88fb5",
-   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-   "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's…",
-   "published": "2026-11-30T15:16:38Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9120781a14c58da1",
-   "title": "AI agents can cut security corners—and you wouldn’t even notice",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks.…",
-   "published": "2026-11-30T15:01:11Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "9540e50fd1106204",
-   "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
-   "link": "https://therecord.media/russia-post-cyberattack-sentencing",
-   "source": "The Record",
-   "type": "news",
-   "summary": "A Moscow court has ordered a computer programmer to undergo mandatory psychiatric treatment for his role in a 2021 cyberattack on Russia’s state-owned postal service.",
-   "published": "2026-11-30T15:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "85d0f7013ccf06d4",
-   "title": "30th November – Threat Intelligence Report",
-   "link": "https://research.checkpoint.com/2026/30th-november-threat-intelligence-report/",
-   "source": "Check Point Research",
-   "type": "vendor-research",
-   "summary": "For the latest discoveries in cyber research for the week of 30th November, please download our Threat Intelligence Bulletin. TOP ATTACKS AND BREACHES The US Air Force’s computing platform has been breached by attackers who reportedly exploited an undisclosed software…",
-   "published": "2026-11-30T14:54:33Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f84a511b8e6ad891",
-   "title": "Blinding LLM Agents | Open-Source Tool Aims to Defeat AI-Assisted Reverse Engineering",
-   "link": "https://www.sentinelone.com/labs/blinding-llm-agents-open-source-tool-aims-to-defeat-ai-assisted-reverse-engineering/",
-   "source": "SentinelOne Labs",
-   "type": "vendor-research",
-   "summary": "An open-source tool built to defeat AI-assisted reverse engineering slows but fails to stop analysis, and its traps can double as detection signatures.",
-   "published": "2026-11-30T14:00:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "a884b4e4362a3b78",
-   "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
-   "published": "2026-11-30T13:08:08Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "72cace5c82fd439f",
-   "title": "CrowdStrike Named a Leader in the 2026 IDC MarketScape for Worldwide Augmented Identity Security Solutions",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-idc-marketscape-worldwide-augmented-identity-security-solutions/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-11-30T13:04:06Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e8786a8927fc2dd3",
-   "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "An automated AI-powered credential theft campaign dubbed \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. [...]",
-   "published": "2026-11-30T12:39:54Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b831fe007cf6ea92",
-   "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-   "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and…",
-   "published": "2026-11-30T12:23:02Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "538c30b3c88e9967",
-   "title": "Hackers trigger password resets in College Board breach",
-   "link": "https://www.malwarebytes.com/blog/news/2026/11/hackers-trigger-password-resets-in-college-board-breach",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "College Board suspects hackers used AI tools to gain access to its account registration and financial aid systems.",
-   "published": "2026-11-30T12:16:32Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "f4a18e057393d37e",
-   "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-   "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform…",
-   "published": "2026-11-30T12:04:14Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "b9185c6623af1243",
-   "title": "Reclaiming AI for the Public Good",
-   "link": "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy rather than undermining them? In 1985, historian Melvin Kranzberg famously wrote that \"Technology is neither good nor bad; nor is it…",
-   "published": "2026-11-30T12:03:29Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ca4672140bbbae46",
-   "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
-   "link": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Quantum computing is an emerging technology with the potential for huge benefits and not insignificant risk to today’s encryption. The post Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask appeared first on SecurityWeek .",
-   "published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "abe2cb94c351aff7",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability…",
-   "published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "cf153f4c073b254d",
-   "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and…",
-   "published": "2026-11-30T12:00:00Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "8447ac01055b9cd8",
-   "title": "Com group leader gets 14.5 years for blackmailing young girls",
-   "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
-   "published": "2026-11-30T11:24:10Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "1a7aa26c3e9193a4",
-   "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-   "link": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained…",
-   "published": "2026-11-30T10:43:14Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "a16c980f95350e8f",
-   "title": "RuneScape dev discloses breach, warns players to change passwords",
-   "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-   "published": "2026-11-30T10:10:14Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "4fbf34829f3683df",
-   "title": "Boston Scientific Data Breach Exposes 177,000 People",
-   "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
-   "published": "2026-11-30T10:02:45Z",
-   "tags": [
-    "phishing"
-   ]
-  },
-  {
-   "id": "5d885b0f565e29e0",
-   "title": "easyDNS data breach exposes customer personal info, AWS keys",
-   "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-   "published": "2026-11-30T08:53:56Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "53c93a9854fb470c",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK…",
-   "published": "2026-11-30T08:51:11Z",
-   "tags": [
-    "malware",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "9413ce11cce457bd",
-   "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
-   "link": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on SecurityWeek .",
-   "published": "2026-11-30T08:22:53Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "93e8cb33f729ed51",
-   "title": "A week in security (November 23 – November 29)",
-   "link": "https://www.malwarebytes.com/blog/news/2026/11/a-week-in-security-november-23-november-29-2",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "A list of topics we covered in the week of November 23 to November 29 of 2026",
-   "published": "2026-11-30T08:01:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "3d5994da4325ada8",
-   "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-   "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286,…",
-   "published": "2026-11-30T05:46:07Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -7728,7 +7786,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 47
+   "count": 43
   },
   {
    "name": "The Record",
@@ -7749,7 +7807,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Microsoft Security Response Center",
@@ -7800,14 +7858,14 @@
    "type": "vendor-research",
    "home": "https://www.sentinelone.com",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   {
    "name": "Securelist (Kaspersky)",
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 5
+   "count": 6
   },
   {
    "name": "ESET WeLiveSecurity",
@@ -7828,7 +7886,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Sophos News",
@@ -7864,7 +7922,7 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 29
+   "count": 28
   },
   {
    "name": "NCSC UK",

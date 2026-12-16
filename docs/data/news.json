@@ -1,7 +1,321 @@
 {
- "generated_at": "2026-12-15T16:57:01Z",
+ "generated_at": "2026-12-16T07:56:42Z",
  "demo": false,
  "items": [
+  {
+   "id": "990f4175d5b52358",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "78257cacf45b3184",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8f1de172c96b3178",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "15343638158ac5cd",
+   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+   "link": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "1045c03d79c0d49e",
+   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+   "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "36d6b416210ab2e5",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "896552123e668020",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ddd1c90d53036937",
+   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "57a353dc444aa1ff",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "0bbe5a7f6c920055",
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-16T07:56:35Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "1a7483ef2441f018",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+   "published": "2026-12-16T07:19:18Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "14465fb702c69ef8",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that…",
+   "published": "2026-12-16T06:26:32Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "7241a00f6fb491b0",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are…",
+   "published": "2026-12-16T05:46:48Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "69e90b72d2395b69",
+   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+   "link": "https://isc.sans.edu/diary/rss/33630",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-16T04:25:11Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8d286c5d2a39445b",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source": "Krebs on Security",
+   "type": "news",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up…",
+   "published": "2026-12-16T03:00:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "0a626900c90abb50",
+   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+   "link": "https://isc.sans.edu/diary/rss/33628",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
+   "published": "2026-12-16T00:11:40Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8909b3729689f07f",
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "published": "2026-12-15T22:27:20Z",
+   "tags": [
+    "malware",
+    "ransomware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "0197306210e4a9fc",
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+   "published": "2026-12-15T22:06:45Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "3f511570b6721948",
+   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
+   "published": "2026-12-15T21:06:58Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "6ffc6b38cf172c4b",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
+   "published": "2026-12-15T20:53:52Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "44d51d4265d82579",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "published": "2026-12-15T20:00:03Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "3c273fc18a9a8126",
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+   "source": "The Record",
+   "type": "news",
+   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+   "published": "2026-12-15T19:31:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "84dc40921549302a",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the…",
+   "published": "2026-12-15T19:15:00Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "5707298eb35a862e",
+   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+   "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
+   "published": "2026-12-15T18:26:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "49454a89d2f7939f",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
+   "published": "2026-12-15T17:46:26Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "7a0e6cce6bf176a6",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
+   "published": "2026-12-15T17:26:33Z",
+   "tags": [
+    "phishing"
+   ]
+  },
   {
    "id": "a7f7d3ce218ca63d",
    "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
@@ -15,114 +329,6 @@
    ]
   },
   {
-   "id": "990f4175d5b52358",
-   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "78257cacf45b3184",
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8f1de172c96b3178",
-   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "15343638158ac5cd",
-   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
-   "link": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "1045c03d79c0d49e",
-   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
-   "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "36d6b416210ab2e5",
-   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "896552123e668020",
-   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ddd1c90d53036937",
-   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
-   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "57a353dc444aa1ff",
-   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-15T16:56:56Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "id": "5e88928fac8897fd",
    "title": "Aurascape Raises $55 Million in Series B Funding",
    "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
@@ -130,6 +336,18 @@
    "type": "news",
    "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
    "published": "2026-12-15T16:32:56Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "9381a719dcc65228",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration…",
+   "published": "2026-12-15T16:22:43Z",
    "tags": [
     "general"
    ]
@@ -154,6 +372,18 @@
    "type": "news",
    "summary": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
    "published": "2026-12-15T16:11:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "5276f906dc4f2ced",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move…",
+   "published": "2026-12-15T16:10:25Z",
    "tags": [
     "general"
    ]
@@ -276,6 +506,18 @@
    "type": "news",
    "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
    "published": "2026-12-15T13:19:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "46a428503bb9ebdb",
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "published": "2026-12-15T13:00:00Z",
    "tags": [
     "general"
    ]
@@ -578,6 +820,18 @@
    "source": "CISA Cybersecurity Advisories",
    "type": "government",
    "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in…",
+   "published": "2026-12-15T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "e34630868a0a7648",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
    "published": "2026-12-15T12:00:00Z",
    "tags": [
     "vulnerabilities"
@@ -1101,7 +1355,7 @@
   },
   {
    "id": "44d4ce5377d12013",
-   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
    "source": "The Hacker News",
    "type": "news",
@@ -7447,287 +7701,27 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "53e617a37535ef5e",
-   "title": "API Security Weaknesses Trigger Massive Welfare Fraud in South Africa",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Fraudsters used an insecure application process to claim nearly half of all accounts for young adults on one Social Security program.",
-   "published": "2026-12-02T07:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3a51881186ac34b4",
-   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-   "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the…",
-   "published": "2026-12-02T06:22:12Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6a8b5bbd49fb8d19",
-   "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-   "link": "https://isc.sans.edu/diary/rss/33566",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-02T02:00:02Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "932d936dfe3a207a",
-   "title": "GCHQ appoints Paul Chichester as first Tech Fellow",
-   "link": "https://therecord.media/paul-chichester-joins-gchq-as-first-tech-fellow",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Paul Chichester, one of the British intelligence community’s most respected cyber operators, is leaving the National Cyber Security Centre to take up a new post at parent agency GCHQ.",
-   "published": "2026-12-02T00:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c947e45330307adf",
-   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
-   "link": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise. The post Pushing the Boundaries of PPL: EDR Tampering via PPLhost appeared first on Unit 42 .",
-   "published": "2026-12-01T23:00:43Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "f0ed0fdc40d96a21",
-   "title": "CrowdStrike Is Building the Engine of the Agentic SOC with Falcon Next-Gen SIEM",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-leader-2026-gartner-mq-siem/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-01T22:58:46Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "29de21c8d61be55e",
-   "title": "Threat actors use AI-assisted framework to target Linux systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog .",
-   "published": "2026-12-01T22:34:57Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "b685aab28bc33f94",
-   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-   "published": "2026-12-01T21:59:05Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f6fca8acd2d6416a",
-   "title": "A Tipping Point: Incident Response and This Moment in Cybersecurity",
-   "link": "https://unit42.paloaltonetworks.com/black-october/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post A Tipping Point: Incident Response and This Moment in Cybersecurity appeared first on Unit 42 .",
-   "published": "2026-12-01T21:45:59Z",
-   "tags": [
-    "threat-actors",
-    "dfir"
-   ]
-  },
-  {
-   "id": "e6e36879327c176a",
-   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
-   "link": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment. The post Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions appeared first on Unit 42 .",
-   "published": "2026-12-01T21:45:59Z",
-   "tags": [
-    "threat-actors",
-    "dfir"
-   ]
-  },
-  {
-   "id": "0e2edf667d8db465",
-   "title": "Canada Spots AI Threats to Government Networks",
-   "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
-   "published": "2026-12-01T21:33:10Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ef90db223412a48c",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
-   "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
-   "published": "2026-12-01T21:09:18Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "55646f42a8eb4530",
-   "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-   "published": "2026-12-01T20:35:25Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "4939d779215ebe12",
-   "title": "UK probes suspected AI-powered cyberattack on pensions department",
-   "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-   "published": "2026-12-01T19:59:41Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ae177087e50378cf",
-   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
-   "link": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
-   "source": "The Record",
-   "type": "news",
-   "summary": "VKontakte, often described as Russia’s equivalent of Facebook, returned to the App Store disguised as an app for dog owners. The company called it the “biggest update yet.”",
-   "published": "2026-12-01T19:30:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7fd544ad9b708b44",
-   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
-   "link": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Italy's Privacy Guarantor said security provider Sicuritalia broke worker protection laws by automatically detecting their geographic location every two minutes without proper disclosure.",
-   "published": "2026-12-01T19:25:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b66418eba9c48f7d",
-   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
-   "link": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Cook County Illinois' Circuit Court faced a cyberattack and subsequent disruptions on Thanksgiving, and Alabama's state pension system had to take its site offline.",
-   "published": "2026-12-01T18:39:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "888ac6df2541e040",
-   "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
-   "link": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Cryptocurrency fraudsters are targeting tech startup founders by learning from public data about them, earning their trust and then finalizing with a meeting in-person, the FBI says.",
-   "published": "2026-12-01T18:09:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "5e84e990510ace5b",
-   "title": "Canada says AI-driven attack breached its export permit system",
-   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-   "published": "2026-12-01T18:07:57Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "45b0dd984ab14c1c",
-   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-   "published": "2026-12-01T17:50:15Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "38b81cfb1abe538d",
-   "title": "Meta says its glasses hide faces. Privacy groups say otherwise",
-   "link": "https://www.malwarebytes.com/blog/privacy/2026/12/meta-says-its-glasses-hide-faces-privacy-groups-say-otherwise",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "A Dutch consumer group disputes Meta’s claim that its glasses hide faces before sending images.",
-   "published": "2026-12-01T17:02:44Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "9ab725d45d3e5052",
-   "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems…",
-   "published": "2026-12-01T17:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "4458a1356a35b744",
-   "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
-   "link": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The federal cyber agency published a brief advisory on agentic offensive frameworks (AOFs), saying it has observed platforms like Artex and Cairn used in a range of attacks on government agencies.",
-   "published": "2026-12-01T16:59:00Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-142119",
+   "vendor": "ONLYOFFICE",
+   "product": "Workspace",
+   "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-123903",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter Server",
+   "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+   "added": "2026-12-15",
+   "due": "2026-12-18",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-140097",
    "vendor": "Vite",
@@ -7844,24 +7838,6 @@
    "added": "2026-12-04",
    "due": "2026-12-07",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-80325",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-80326",
-   "vendor": "Ping Identity",
-   "product": "PingIDM",
-   "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "added": "2026-12-04",
-   "due": "2026-12-07",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -7885,7 +7861,7 @@
    "type": "news",
    "home": "https://krebsonsecurity.com",
    "status": "ok",
-   "count": 3
+   "count": 4
   },
   {
    "name": "SecurityWeek",
@@ -7899,7 +7875,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 43
+   "count": 45
   },
   {
    "name": "The Record",
@@ -7920,7 +7896,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Microsoft Security Response Center",
@@ -7957,7 +7933,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 10
+   "count": 8
   },
   {
    "name": "Cisco Talos",

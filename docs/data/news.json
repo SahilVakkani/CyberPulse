@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:45:33Z",
+ "generated_at": "2026-12-17T06:55:27Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,9 +117,70 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T00:45:29Z",
+   "published": "2026-12-17T06:55:22Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "abbda4a40d39b147",
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "published": "2026-12-17T06:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e46542bc369e9b53",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
+   "published": "2026-12-17T05:31:30Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "bd106659f970e724",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote…",
+   "published": "2026-12-17T05:16:22Z",
+   "tags": [
+    "malware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "a4ba195124906db2",
+   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
+   "link": "https://isc.sans.edu/diary/rss/33634",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-17T02:55:12Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "25817a02b56c0938",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "published": "2026-12-17T01:34:34Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -7718,66 +7779,6 @@
    "tags": [
     "malware"
    ]
-  },
-  {
-   "id": "1390fd428f673aca",
-   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a…",
-   "published": "2026-12-03T06:44:42Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "7713251e8a62058a",
-   "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster…",
-   "published": "2026-12-03T05:44:47Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "667fa7253ffc5db1",
-   "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33546",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "&#;x26;#;x5b;This is a Guest Diary by Trevor Renner, an ISC intern as part of the SANS.edu Bachelor&#;x26;#;39;s Degree in Applied Cybersecurity (BACS) program &#;x26;#;x5b;1].",
-   "published": "2026-12-03T03:17:01Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "63a9d84153c98879",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices. The post Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor appeared first on Microsoft Security Blog .",
-   "published": "2026-12-03T02:34:26Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "476df3175fa0401b",
-   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33572",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-03T02:00:03Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -7952,7 +7953,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 47
+   "count": 48
   },
   {
    "name": "The Record",
@@ -7973,7 +7974,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Microsoft Security Response Center",

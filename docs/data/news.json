@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:12:59Z",
+ "generated_at": "2026-12-17T22:58:17Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,7 +117,92 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T19:12:54Z",
+   "published": "2026-12-17T22:58:12Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "45b9ec9960f02c63",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "published": "2026-12-17T22:35:32Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "166f2de1005adfa4",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "published": "2026-12-17T21:30:07Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "0c6ccb3ec7624d7b",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
+   "published": "2026-12-17T21:07:16Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "03ae1b5cd9473d93",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "published": "2026-12-17T20:19:23Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "abc6c2fe5d52cfc4",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.…",
+   "published": "2026-12-17T19:48:21Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "06bbc34dee48f38c",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+   "published": "2026-12-17T19:33:00Z",
+   "tags": [
+    "malware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "2dd4c3192c332eab",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "published": "2026-12-17T19:24:00Z",
    "tags": [
     "general"
    ]
@@ -180,6 +265,18 @@
    "published": "2026-12-17T17:32:37Z",
    "tags": [
     "malware"
+   ]
+  },
+  {
+   "id": "e1f36b6bb6504fd7",
+   "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+   "link": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+   "source": "Elastic Security Labs",
+   "type": "vendor-research",
+   "summary": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
+   "published": "2026-12-17T16:39:46Z",
+   "tags": [
+    "threat-hunting"
    ]
   },
   {
@@ -600,6 +697,18 @@
    "source": "CISA Cybersecurity Advisories",
    "type": "government",
    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor…",
+   "published": "2026-12-17T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "608a7b5f5d6998f3",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS…",
    "published": "2026-12-17T12:00:00Z",
    "tags": [
     "vulnerabilities"
@@ -7554,18 +7663,6 @@
    ]
   },
   {
-   "id": "e5bffe57f495b981",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity…",
-   "published": "2026-12-04T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "id": "ccbeed83a0ad6138",
    "title": "DoorDash User Information Compromised in AI-Assisted Attack",
    "link": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
@@ -7805,150 +7902,6 @@
     "threat-actors",
     "phishing"
    ]
-  },
-  {
-   "id": "7689f1d56a2e238c",
-   "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
-   "link": "https://isc.sans.edu/diary/rss/33568",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "The first time I met Dr. Ullrich was on a call about an internship with the Internet Storm Center. I already knew the ISC through its many publications, skilled handlers, and daily Stormcast. It was my first time diving deeply into honeypot data and exploring many services that…",
-   "published": "2026-12-03T22:54:45Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c304995626e05274",
-   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "published": "2026-12-03T22:51:31Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ef77bd9e0205538a",
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "published": "2026-12-03T22:27:31Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8d874a183ff43976",
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "published": "2026-12-03T22:14:03Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "fd6efd20b3ef8b57",
-   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "published": "2026-12-03T21:47:22Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "7545287f0d708230",
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "published": "2026-12-03T21:39:06Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6107bed1cb4b6bcf",
-   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "published": "2026-12-03T21:23:04Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "9f890f5790486a08",
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "published": "2026-12-03T21:04:26Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "b6b9a3276aa8ab3c",
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "published": "2026-12-03T20:50:06Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "af273c212a774027",
-   "title": "European Commission: Meta likely broke the law by allowing scam ads",
-   "link": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-   "source": "The Record",
-   "type": "news",
-   "summary": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-   "published": "2026-12-03T20:18:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "cbf383c5a42e1074",
-   "title": "Reprioritizing Automated Leads with CrowdStrike Signal",
-   "link": "https://www.crowdstrike.com/en-us/blog/reprioritizing-automated-leads-crowdstrike-signal/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-03T19:50:22Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "13f39e10910aca65",
-   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-   "published": "2026-12-03T19:21:39Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -7966,6 +7919,15 @@
    "vendor": "Drupal",
    "product": "Core",
    "name": "Drupal Core Missing Authorization Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
    "added": "2026-12-17",
    "due": "2026-12-20",
    "ransomware": false
@@ -8077,15 +8039,6 @@
    "added": "2026-12-16",
    "due": "2026-12-30",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4388",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -8123,7 +8076,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 47
+   "count": 44
   },
   {
    "name": "The Record",
@@ -8144,7 +8097,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Microsoft Security Response Center",
@@ -8223,7 +8176,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Sophos News",

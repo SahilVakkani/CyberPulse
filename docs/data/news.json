@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:58:17Z",
+ "generated_at": "2026-12-18T02:03:28Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,9 +117,22 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-17T22:58:12Z",
+   "published": "2026-12-18T02:03:21Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "231abe09ebeb70a0",
+   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "link": "https://isc.sans.edu/diary/rss/33636",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your…",
+   "published": "2026-12-18T01:04:20Z",
+   "tags": [
+    "vulnerabilities",
+    "dfir"
    ]
   },
   {
@@ -7877,31 +7890,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "c7c62d4ce62d0947",
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "published": "2026-12-04T01:08:48Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "441d9def7ea5ce0a",
-   "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
-   "link": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42 .",
-   "published": "2026-12-03T23:00:13Z",
-   "tags": [
-    "threat-actors",
-    "phishing"
-   ]
   }
  ],
  "kev": [
@@ -8134,7 +8122,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   {
    "name": "Cisco Talos",

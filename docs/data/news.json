@@ -1,7 +1,20 @@
 {
- "generated_at": "2026-12-18T15:38:25Z",
+ "generated_at": "2026-12-18T20:22:19Z",
  "demo": false,
  "items": [
+  {
+   "id": "55dd4f5142613a95",
+   "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+   "link": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
+   "source": "Elastic Security Labs",
+   "type": "vendor-research",
+   "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.",
+   "published": "2026-12-18T23:42:23Z",
+   "tags": [
+    "threat-hunting",
+    "malware"
+   ]
+  },
   {
    "id": "990f4175d5b52358",
    "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
@@ -9,7 +22,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "general"
    ]
@@ -21,7 +34,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "general"
    ]
@@ -33,7 +46,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "general"
    ]
@@ -45,7 +58,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "general"
    ]
@@ -57,7 +70,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +82,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +94,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "general"
    ]
@@ -93,7 +106,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "general"
    ]
@@ -105,7 +118,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,7 +130,117 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T15:38:20Z",
+   "published": "2026-12-18T20:22:11Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8e65929329f3caa9",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "published": "2026-12-18T20:12:09Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "80944e86e4239b54",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "published": "2026-12-18T19:54:51Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "60eaf6ccf8c83ea7",
+   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "published": "2026-12-18T18:38:26Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "842f889b3c367a9f",
+   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+   "link": "https://therecord.media/italy-social-media-ban-children",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+   "published": "2026-12-18T18:32:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "3f7cfb7c7d371236",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts,…",
+   "published": "2026-12-18T17:45:31Z",
+   "tags": [
+    "malware",
+    "phishing"
+   ]
+  },
+  {
+   "id": "76687b0fff96a887",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited…",
+   "published": "2026-12-18T17:44:35Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "4dcd881bb007ca8e",
+   "title": "A not-so-secret key exposed every Govee smart device on the planet",
+   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "From smart lights to kettles and water timers, 37.6 million Govee devices were vulnerable to remote takeover.",
+   "published": "2026-12-18T17:10:47Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "715f3b40e6acdd1c",
+   "title": "Accelerating the transition to stronger cryptography",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+   "published": "2026-12-18T17:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "479426669976b6dd",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security…",
+   "published": "2026-12-18T17:00:00Z",
    "tags": [
     "general"
    ]
@@ -474,6 +597,18 @@
    ]
   },
   {
+   "id": "088f77620a6084c5",
+   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+   "source": "Google Project Zero",
+   "type": "vendor-research",
+   "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes…",
+   "published": "2026-12-18T08:00:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
    "id": "1cd8a463c6b19422",
    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
    "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
@@ -556,6 +691,18 @@
    "tags": [
     "vulnerabilities",
     "dfir"
+   ]
+  },
+  {
+   "id": "3818f5121552a717",
+   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "published": "2026-12-17T22:55:02Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -7806,130 +7953,99 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "53cd409a3d55a833",
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "published": "2026-12-04T19:18:19Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a6a8896269f952a5",
-   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-   "link": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-   "published": "2026-12-04T18:59:17Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "19945d1a6ce4dfc0",
-   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-   "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
-   "published": "2026-12-04T18:15:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7697a23da5fab55c",
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-   "published": "2026-12-04T18:09:49Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d5b6592f6215bbb0",
-   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
-   "link": "https://therecord.media/artificial-intelligence-doj-regulation",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
-   "published": "2026-12-04T17:30:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8d50f433820ea2af",
-   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-   "link": "https://isc.sans.edu/diary/rss/33576",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "About two weeks ago, the \"Java4Shell\" vulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability in Java&#;x26;#;39;s BASE64 decoder can be exploited by passing specially crafted BASE64 strings to a Java application. Web applications do, of…",
-   "published": "2026-12-04T17:26:31Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8c7df99845ca3be9",
-   "title": "DoorDash says AI tools used to steal user data",
-   "link": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "source": "The Record",
-   "type": "news",
-   "summary": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
-   "published": "2026-12-04T16:47:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "4b3aec135898504e",
-   "title": "November's Outages Are a Resilience Wake-up Call",
-   "link": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-   "published": "2026-12-04T16:25:19Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7609e1ac9654ef9f",
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according…",
-   "published": "2026-12-04T16:16:11Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "e97c56b5593ab9c2",
-   "title": "Extortion gang emails LifeStance patients a link to leaked data",
-   "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/extortion-gang-emails-lifestance-patients-a-link-to-leaked-data",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "The mental health provider confirmed a breach at one of its vendors and is urging patients to avoid links in the emails.",
-   "published": "2026-12-04T15:52:15Z",
-   "tags": [
-    "malware",
-    "ransomware"
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-152070",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup Improper Authorization Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Backup OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2027-01-01",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "vendor": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-146857",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab SQL Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "vendor": "Mitel",
+   "product": "MiCollab",
+   "name": "Mitel MiCollab OS Command Injection Vulnerability",
+   "added": "2026-12-18",
+   "due": "2026-12-21",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-151754",
    "vendor": "Barracuda Networks",
@@ -7974,96 +8090,6 @@
    "added": "2026-12-16",
    "due": "2026-12-19",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2024-3157",
-   "vendor": "Google",
-   "product": "Chromium",
-   "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-120017",
-   "vendor": "SAP",
-   "product": "NetWeaver AS ABAP and ABAP Platform",
-   "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-29927",
-   "vendor": "Vercel",
-   "product": "Next.js",
-   "name": "Vercel Next.js Improper Authorization Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-86934",
-   "vendor": "Claris",
-   "product": "FileMaker Server",
-   "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-58072",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-58073",
-   "vendor": "Veeam",
-   "product": "Service Provider Console",
-   "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-41225",
-   "vendor": "F5",
-   "product": "BIG-IP",
-   "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-54249",
-   "vendor": "Adobe",
-   "product": "Experience Manager",
-   "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4576",
-   "vendor": "Liferay",
-   "product": "Portal and DXP",
-   "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2025-4123",
-   "vendor": "Grafana",
-   "product": "Grafana",
-   "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-30",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -8101,7 +8127,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 44
+   "count": 43
   },
   {
    "name": "The Record",
@@ -8122,7 +8148,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 8
+   "count": 10
   },
   {
    "name": "Microsoft Security Response Center",
@@ -8145,7 +8171,7 @@
    "type": "vendor-research",
    "home": "https://googleprojectzero.blogspot.com",
    "status": "ok",
-   "count": 1
+   "count": 2
   },
   {
    "name": "CrowdStrike Blog",
@@ -8201,7 +8227,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Sophos News",

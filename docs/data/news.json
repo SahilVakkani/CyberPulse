@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:03:28Z",
+ "generated_at": "2026-12-18T08:39:00Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,7 +117,103 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T02:03:21Z",
+   "published": "2026-12-18T08:38:53Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d188e5713effe4b4",
+   "title": "1Password links November security breach to fake job interview",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+   "published": "2026-12-18T08:13:51Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "1817df35820351f1",
+   "title": "A new Rekoobe variant seen in the wild",
+   "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
+   "source": "Securelist (Kaspersky)",
+   "type": "vendor-research",
+   "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
+   "published": "2026-12-18T08:00:20Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "1cd8a463c6b19422",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
+   "published": "2026-12-18T06:04:58Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "2621a255233d0a9a",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a…",
+   "published": "2026-12-18T06:00:54Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "e20f692d93d667d9",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape…",
+   "published": "2026-12-18T05:21:43Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "7ad7d1ad5b679869",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of…",
+   "published": "2026-12-18T05:21:26Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "559a1aa04ff3deee",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed…",
+   "published": "2026-12-18T05:18:19Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "acf205766f61cb3f",
+   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+   "link": "https://isc.sans.edu/diary/rss/33640",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-18T03:05:10Z",
    "tags": [
     "general"
    ]
@@ -7806,90 +7902,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "e4c28b463b9e6f42",
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "published": "2026-12-04T08:38:40Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "1e6bab83f990ca0c",
-   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-   "link": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-   "published": "2026-12-04T08:02:45Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "924e41f241bd22b9",
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "published": "2026-12-04T07:37:14Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d90d73473f8a4743",
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed…",
-   "published": "2026-12-04T07:26:58Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f826bc33c8c8176e",
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber…",
-   "published": "2026-12-04T07:08:57Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "00eb51171ea8a03c",
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities…",
-   "published": "2026-12-04T04:19:14Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "4f71df926cda5635",
-   "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
-   "link": "https://isc.sans.edu/diary/rss/33574",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-04T02:30:12Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -8143,7 +8155,7 @@
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 7
+   "count": 8
   },
   {
    "name": "ESET WeLiveSecurity",

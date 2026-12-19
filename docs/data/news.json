@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:49:38Z",
+ "generated_at": "2026-12-19T04:17:38Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T23:49:34Z",
+   "published": "2026-12-19T04:17:31Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T23:49:34Z",
+   "published": "2026-12-19T04:17:31Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T23:49:34Z",
+   "published": "2026-12-19T04:17:31Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,79 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-18T23:49:34Z",
+   "published": "2026-12-19T04:17:31Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "36d6b416210ab2e5",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-19T04:17:31Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "896552123e668020",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-19T04:17:31Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ddd1c90d53036937",
+   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-19T04:17:31Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "57a353dc444aa1ff",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-19T04:17:31Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "0bbe5a7f6c920055",
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-19T04:17:31Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "7df29f131ed70119",
+   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+   "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-19T04:17:31Z",
    "tags": [
     "general"
    ]
@@ -60,66 +132,6 @@
    "published": "2026-12-18T23:49:34Z",
    "tags": [
     "vulnerabilities"
-   ]
-  },
-  {
-   "id": "36d6b416210ab2e5",
-   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-18T23:49:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "896552123e668020",
-   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-18T23:49:34Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ddd1c90d53036937",
-   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
-   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-18T23:49:34Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "57a353dc444aa1ff",
-   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-18T23:49:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0bbe5a7f6c920055",
-   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-18T23:49:34Z",
-   "tags": [
-    "general"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:08:39Z",
+ "generated_at": "2026-12-20T18:43:19Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,45 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T14:08:33Z",
+   "published": "2026-12-20T18:43:11Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "e31a255f46a91cf2",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "published": "2026-12-20T16:43:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "9b26e0db57448aee",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "published": "2026-12-20T16:22:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4c1e91f01a2ec832",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "published": "2026-12-20T15:26:44Z",
+   "tags": [
+    "threat-actors"
    ]
   },
   {
@@ -313,6 +349,18 @@
    "type": "news",
    "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
    "published": "2026-12-18T20:12:09Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d01a38becf658f0f",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "published": "2026-12-18T20:11:56Z",
    "tags": [
     "general"
    ]
@@ -7904,42 +7952,6 @@
    "tags": [
     "ransomware"
    ]
-  },
-  {
-   "id": "79b7166fde9a4797",
-   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-   "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
-   "published": "2026-12-06T18:36:49Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "af6bbfa027ecd5ce",
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-   "published": "2026-12-06T17:23:14Z",
-   "tags": [
-    "dfir"
-   ]
-  },
-  {
-   "id": "3873e33ee28e048a",
-   "title": "Monash IVF data breach exposes fertility, patient data",
-   "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-   "published": "2026-12-06T15:13:25Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -8114,7 +8126,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 43
+   "count": 44
   },
   {
    "name": "The Record",
@@ -8272,7 +8284,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -8280,7 +8292,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

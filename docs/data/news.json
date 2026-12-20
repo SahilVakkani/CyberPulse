@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:43:19Z",
+ "generated_at": "2026-12-20T22:10:28Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T18:43:11Z",
+   "published": "2026-12-20T22:10:21Z",
    "tags": [
     "general"
    ]
@@ -7915,42 +7915,6 @@
    "published": "2026-12-07T02:15:11Z",
    "tags": [
     "general"
-   ]
-  },
-  {
-   "id": "def52dc26a1174f6",
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "published": "2026-12-06T21:27:55Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "5493a6ec489d63e3",
-   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-   "link": "https://isc.sans.edu/diary/rss/33578",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "A new major Wireshark version was released: version 5.",
-   "published": "2026-12-06T21:21:01Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "aed2d28d20a6af93",
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-   "published": "2026-12-06T21:01:30Z",
-   "tags": [
-    "ransomware"
    ]
   }
  ],

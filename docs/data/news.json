@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:43:01Z",
+ "generated_at": "2026-12-20T14:08:39Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,21 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-20T07:42:56Z",
+   "published": "2026-12-20T14:08:33Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "d79cdbe81e4a2a56",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+   "published": "2026-12-20T11:00:00Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -8260,7 +8272,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -8268,7 +8280,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

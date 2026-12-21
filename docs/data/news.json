@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T01:29:17Z",
+ "generated_at": "2026-12-21T07:47:10Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,46 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T01:29:12Z",
+   "published": "2026-12-21T07:47:06Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "f22b26f961876ba7",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and…",
+   "published": "2026-12-21T07:27:23Z",
+   "tags": [
+    "threat-actors",
+    "phishing"
+   ]
+  },
+  {
+   "id": "922b219737d5c516",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "published": "2026-12-21T03:53:54Z",
+   "tags": [
+    "vulnerabilities",
+    "cloud-identity",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "f30dcf5586e9a9b3",
+   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "link": "https://isc.sans.edu/diary/rss/33642",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-21T02:05:17Z",
    "tags": [
     "general"
    ]
@@ -7879,42 +7918,6 @@
    "published": "2026-12-07T07:48:41Z",
    "tags": [
     "cloud-identity"
-   ]
-  },
-  {
-   "id": "21cec637880ad0d7",
-   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-   "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened…",
-   "published": "2026-12-07T06:16:21Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a8d91b3007eaadab",
-   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-   "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a…",
-   "published": "2026-12-07T05:42:14Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "31471b95732d5880",
-   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33580",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-07T02:15:11Z",
-   "tags": [
-    "general"
    ]
   }
  ],

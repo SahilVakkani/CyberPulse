@@ -1,7 +1,273 @@
 {
- "generated_at": "2026-12-22T14:51:58Z",
+ "generated_at": "2026-12-22T20:42:41Z",
  "demo": false,
  "items": [
+  {
+   "id": "990f4175d5b52358",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "78257cacf45b3184",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8f1de172c96b3178",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "15343638158ac5cd",
+   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
+   "link": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "36d6b416210ab2e5",
+   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "896552123e668020",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ddd1c90d53036937",
+   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "57a353dc444aa1ff",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "0bbe5a7f6c920055",
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "7df29f131ed70119",
+   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+   "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-22T20:42:36Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "b872206fd0433ccc",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "published": "2026-12-22T19:22:06Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "8f586e49341d874e",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+   "published": "2026-12-22T18:51:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "2011bb0ebc6def17",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "published": "2026-12-22T18:50:58Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "a93e102c773ad9a3",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "source": "The Record",
+   "type": "news",
+   "summary": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "published": "2026-12-22T18:14:00Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "b0131a4859cc532a",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got…",
+   "published": "2026-12-22T17:42:41Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "3e9c6ee4d1003fd5",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "link": "https://therecord.media/uk-labor-party-data-breach",
+   "source": "The Record",
+   "type": "news",
+   "summary": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+   "published": "2026-12-22T17:39:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4e3d83064b283916",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…",
+   "published": "2026-12-22T17:31:20Z",
+   "tags": [
+    "cloud-identity",
+    "phishing"
+   ]
+  },
+  {
+   "id": "d64fa61346b3619e",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+   "published": "2026-12-22T16:33:51Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "b40b894716086405",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "published": "2026-12-22T16:32:08Z",
+   "tags": [
+    "malware",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "dfc21351ab94020f",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "link": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+   "published": "2026-12-22T16:20:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "cd20216b17a8f3af",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "published": "2026-12-22T15:36:47Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "e492fc310c7cfb06",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "link": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "source": "The Record",
+   "type": "news",
+   "summary": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+   "published": "2026-12-22T15:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
   {
    "id": "a9c81dd8ebe701ea",
    "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
@@ -15,123 +281,15 @@
    ]
   },
   {
-   "id": "990f4175d5b52358",
-   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
+   "id": "7633dadf49bd0560",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI…",
+   "published": "2026-12-22T14:53:38Z",
    "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "78257cacf45b3184",
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8f1de172c96b3178",
-   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "15343638158ac5cd",
-   "title": "The Rise of ARTEX: How Security Leaders Must Respond",
-   "link": "https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "36d6b416210ab2e5",
-   "title": "CrowdStrike Responds to Mass Opportunistic Exploitation of CVE-2026-142748 (NemesIIS) Globally",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-responds-to-exploitation-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "896552123e668020",
-   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ddd1c90d53036937",
-   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
-   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "57a353dc444aa1ff",
-   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0bbe5a7f6c920055",
-   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7df29f131ed70119",
-   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
-   "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-22T14:51:51Z",
-   "tags": [
-    "general"
+    "cloud-identity"
    ]
   },
   {
@@ -273,6 +431,18 @@
    "source": "The Hacker News",
    "type": "news",
    "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security,…",
+   "published": "2026-12-22T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "cf9436cdbd7c1766",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These…",
    "published": "2026-12-22T12:00:00Z",
    "tags": [
     "vulnerabilities"
@@ -498,11 +668,11 @@
   },
   {
    "id": "cf3c713a18ac3a2c",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
    "source": "Dark Reading",
    "type": "news",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "published": "2026-12-21T23:18:38Z",
    "tags": [
     "general"
@@ -4296,18 +4466,6 @@
    ]
   },
   {
-   "id": "e34630868a0a7648",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient…",
-   "published": "2026-12-15T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "id": "22aca5320f7ead6a",
    "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
    "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
@@ -7858,249 +8016,27 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "4cbac8b793340025",
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-   "published": "2026-12-08T19:55:16Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8eda00cb7d4dd311",
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses,…",
-   "published": "2026-12-08T19:34:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "dedb8d5ba319d93c",
-   "title": "ClickFix campaign targets crypto users with AI coding agent",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data. The post ClickFix campaign targets crypto users with AI coding agent appeared first on…",
-   "published": "2026-12-08T19:31:32Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "bf2f6d03dd8d3059",
-   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-   "link": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-   "source": "The Record",
-   "type": "news",
-   "summary": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
-   "published": "2026-12-08T19:23:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2ce83e887d1b3d25",
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "published": "2026-12-08T19:03:53Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e6916d1668e271f7",
-   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-   "link": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
-   "published": "2026-12-08T18:58:50Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "7487c4e4811f333a",
-   "title": "New macOS malware hides remote access behind virtual display",
-   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "published": "2026-12-08T18:55:03Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "032368f92379bee8",
-   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "published": "2026-12-08T18:41:02Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "6db162d8f4f631a0",
-   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-   "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-   "published": "2026-12-08T18:37:33Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f5bcae1797f8c6cd",
-   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-   "link": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
-   "published": "2026-12-08T18:08:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "a4adf45fc6d347cc",
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-   "published": "2026-12-08T16:41:24Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2da8441cf1ff46d0",
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases…",
-   "published": "2026-12-08T16:41:03Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d366bcc090590666",
-   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-   "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
-   "published": "2026-12-08T16:29:40Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ed639c0bb888dc1f",
-   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-   "link": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI &…",
-   "published": "2026-12-08T16:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "96005a4e359cd3ac",
-   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
-   "link": "https://therecord.media/agco-agriculture-company-ptx-hacked",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
-   "published": "2026-12-08T15:45:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "65918cf439447841",
-   "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw",
-   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
-   "published": "2026-12-08T15:37:20Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "42e11bb13ddee50c",
-   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-   "published": "2026-12-08T15:35:21Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "747fb8ed275d27fa",
-   "title": "California lawmakers push aggressive new AI safety legislation",
-   "link": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The bill, released at the start of the state’s new legislative session, mandates that AI developers publish periodic reports documenting how much time they spend on model safety efforts and retain independent third-parties to assess them.",
-   "published": "2026-12-08T15:08:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "5391739d3b081f29",
-   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
-   "link": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
-   "published": "2026-12-08T15:02:56Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "02d9e4e0324b11e5",
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected…",
-   "published": "2026-12-08T15:01:11Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-138442",
+   "vendor": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "vendor": "Apple",
+   "product": "iOS and iPadOS",
+   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "added": "2026-12-22",
+   "due": "2026-12-25",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-152070",
    "vendor": "Acronis",
@@ -8217,24 +8153,6 @@
    "added": "2026-12-17",
    "due": "2026-12-20",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2022-32793",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2022-26771",
-   "vendor": "Apple",
-   "product": "Multiple Products",
-   "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-   "added": "2026-12-16",
-   "due": "2026-12-19",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -8272,7 +8190,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 48
+   "count": 47
   },
   {
    "name": "The Record",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:39:52Z",
+ "generated_at": "2026-12-22T00:09:19Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,155 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-21T17:39:47Z",
+   "published": "2026-12-22T00:09:14Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "c529b7d71ebbf889",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "type": "news",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…",
+   "published": "2026-12-21T23:05:56Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "3b27e6fce4fea946",
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "published": "2026-12-21T23:00:16Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4c7e808fe58bf65f",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+   "published": "2026-12-21T22:15:05Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "0453a29beff9f6c3",
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "published": "2026-12-21T21:48:37Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4dd8e20cb6ef8472",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+   "published": "2026-12-21T21:20:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4280acacd89b4f79",
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "published": "2026-12-21T21:02:55Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8aac241eac87d4aa",
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "published": "2026-12-21T19:31:58Z",
+   "tags": [
+    "malware",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "58779bbaf7ae3142",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+   "published": "2026-12-21T19:02:59Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "dfc95b7439e7db3d",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited…",
+   "published": "2026-12-21T18:53:31Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "9adcd3568737c0bc",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first…",
+   "published": "2026-12-21T18:33:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "9559a4de8ecef263",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming…",
+   "published": "2026-12-21T18:09:44Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "31472bf1e9224a6e",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the…",
+   "published": "2026-12-21T17:56:57Z",
+   "tags": [
+    "threat-actors",
+    "phishing"
    ]
   },
   {
@@ -144,6 +290,18 @@
    "published": "2026-12-21T16:59:49Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "fafce131718cec91",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks…",
+   "published": "2026-12-21T16:48:41Z",
+   "tags": [
+    "threat-actors"
    ]
   },
   {
@@ -199,6 +357,18 @@
    "id": "cee293d629becc94",
    "title": "Coinbase data breach exposes customer KYC verification information",
    "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "published": "2026-12-21T15:26:55Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "7bc36d9fc6b69f95",
+   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
    "source": "BleepingComputer",
    "type": "news",
    "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
@@ -7962,154 +8132,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "7e96157f97ef3c1b",
-   "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
-   "link": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42 .",
-   "published": "2026-12-07T23:00:42Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "ea24c16257a0ecc7",
-   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-   "published": "2026-12-07T22:53:21Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "6f738bba5922a48e",
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-   "published": "2026-12-07T22:32:02Z",
-   "tags": [
-    "malware",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "cf2ee3bf2ebd8072",
-   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-   "published": "2026-12-07T22:15:18Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "2a97e2a3b2a6ebb7",
-   "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33584",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now. We build upon what we experience and those who work with us. I often talk about standing on the shoulders of giants and needing to…",
-   "published": "2026-12-07T21:49:52Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "167a8a0811fe2883",
-   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-   "published": "2026-12-07T21:35:47Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "0f7f2092f5aba774",
-   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
-   "link": "https://therecord.media/australia-under-16-social-media-ban-meta",
-   "source": "The Record",
-   "type": "news",
-   "summary": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
-   "published": "2026-12-07T20:44:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "cc94864bdd52d73a",
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-   "published": "2026-12-07T20:30:40Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ea1e6a89dfe2cdb6",
-   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-   "link": "https://isc.sans.edu/diary/rss/33582",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "If you&#;x26;#;39;ve been reading any cybersecurity marketing lately, you will have been told that Agentic Offensive Frameworks (AOFs) are about to rewrite the threat landscape. Every vendor has a story about autonomous AI attackers and the dangers they pose, and every story…",
-   "published": "2026-12-07T20:05:35Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "4f7e68e6c7ce423f",
-   "title": "HashiCorp GitHub breach exposes keys used to publish software",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-   "published": "2026-12-07T18:25:28Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ac8b0746c5c2eae7",
-   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-   "published": "2026-12-07T18:20:28Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d045c31613bfc344",
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human…",
-   "published": "2026-12-07T17:50:04Z",
-   "tags": [
-    "cloud-identity",
-    "threat-actors"
-   ]
   }
  ],
  "kev": [
@@ -8270,7 +8292,7 @@
    "type": "news",
    "home": "https://krebsonsecurity.com",
    "status": "ok",
-   "count": 3
+   "count": 4
   },
   {
    "name": "SecurityWeek",
@@ -8284,7 +8306,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 48
+   "count": 47
   },
   {
    "name": "The Record",

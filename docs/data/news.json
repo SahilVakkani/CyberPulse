@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:09:19Z",
+ "generated_at": "2026-12-22T06:56:24Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,80 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T00:09:14Z",
+   "published": "2026-12-22T06:56:20Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "95d00e6606e807f4",
+   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33648",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "Being based in Belgium, I&#;x26;#;39;m directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The cutoff was first…",
+   "published": "2026-12-22T06:48:16Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "faf1780da4d82ad2",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when…",
+   "published": "2026-12-22T02:39:40Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "abccb1d5f0ad87de",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under…",
+   "published": "2026-12-22T02:28:11Z",
+   "tags": [
+    "cloud-identity",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "42169fa881ffab7e",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
+   "published": "2026-12-22T02:26:28Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "012d6d54ebf415e2",
+   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
+   "link": "https://isc.sans.edu/diary/rss/33646",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "",
+   "published": "2026-12-22T02:00:02Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "9643fec95523c772",
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
+   "published": "2026-12-22T02:00:00Z",
    "tags": [
     "general"
    ]
@@ -390,6 +463,18 @@
    ]
   },
   {
+   "id": "eeeaede51df33f34",
+   "title": "AI, quantum computers and your encryption: What changed and what to do now",
+   "link": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/",
+   "source": "ESET WeLiveSecurity",
+   "type": "vendor-research",
+   "summary": "AI models found new cracks in the math behind encryption, governments told organizations to hurry, and big tech pulled its deadlines forward. Here is what happened, how worried you should be, and what to do about it.",
+   "published": "2026-12-21T15:07:49Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
    "id": "d98fb7b1696184fb",
    "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
    "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
@@ -651,6 +736,18 @@
    "published": "2026-12-21T10:00:34Z",
    "tags": [
     "malware"
+   ]
+  },
+  {
+   "id": "9d9a98d6ddc6f423",
+   "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/",
+   "source": "ESET WeLiveSecurity",
+   "type": "vendor-research",
+   "summary": "AI lets businesses build more with less, even without technical expertise. But what happens when the ability to create technology outpaces the ability to secure it?",
+   "published": "2026-12-21T10:00:00Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -8096,42 +8193,6 @@
    "tags": [
     "malware"
    ]
-  },
-  {
-   "id": "3da0b34c8060449f",
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693…",
-   "published": "2026-12-08T06:10:57Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f849f25593a2473e",
-   "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
-   "link": "https://isc.sans.edu/diary/rss/33586",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-08T02:00:03Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6a72d12fd233fffc",
-   "title": "AARP takes systems offline over AI-related security concerns",
-   "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-   "published": "2026-12-08T01:25:53Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -8392,7 +8453,7 @@
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 13
+   "count": 15
   },
   {
    "name": "Check Point Research",

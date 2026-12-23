@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-23T15:35:18Z",
+ "generated_at": "2026-12-23T21:07:32Z",
  "demo": false,
  "items": [
+  {
+   "id": "59c0cccf8051e534",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "",
+   "published": "2027-02-09T16:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
   {
    "id": "990f4175d5b52358",
    "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
@@ -9,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -21,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -33,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -45,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -57,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -81,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -93,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
    ]
@@ -117,9 +129,166 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T15:35:11Z",
+   "published": "2026-12-23T21:07:28Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "213f4ab6d70fa2ca",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "published": "2026-12-23T20:56:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "32a326985973d245",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "published": "2026-12-23T20:19:22Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "5e71ec480592766d",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "published": "2026-12-23T20:00:16Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "0754c253199f9fae",
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "link": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "published": "2026-12-23T20:00:00Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "81ab2af2103da570",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077…",
+   "published": "2026-12-23T19:36:16Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "c14f20ea4642d6a0",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "published": "2026-12-23T18:33:14Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "eddce57f8f85b865",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "published": "2026-12-23T17:40:49Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e6213f203961e8da",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "published": "2026-12-23T17:05:31Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "8c199f247f37ffec",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over…",
+   "published": "2026-12-23T16:50:51Z",
+   "tags": [
+    "malware",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "e893e1ee6018eb1c",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+   "published": "2026-12-23T16:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "280c9be8135b12c9",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it…",
+   "published": "2026-12-23T16:09:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "def381b684154088",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with…",
+   "published": "2026-12-23T15:43:25Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "f53af1ab990dfbd1",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that…",
+   "published": "2026-12-23T15:29:06Z",
+   "tags": [
+    "malware"
    ]
   },
   {
@@ -242,6 +411,18 @@
    "published": "2026-12-23T12:01:00Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "f4d5056330572427",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy…",
+   "published": "2026-12-23T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -7148,18 +7329,6 @@
    ]
   },
   {
-   "id": "2ab185040f3732ef",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "id": "13e6b789b77c0b8f",
    "title": "Systerel S2OPC",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
@@ -7630,181 +7799,45 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "c85185f570363ad8",
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "published": "2026-12-09T20:57:15Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "ec4d3306f132410f",
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "published": "2026-12-09T20:11:08Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e0704e3bd13be13c",
-   "title": "When the web shell never lands: Detecting NemesIIS and iis2bleed",
-   "link": "https://www.elastic.co/security-labs/threat-command/nemesiis-iis2bleed-detection",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "Two new ES|QL rules catch NemesIIS and iis2bleed exploit attempts in IIS access and error logs. IIS does not log the Range header that iis2bleed hides in, so we show you how to turn that on first.",
-   "published": "2026-12-09T20:08:01Z",
-   "tags": [
-    "threat-hunting",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "71c51444667fa767",
-   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-   "link": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-   "source": "The Record",
-   "type": "news",
-   "summary": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
-   "published": "2026-12-09T19:51:56Z",
-   "tags": [
-    "vulnerabilities",
-    "dfir"
-   ]
-  },
-  {
-   "id": "b24b17d7ac8c71a0",
-   "title": "CrowdStrike Named a Leader in the 2026 Frost Radar™ for Endpoint Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-09T18:44:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f968ecd8c70f6289",
-   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-   "link": "https://isc.sans.edu/diary/rss/33592",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.",
-   "published": "2026-12-09T18:20:17Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f3923ece83c85e9f",
-   "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-   "link": "https://isc.sans.edu/diary/rss/33594",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
-   "published": "2026-12-09T18:12:08Z",
-   "tags": [
-    "threat-hunting",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "bb5486b6849e3a9e",
-   "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
-   "link": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .",
-   "published": "2026-12-09T17:40:58Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "ccc788a835788dd5",
-   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
-   "link": "https://therecord.media/texas-bank-cyberattack-ransomware",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
-   "published": "2026-12-09T17:30:00Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "9bb4bb039a5deb8e",
-   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
-   "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is…",
-   "published": "2026-12-09T17:28:54Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "c80671ee59ea1f70",
-   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-   "published": "2026-12-09T16:58:35Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c5b23658085bb76d",
-   "title": "Update Chrome to fix six critical vulnerabilities",
-   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-six-critical-vulnerabilities",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Google’s latest Chrome update includes 273 security fixes. Six of the flaws are rated critical.",
-   "published": "2026-12-09T16:33:04Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "81dfed710ef942cc",
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-   "published": "2026-12-09T15:52:58Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "39a3bbac228d4b94",
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-   "published": "2026-12-09T15:41:45Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-156442",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "vendor": "Quantum",
+   "product": "CatDV",
+   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-125615",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-144980",
+   "vendor": "Six Apart",
+   "product": "Movable Type",
+   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "added": "2026-12-23",
+   "due": "2026-12-26",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-138442",
    "vendor": "ServiceNow",
@@ -7903,42 +7936,6 @@
    "added": "2026-12-18",
    "due": "2026-12-21",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-155112",
-   "vendor": "Mitel",
-   "product": "MiCollab",
-   "name": "Mitel MiCollab OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2026-12-21",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-151754",
-   "vendor": "Barracuda Networks",
-   "product": "Email Security Gateway (ESG)",
-   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-154269",
-   "vendor": "Drupal",
-   "product": "Core",
-   "name": "Drupal Core Missing Authorization Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-133146",
-   "vendor": "Ping Identity",
-   "product": "PingAM",
-   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-   "added": "2026-12-17",
-   "due": "2026-12-20",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -7976,7 +7973,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 45
+   "count": 46
   },
   {
    "name": "The Record",
@@ -8034,7 +8031,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Cisco Talos",
@@ -8076,7 +8073,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Sophos News",

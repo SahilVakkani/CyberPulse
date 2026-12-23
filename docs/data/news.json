@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T20:42:41Z",
+ "generated_at": "2026-12-23T01:06:16Z",
  "demo": false,
  "items": [
   {
@@ -9,7 +9,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,57 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-22T20:42:36Z",
+   "published": "2026-12-23T01:06:11Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "93c902b0e029381c",
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "link": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+   "published": "2026-12-22T23:00:48Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "51f151ad4a65d35d",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "published": "2026-12-22T22:32:06Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "27073030255c6fe8",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "published": "2026-12-22T22:27:55Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "084bd074643d6dae",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "published": "2026-12-22T21:25:12Z",
+   "tags": [
+    "cloud-identity"
    ]
   },
   {
@@ -7870,152 +7918,6 @@
    "tags": [
     "threat-actors"
    ]
-  },
-  {
-   "id": "a1a2256693cab4e7",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "source": "Krebs on Security",
-   "type": "news",
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to…",
-   "published": "2026-12-09T00:42:14Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "daf1d7ce4eb859c6",
-   "title": "UK launches long-delayed National Cyber Action Plan",
-   "link": "https://therecord.media/uk-national-cyber-action-plan",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures.",
-   "published": "2026-12-09T00:00:00Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "d889040e26031521",
-   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
-   "published": "2026-12-08T22:56:57Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e686b76762616d4a",
-   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-   "published": "2026-12-08T22:35:06Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "dfc49212c98e4535",
-   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-   "published": "2026-12-08T22:26:09Z",
-   "tags": [
-    "cloud-identity",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "7b2ff2109bf270ed",
-   "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
-   "link": "https://isc.sans.edu/diary/rss/33588",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "Microsoft today published patches for 1,329 vulnerabilities. Two of these vulnerabilities are already being exploited, and two others have already been made public. 107 of the vulnerabilities are marked as critical. This continues the recent trend of large Patch Tuesday…",
-   "published": "2026-12-08T22:19:54Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "22e2fb28a2b55c54",
-   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
-   "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
-   "published": "2026-12-08T21:55:55Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "69d7bd5c165b96de",
-   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-   "link": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-   "source": "Cisco Talos",
-   "type": "vendor-research",
-   "summary": "Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as \"critical.\" Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in…",
-   "published": "2026-12-08T21:47:53Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "fe5433e1a1e53ad6",
-   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-   "published": "2026-12-08T21:38:32Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "4fa53557e6425b65",
-   "title": "UK unveils rules to ban children under 16 from social media starting in May",
-   "link": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
-   "published": "2026-12-08T21:30:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "fd2e93ce955a9adb",
-   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-   "published": "2026-12-08T21:19:05Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "2bc4ae3d49c21a0f",
-   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-   "published": "2026-12-08T20:55:48Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -8176,7 +8078,7 @@
    "type": "news",
    "home": "https://krebsonsecurity.com",
    "status": "ok",
-   "count": 4
+   "count": 3
   },
   {
    "name": "SecurityWeek",
@@ -8190,7 +8092,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 47
+   "count": 45
   },
   {
    "name": "The Record",
@@ -8248,14 +8150,14 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Cisco Talos",
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 6
+   "count": 5
   },
   {
    "name": "SentinelOne Labs",

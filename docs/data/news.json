@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:42:02Z",
+ "generated_at": "2026-12-24T08:25:24Z",
  "demo": false,
  "items": [
   {
@@ -21,19 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "78257cacf45b3184",
-   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "general"
    ]
@@ -45,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "general"
    ]
@@ -57,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "general"
    ]
@@ -69,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "general"
    ]
@@ -93,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "general"
    ]
@@ -105,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T01:41:57Z",
+   "published": "2026-12-24T08:25:17Z",
    "tags": [
     "general"
    ]
@@ -126,6 +114,79 @@
    "id": "7df29f131ed70119",
    "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
    "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-24T08:25:17Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "19e1d2c0c17a5528",
+   "title": "ARTEX Has Called In Your Access Debt",
+   "link": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-24T08:25:17Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "37ef9f0cb0a3cf78",
+   "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+   "link": "https://securelist.com/operation-system-vulnerability-management/122477/",
+   "source": "Securelist (Kaspersky)",
+   "type": "vendor-research",
+   "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
+   "published": "2026-12-24T08:00:08Z",
+   "tags": [
+    "malware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "380b317eaf5559ca",
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge…",
+   "published": "2026-12-24T06:32:03Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ff47f520d740a750",
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+   "published": "2026-12-24T06:29:15Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "c3b19866b4e38964",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities…",
+   "published": "2026-12-24T05:48:28Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "78257cacf45b3184",
+   "title": "CrowdStrike Advances Open Standards for AI Agent Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-advances-open-standards-ai-agent-security/",
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
@@ -7629,140 +7690,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "169096ff3e80fdec",
-   "title": "Preparing for Post-Quantum Cryptography: What Enterprises Can Do Today",
-   "link": "https://www.crowdstrike.com/en-us/blog/preparing-for-post-quantum-cryptography/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-10T08:06:38Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "98cf905f3ac6a818",
-   "title": "Falcon Exposure Management Introduces Compensating Control Awareness",
-   "link": "https://www.crowdstrike.com/en-us/blog/falcon-exposure-management-compensating-control-awareness/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-10T08:06:38Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "081b0cf5ae6e8a5a",
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states.…",
-   "published": "2026-12-10T08:01:11Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b9bd5c62ea7cb591",
-   "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
-   "link": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html",
-   "source": "Google Project Zero",
-   "type": "vendor-research",
-   "summary": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these…",
-   "published": "2026-12-10T08:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9258b8cd722fecce",
-   "title": "Can Macs get viruses? How to tell and what to do",
-   "link": "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "Macs may have a reputation for strong security, but they're not immune to malware. Here's how to spot the warning signs and keep your device safe.",
-   "published": "2026-12-10T08:00:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "421b0cb417cb95d5",
-   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-   "link": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-   "published": "2026-12-10T07:40:54Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e25416299ef791a7",
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-   "published": "2026-12-10T07:35:31Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "921bc8301b099a2b",
-   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-   "link": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a…",
-   "published": "2026-12-10T07:27:01Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "5023c3acf983c4e7",
-   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-   "link": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global…",
-   "published": "2026-12-10T06:41:22Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "d9556e38583ac45e",
-   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web…",
-   "published": "2026-12-10T06:25:53Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "226662514f447c08",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam…",
-   "published": "2026-12-10T06:20:08Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -7981,7 +7908,7 @@
    "type": "vendor-research",
    "home": "https://googleprojectzero.blogspot.com",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   {
    "name": "CrowdStrike Blog",
@@ -8023,7 +7950,7 @@
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 16
+   "count": 15
   },
   {
    "name": "Check Point Research",
@@ -8095,7 +8022,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -8103,7 +8030,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T21:07:32Z",
+ "generated_at": "2026-12-24T01:42:02Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,43 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-23T21:07:28Z",
+   "published": "2026-12-24T01:41:57Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "3b653e803c63686d",
+   "title": "2026 Wrapped: Unit 42 Insights Edition",
+   "link": "https://unit42.paloaltonetworks.com/2026-insights-wrapped/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .",
+   "published": "2026-12-23T23:00:36Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "a6dd26e2925d3123",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared…",
+   "published": "2026-12-23T22:22:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "bbafc4e6bd923696",
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "source": "The Record",
+   "type": "news",
+   "summary": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "published": "2026-12-23T21:25:00Z",
    "tags": [
     "general"
    ]
@@ -7727,78 +7763,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "151c951ed8f922ff",
-   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-   "link": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-   "source": "Cisco Talos",
-   "type": "vendor-research",
-   "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.",
-   "published": "2026-12-10T00:22:19Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "022dcbb719823460",
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-   "published": "2026-12-09T23:05:10Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "e21152bc5a031d80",
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "link": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in Cybersecurity appeared first on SecurityWeek .",
-   "published": "2026-12-09T23:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "050ac2fef7a304d1",
-   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-   "published": "2026-12-09T22:52:05Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "adc3903af75a5c91",
-   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-   "link": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
-   "published": "2026-12-09T21:32:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "06df7ce7ac790ff3",
-   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-   "published": "2026-12-09T21:14:07Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -7973,7 +7937,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 46
+   "count": 44
   },
   {
    "name": "The Record",
@@ -8031,14 +7995,14 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Cisco Talos",
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 5
+   "count": 4
   },
   {
    "name": "SentinelOne Labs",
@@ -8131,7 +8095,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -8139,7 +8103,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T08:25:24Z",
+ "generated_at": "2026-12-24T15:51:18Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,237 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T08:25:17Z",
+   "published": "2026-12-24T15:51:11Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ebb75d44fa760a2f",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "published": "2026-12-24T15:00:00Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "fa02de0bf3ed1d57",
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "published": "2026-12-24T14:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "36b882b9de62b4d6",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with…",
+   "published": "2026-12-24T14:09:37Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "85146fb91c0115b9",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get…",
+   "published": "2026-12-24T14:06:20Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "0bdc250ceaea2aed",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "published": "2026-12-24T14:00:43Z",
+   "tags": [
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "bd6b6eeac87266d8",
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "published": "2026-12-24T14:00:33Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "a6c398fd22381bf2",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "published": "2026-12-24T13:02:50Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "b43b7dbabbc0b224",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "published": "2026-12-24T12:34:14Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d701f336a61ad901",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "published": "2026-12-24T12:25:47Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "4586c4d4f4e2d9c7",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+   "published": "2026-12-24T12:19:04Z",
+   "tags": [
+    "vulnerabilities",
+    "cloud-identity",
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "b72ee36511714ebe",
+   "title": "Anthropic’s 222 Cryptography Research Results",
+   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and…",
+   "published": "2026-12-24T12:07:46Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "9aa8754a9fa31693",
+   "title": "How to set up your new phone safely this Christmas",
+   "link": "https://www.malwarebytes.com/blog/how-to/2026/12/how-to-set-up-your-new-phone-safely-this-christmas",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "The first hour with a new phone decides how safe it will be. Here's how to move your data without losing anything, lock it down, and set up a child's first phone.",
+   "published": "2026-12-24T11:49:33Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "d46863fba7acdc6d",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "published": "2026-12-24T10:50:25Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "880d98c082a89ff7",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "published": "2026-12-24T09:49:51Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "f9723d4f526d4075",
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "link": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "source": "The Record",
+   "type": "news",
+   "summary": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+   "published": "2026-12-24T09:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "5d6d007f96a13f71",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named…",
+   "published": "2026-12-24T09:24:19Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d888781c5acce011",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via…",
+   "published": "2026-12-24T09:24:16Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "fa3f40e02d22658f",
+   "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
+   "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "Malwarebytes Premium Security was the only product to earn Level 1 Certification in every MRG Effitas consumer security assessment this year.",
+   "published": "2026-12-24T09:06:11Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "96e5a290c4bb9bda",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "link": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .",
+   "published": "2026-12-24T08:59:53Z",
    "tags": [
     "general"
    ]
@@ -205,6 +435,18 @@
    "published": "2026-12-23T23:00:36Z",
    "tags": [
     "threat-actors"
+   ]
+  },
+  {
+   "id": "330d95eb94a7d084",
+   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "published": "2026-12-23T22:51:14Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -7219,477 +7461,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "3ba0d9d6af5088c1",
-   "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
-   "link": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-   "source": "Check Point Research",
-   "type": "vendor-research",
-   "summary": "As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and…",
-   "published": "2026-12-10T15:38:28Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "913a412e7d9f6607",
-   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
-   "link": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads. The post Exploitation of NemesIIS .NET Framework Flaw Surges appeared first on SecurityWeek .",
-   "published": "2026-12-10T15:31:31Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "ba0b32ef745471ae",
-   "title": "Lattice loader uses Deno to deliver RATs to Windows PCs",
-   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/lattice-loader-uses-deno-to-deliver-rats-to-windows-pcs",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "We traced how Lattice uses an executable built with Deno to deliver a remote access Trojan that can let attackers control a Windows PC.",
-   "published": "2026-12-10T15:27:55Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "e0da2740761a6f8e",
-   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-   "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek .",
-   "published": "2026-12-10T14:28:05Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e4915617cbe5d4fa",
-   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-   "link": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.",
-   "published": "2026-12-10T14:21:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "82e3c5a66d328a2c",
-   "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-   "link": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.",
-   "published": "2026-12-10T14:10:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "fc8150cb31ac7f64",
-   "title": "Nestlé confirms cyberattack impacting customer, partner data",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-   "published": "2026-12-10T14:04:41Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "1cd8bdcd92662058",
-   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber…",
-   "published": "2026-12-10T14:00:57Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "ffaf797e8ad1f9bc",
-   "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
-   "link": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
-   "source": "Securelist (Kaspersky)",
-   "type": "vendor-research",
-   "summary": ".NET, CVE-2026-142748, Microsoft, Microsoft Windows, NemesIIS, Vulnerabilities and exploits, Zero-day vulnerabilities",
-   "published": "2026-12-10T14:00:31Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e71878e10974eeee",
-   "title": "Malwarebytes earns PCMag Editors’ Choice, five Readers’ Choice wins, and a perfect AV-TEST score",
-   "link": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-pcmag-editors-choice-five-readers-choice-wins-and-a-perfect-av-test-score",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "PCMag readers picked Malwarebytes as their favorite PC security suite for the second year running. See what else stood out in the latest reviews and tests.",
-   "published": "2026-12-10T14:00:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "5913593d48b3ca47",
-   "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
-   "link": "https://www.eset.com/blog/en/research/predictions-2027/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "From autonomous AI agents and increasingly scalable cyberattacks to shifting geopolitical priorities, ESET experts reveal what could shape the cybersecurity landscape in 2027.",
-   "published": "2026-12-10T13:37:53Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "aaf0b90572f2548e",
-   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-   "link": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .",
-   "published": "2026-12-10T13:25:16Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d5d6e766b0651416",
-   "title": "New Mac malware hides your browser from you while hackers use it",
-   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/new-mac-malware-hides-your-browser-from-you-while-hackers-use-it",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Disguised as a TradingView installer, LawfulRAT can hijack signed-in accounts and redirect crypto payments.",
-   "published": "2026-12-10T13:00:54Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "a52a5978c310e8d8",
-   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-   "link": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first…",
-   "published": "2026-12-10T12:29:25Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6f35db08a1d7117c",
-   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-   "published": "2026-12-10T12:15:11Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d398c690e39d4399",
-   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
-   "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
-   "published": "2026-12-10T12:14:25Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "18bd58b2a1f4a02e",
-   "title": "Character.ai Wants to Sell Its Personal Data",
-   "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as a valuable asset in a bankruptcy proceeding.",
-   "published": "2026-12-10T12:03:43Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "13e6b789b77c0b8f",
-   "title": "Systerel S2OPC",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0| CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9c1670c01a95be81",
-   "title": "Sunhillo Sureline",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline CVSS Vendor Equipment v3…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "5e6ed66deb37afcc",
-   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis /…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "53777930c58a18b7",
-   "title": "Dynon SkyView HDX EFIS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected:…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "11bf59710d5ada24",
-   "title": "Sungrow Logger1000A",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "16825669975ff53c",
-   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992,…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a1bae5baed158a01",
-   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9330b5f9d1ccbb1d",
-   "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a248d9f05fd70f8f",
-   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition…",
-   "published": "2026-12-10T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "1522cb50efcf24ac",
-   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
-   "link": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-   "published": "2026-12-10T11:32:54Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "4d0f115b6452cdf0",
-   "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.",
-   "published": "2026-12-10T11:20:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "11f6e9ca51d75969",
-   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
-   "link": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents,…",
-   "published": "2026-12-10T11:19:29Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d315ea190eeb86a1",
-   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
-   "link": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control…",
-   "published": "2026-12-10T11:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6decf2022111c41e",
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-   "published": "2026-12-10T10:52:26Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "4edbbf511c978b18",
-   "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
-   "link": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
-   "published": "2026-12-10T10:48:14Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "5e146d23aaed2edd",
-   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-   "link": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
-   "published": "2026-12-10T10:47:11Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9c30a7e47502a9e3",
-   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
-   "link": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. \"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command…",
-   "published": "2026-12-10T10:45:54Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "79399f7df1e66bc0",
-   "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33598",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-10T10:35:11Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b26483ad620782ba",
-   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
-   "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-   "published": "2026-12-10T10:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c3e8ed12efb00364",
-   "title": "Shadow AI: When employees become the IT department",
-   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "Your next data leak could start with a helpful AI prompt.",
-   "published": "2026-12-10T10:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c7bf1a67ef6eb771",
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
-   "published": "2026-12-10T09:44:22Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f42e019d3dca2558",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
-   "published": "2026-12-10T08:40:20Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -7864,7 +7635,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 44
+   "count": 46
   },
   {
    "name": "The Record",
@@ -7950,21 +7721,21 @@
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 15
+   "count": 13
   },
   {
    "name": "Check Point Research",
    "type": "vendor-research",
    "home": "https://research.checkpoint.com",
    "status": "ok",
-   "count": 3
+   "count": 2
   },
   {
    "name": "Elastic Security Labs",
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Sophos News",
@@ -7972,7 +7743,7 @@
    "home": "https://news.sophos.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed"
+   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed?utm_source=perplexity%3Futm_source%3Dperplexity"
   },
   {
    "name": "Malwarebytes Labs",

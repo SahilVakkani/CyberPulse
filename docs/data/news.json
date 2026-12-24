@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T15:51:18Z",
+ "generated_at": "2026-12-24T21:05:35Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,34 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T15:51:11Z",
+   "published": "2026-12-24T21:05:32Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "ffab61f442dd4d1c",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "published": "2026-12-24T20:35:45Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "c56c5ab286a00876",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company…",
+   "published": "2026-12-24T16:02:30Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
    ]
   },
   {
@@ -439,7 +464,7 @@
   },
   {
    "id": "330d95eb94a7d084",
-   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
    "source": "Dark Reading",
    "type": "news",
@@ -531,6 +556,18 @@
    "published": "2026-12-23T19:36:16Z",
    "tags": [
     "vulnerabilities"
+   ]
+  },
+  {
+   "id": "b2ee2c5edb0a4f82",
+   "title": "Healthcare Gets New AI-Focused Playbooks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "published": "2026-12-23T18:49:38Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -7207,260 +7244,6 @@
    "tags": [
     "malware"
    ]
-  },
-  {
-   "id": "7d6af53ad999b478",
-   "title": "Who Knew DNA Could Secure Data Storage?",
-   "link": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-   "published": "2026-12-10T20:38:29Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "901aa98df3c5d5a8",
-   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-   "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact. The post From first alert to verified outcome: How to operationalize Microsoft Perception appeared first on…",
-   "published": "2026-12-10T20:37:18Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b63fc48dd6130d37",
-   "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33600",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-10T20:25:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "df5ee73f28a96a51",
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-   "published": "2026-12-10T20:18:19Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "dd636aac1d234bd7",
-   "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
-   "link": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
-   "published": "2026-12-10T20:00:00Z",
-   "tags": [
-    "threat-hunting",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a5106e5cf59764cc",
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-   "published": "2026-12-10T19:39:59Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "ec1a682247b7542a",
-   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-   "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-   "published": "2026-12-10T19:38:50Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b67859070c66fc95",
-   "title": "Cyberattacks hit unemployment systems in at least 17 US states",
-   "link": "https://www.malwarebytes.com/blog/news/2026/12/cyberattacks-hit-unemployment-systems-in-at-least-17-us-states",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "States reported a spike in claims filed in the names of people who had died, along with unusual changes to claimants’ bank details.",
-   "published": "2026-12-10T19:17:17Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "5b9b6a026643be80",
-   "title": "Planning for the holidays, and your next cybersecurity event",
-   "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-   "source": "Cisco Talos",
-   "type": "vendor-research",
-   "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
-   "published": "2026-12-10T19:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "fd233be8ebdc6e91",
-   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-   "link": "https://therecord.media/national-cyber-director-trump",
-   "source": "The Record",
-   "type": "news",
-   "summary": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
-   "published": "2026-12-10T18:45:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e05dc292a20c9694",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative…",
-   "published": "2026-12-10T18:44:25Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d0c96d02323b03b4",
-   "title": "Malicious Chrome extension secretly redirects your bank transfer",
-   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "WalletLink can swap out the account number and even increase the amount, while you still see the payment info you entered.",
-   "published": "2026-12-10T18:34:17Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "781c85401a2df1e7",
-   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-   "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper…",
-   "published": "2026-12-10T18:18:28Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "2871dee3b19355ff",
-   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between…",
-   "published": "2026-12-10T18:07:02Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "5788999d8be2ccbc",
-   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses…",
-   "published": "2026-12-10T17:43:18Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "34dab9bee9c452b8",
-   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys, eBPF-based Linux attacks, and Windows persistence techniques.…",
-   "published": "2026-12-10T17:28:06Z",
-   "tags": [
-    "threat-hunting",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "2ed658a90509069c",
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-   "published": "2026-12-10T17:14:11Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "b602cb807d4eb619",
-   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
-   "link": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
-   "source": "The Record",
-   "type": "news",
-   "summary": "In a letter addressed to Patel on Wednesday, Rep. Jamie Raskin of Maryland asked him to appear before the committee by the end of the year.",
-   "published": "2026-12-10T17:09:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "72e53689ac895c80",
-   "title": "Anthropic reins in Claude as Microsoft urges Congress to head off AI doomsday",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/12/anthropic-reins-in-claude-as-microsoft-urges-congress-to-head-off-ai-doomsday",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "With weaknesses in cryptography already in use, Anthropic tightens Claude’s encryption rules as Microsoft calls for AI safety laws.",
-   "published": "2026-12-10T17:04:55Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "a32131493ca9c317",
-   "title": "Emperador Ransomware Attack Spills From One Company to Another",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
-   "published": "2026-12-10T16:33:02Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "7e2d51d3e332304e",
-   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-   "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of…",
-   "published": "2026-12-10T16:23:21Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -7635,7 +7418,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 46
+   "count": 44
   },
   {
    "name": "The Record",
@@ -7700,7 +7483,7 @@
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 4
+   "count": 3
   },
   {
    "name": "SentinelOne Labs",
@@ -7735,7 +7518,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Sophos News",
@@ -7743,7 +7526,7 @@
    "home": "https://news.sophos.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed?utm_source=perplexity%3Futm_source%3Dperplexity"
+   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed"
   },
   {
    "name": "Malwarebytes Labs",

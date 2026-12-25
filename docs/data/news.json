@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T16:18:42Z",
+ "generated_at": "2026-12-25T21:27:21Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,43 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T16:18:38Z",
+   "published": "2026-12-25T21:27:14Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e24ba72ff7ed0afa",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to…",
+   "published": "2026-12-25T18:28:52Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "89c144aa7398d08f",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and…",
+   "published": "2026-12-25T17:19:21Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "e0673355fb327aed",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10…",
+   "published": "2026-12-25T15:53:47Z",
    "tags": [
     "general"
    ]
@@ -6552,238 +6588,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "170d055c07313449",
-   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-   "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
-   "published": "2026-12-11T21:22:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7576f24162a61003",
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-   "published": "2026-12-11T21:13:30Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "8df47c6e1f14b2ae",
-   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-   "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-   "source": "The Record",
-   "type": "news",
-   "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
-   "published": "2026-12-11T21:02:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "4de1312a6e4ea174",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "published": "2026-12-11T20:16:48Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "9def35a31bcaf6d1",
-   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-   "link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-   "published": "2026-12-11T19:44:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "30ed5b6cb3a677d4",
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-   "published": "2026-12-11T19:28:28Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "b639bf07d0081fe0",
-   "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-   "link": "https://isc.sans.edu/diary/rss/33616",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may…",
-   "published": "2026-12-11T18:57:58Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "2c53f46bb35d5397",
-   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-   "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
-   "published": "2026-12-11T18:55:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "96c47fcb07e8706c",
-   "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
-   "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)…",
-   "published": "2026-12-11T18:38:29Z",
-   "tags": [
-    "threat-actors",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "cd1b6540d11ada62",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-   "published": "2026-12-11T18:26:41Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9a083be75ede1562",
-   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-   "published": "2026-12-11T18:24:17Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "3e6a960f865fa76a",
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-   "published": "2026-12-11T18:20:25Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "77674185e21a0d08",
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-   "published": "2026-12-11T17:48:35Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8102d41cb9dfc3df",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a…",
-   "published": "2026-12-11T17:30:58Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "3dc86ab79ec490e7",
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-   "published": "2026-12-11T17:09:20Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "374d4439d3e6d69c",
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and…",
-   "published": "2026-12-11T17:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "bd71898138a475cc",
-   "title": "Two new ways Elastic Defend protects endpoints: Linux ransomware behavior blocking and custom YARA memory scanning",
-   "link": "https://www.elastic.co/security-labs/blog/linux-ransomware-protection-yara-memory-scanning",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "Elastic Defend now detects encryptors nobody has seen before on your Linux servers, and lets you turn what your team learns from one incident into a memory detection that runs across the fleet.",
-   "published": "2026-12-11T16:45:00Z",
-   "tags": [
-    "threat-hunting",
-    "ransomware"
-   ]
-  },
-  {
-   "id": "ebb69547bdd2af6d",
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in…",
-   "published": "2026-12-11T16:41:37Z",
-   "tags": [
-    "malware",
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "d2ceeede0576e6be",
-   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-   "link": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
-   "published": "2026-12-11T16:28:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -6958,7 +6762,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 43
+   "count": 40
   },
   {
    "name": "The Record",
@@ -7016,7 +6820,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Cisco Talos",
@@ -7058,7 +6862,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 6
+   "count": 5
   },
   {
    "name": "Sophos News",
@@ -7116,7 +6920,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -7124,7 +6928,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

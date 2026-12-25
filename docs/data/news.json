@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:34:49Z",
+ "generated_at": "2026-12-25T08:41:34Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,45 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T01:34:44Z",
+   "published": "2026-12-25T08:41:30Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "7c882282404a7b93",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday…",
+   "published": "2026-12-25T06:53:34Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "352d4106f9cba2b6",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh…",
+   "published": "2026-12-25T06:09:38Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ed64ef5091a010d5",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53,…",
+   "published": "2026-12-25T05:46:28Z",
+   "tags": [
+    "malware"
    ]
   },
   {
@@ -7048,115 +7084,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "432a74b117e669b4",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-   "published": "2026-12-11T08:23:15Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "3ca338a17dbacf65",
-   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-   "link": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared first on SecurityWeek .",
-   "published": "2026-12-11T08:15:39Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "a10399d12c891ef2",
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that…",
-   "published": "2026-12-11T08:13:21Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b8d2019336fb97bc",
-   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message…",
-   "published": "2026-12-11T07:19:57Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "a51ebae2e51f3e13",
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure…",
-   "published": "2026-12-11T07:06:30Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "f905860283a33988",
-   "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]",
-   "published": "2026-12-11T07:04:46Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7a2c7fe020c7b7e6",
-   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows…",
-   "published": "2026-12-11T06:35:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "9675ffafb6dabb79",
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper…",
-   "published": "2026-12-11T05:03:54Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "08837c445b2152c6",
-   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-   "link": "https://isc.sans.edu/diary/rss/33606",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-11T02:00:03Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -7439,7 +7366,7 @@
    "home": "https://news.sophos.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed"
+   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed?utm_source=perplexity%3Futm_source%3Dperplexity"
   },
   {
    "name": "Malwarebytes Labs",
@@ -7489,7 +7416,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -7497,7 +7424,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

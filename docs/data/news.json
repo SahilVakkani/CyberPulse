@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:05:35Z",
+ "generated_at": "2026-12-25T01:34:49Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-24T21:05:32Z",
+   "published": "2026-12-25T01:34:44Z",
    "tags": [
     "general"
    ]
@@ -7157,93 +7157,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "4426a994c5ff4258",
-   "title": "Microsoft Releases Update to Address CVE-2026-105519",
-   "link": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-   "source": "Cisco Talos",
-   "type": "vendor-research",
-   "summary": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.",
-   "published": "2026-12-11T01:30:30Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "509bdddb693acd84",
-   "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
-   "link": "https://isc.sans.edu/diary/rss/33602",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday&#;x26;#;39;s earlier diary.",
-   "published": "2026-12-11T00:04:25Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "2a67482d8c89ecf2",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-   "published": "2026-12-10T23:15:51Z",
-   "tags": [
-    "ransomware",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "1b4ba6ffeb552c2b",
-   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-   "published": "2026-12-10T22:37:40Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "7206042e032f4b61",
-   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-   "link": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
-   "published": "2026-12-10T22:01:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "0588752629edf584",
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "link": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-   "published": "2026-12-10T21:43:49Z",
-   "tags": [
-    "vulnerabilities",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "5e68968e1c4f5a10",
-   "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-   "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-   "published": "2026-12-10T21:38:10Z",
-   "tags": [
-    "malware"
-   ]
   }
  ],
  "kev": [
@@ -7418,7 +7331,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 44
+   "count": 43
   },
   {
    "name": "The Record",
@@ -7483,7 +7396,7 @@
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 3
+   "count": 2
   },
   {
    "name": "SentinelOne Labs",
@@ -7576,7 +7489,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -7584,7 +7497,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

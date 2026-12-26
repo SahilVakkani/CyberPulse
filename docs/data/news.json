@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:27:21Z",
+ "generated_at": "2026-12-26T01:33:22Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,31 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-25T21:27:14Z",
+   "published": "2026-12-26T01:33:17Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "c160a64b505c7ac1",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between…",
+   "published": "2026-12-25T22:10:54Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "5bc7e765c6c5f9ad",
+   "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.",
+   "published": "2026-12-25T22:01:41Z",
    "tags": [
     "general"
    ]
@@ -6564,30 +6588,6 @@
    "tags": [
     "threat-actors"
    ]
-  },
-  {
-   "id": "04627befd7b67328",
-   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
-   "published": "2026-12-11T22:06:33Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "da14fd7895190653",
-   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities:…",
-   "published": "2026-12-11T21:40:18Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -6920,7 +6920,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -6928,7 +6928,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

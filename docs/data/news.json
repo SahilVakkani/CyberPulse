@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:05:54Z",
+ "generated_at": "2026-12-26T19:34:24Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,34 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-26T15:05:49Z",
+   "published": "2026-12-26T19:34:18Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "ada30f1d438aafba",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "published": "2026-12-26T16:49:38Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "17a9de14ad22c338",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "published": "2026-12-26T15:32:34Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
    ]
   },
   {
@@ -6516,30 +6541,6 @@
     "threat-actors",
     "phishing"
    ]
-  },
-  {
-   "id": "d39a5d4bbfae4ef8",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-   "published": "2026-12-12T17:50:56Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "eb2a7f886e20d335",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-   "published": "2026-12-12T15:16:54Z",
-   "tags": [
-    "cloud-identity"
-   ]
   }
  ],
  "kev": [
@@ -6872,7 +6873,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -6880,7 +6881,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

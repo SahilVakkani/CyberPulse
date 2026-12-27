@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T02:44:46Z",
+ "generated_at": "2026-12-27T09:54:13Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,21 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-27T02:44:41Z",
+   "published": "2026-12-27T09:54:08Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "4e6c566bfdcc6507",
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "link": "https://isc.sans.edu/diary/rss/33656",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+   "published": "2026-12-27T09:37:43Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -6527,19 +6539,6 @@
    "tags": [
     "vulnerabilities",
     "cloud-identity"
-   ]
-  },
-  {
-   "id": "56a924eb7a65c88e",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that…",
-   "published": "2026-12-13T06:14:43Z",
-   "tags": [
-    "threat-actors",
-    "phishing"
    ]
   }
  ],

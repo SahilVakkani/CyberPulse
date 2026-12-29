@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T19:51:07Z",
+ "generated_at": "2026-12-29T02:48:17Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
    ]
@@ -117,9 +117,57 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-28T19:51:00Z",
+   "published": "2026-12-29T02:48:13Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "990f4175d5b52358",
+   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-29T02:48:13Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d98d15f21a0a9bb8",
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "published": "2026-12-28T22:51:08Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4d67993bdc1e92e4",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "published": "2026-12-28T21:37:41Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "769f87ec4ab5fc0c",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "published": "2026-12-28T19:59:35Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -332,6 +380,18 @@
    ]
   },
   {
+   "id": "21c9f39503bedfb8",
+   "title": "A Tour of Hacktivism in the United States",
+   "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "published": "2026-12-28T14:30:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
    "id": "97aaab849b250045",
    "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
    "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
@@ -392,6 +452,18 @@
    ]
   },
   {
+   "id": "538006770148f75b",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using…",
+   "published": "2026-12-28T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
    "id": "1484ade36fa3a2e6",
    "title": "2026: The year cybercriminals hired an AI workforce",
    "link": "https://www.malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
@@ -437,18 +509,6 @@
    "published": "2026-12-28T09:04:53Z",
    "tags": [
     "cloud-identity"
-   ]
-  },
-  {
-   "id": "990f4175d5b52358",
-   "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-28T08:46:09Z",
-   "tags": [
-    "general"
    ]
   },
   {
@@ -4376,18 +4436,6 @@
    ]
   },
   {
-   "id": "608a7b5f5d6998f3",
-   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
    "id": "0187562893802501",
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
    "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
@@ -6274,105 +6322,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "0719894727bc6793",
-   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
-   "link": "https://isc.sans.edu/diary/rss/33624",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-15T02:00:03Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7eafcaee2b59a168",
-   "title": "CrowdStrike Integrates SGNL into Falcon to Advance Continuous Identity",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-integrates-sgnl-into-falcon/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-14T23:14:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d982b6e35cee3bdd",
-   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
-   "link": "https://unit42.paloaltonetworks.com/booba-project-extortion/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .",
-   "published": "2026-12-14T23:00:26Z",
-   "tags": [
-    "threat-actors",
-    "ransomware"
-   ]
-  },
-  {
-   "id": "01529c92313317c7",
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "published": "2026-12-14T22:32:08Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a0ba47e25fe0a8bf",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "published": "2026-12-14T21:56:54Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "8b4c150c767e6708",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-   "published": "2026-12-14T20:59:49Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "f3c1d6a9e2d94859",
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "published": "2026-12-14T20:49:59Z",
-   "tags": [
-    "malware",
-    "vulnerabilities",
-    "phishing"
-   ]
-  },
-  {
-   "id": "ff6e448e6386d31e",
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "link": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "source": "The Record",
-   "type": "news",
-   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "published": "2026-12-14T20:00:00Z",
-   "tags": [
-    "ransomware"
-   ]
   }
  ],
  "kev": [
@@ -6547,7 +6496,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 40
+   "count": 39
   },
   {
    "name": "The Record",
@@ -6605,7 +6554,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Cisco Talos",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:35:53Z",
+ "generated_at": "2026-12-30T00:12:05Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,69 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-29T18:35:32Z",
+   "published": "2026-12-30T00:11:57Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "46ddb5d571c310ca",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "type": "news",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a…",
+   "published": "2026-12-29T23:17:21Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "0a99f45f0242cd2b",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "published": "2026-12-29T21:19:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d93ab8ba10c8b081",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "published": "2026-12-29T20:36:45Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "748fd4c2486bd800",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "link": "https://therecord.media/playstation-privacy-policy-ai",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.",
+   "published": "2026-12-29T19:45:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "26f6f61eeabcf99f",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "published": "2026-12-29T19:17:32Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -407,6 +467,18 @@
    "type": "news",
    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited…",
    "published": "2026-12-29T12:03:05Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d93225689c761ac0",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject…",
+   "published": "2026-12-29T12:00:00Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -2021,18 +2093,6 @@
    "published": "2026-12-23T12:01:00Z",
    "tags": [
     "general"
-   ]
-  },
-  {
-   "id": "f4d5056330572427",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy…",
-   "published": "2026-12-23T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
    ]
   },
   {
@@ -6013,116 +6073,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "0a626900c90abb50",
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33628",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.",
-   "published": "2026-12-16T00:11:40Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8909b3729689f07f",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "published": "2026-12-15T22:27:20Z",
-   "tags": [
-    "malware",
-    "ransomware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "fd16184607fc9ab2",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-   "published": "2026-12-15T22:23:42Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "0197306210e4a9fc",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-   "published": "2026-12-15T22:06:45Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "3f511570b6721948",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "published": "2026-12-15T21:06:58Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6ffc6b38cf172c4b",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "published": "2026-12-15T20:53:52Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "44d51d4265d82579",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "published": "2026-12-15T20:00:03Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "3c273fc18a9a8126",
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-   "source": "The Record",
-   "type": "news",
-   "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "published": "2026-12-15T19:31:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "84dc40921549302a",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the…",
-   "published": "2026-12-15T19:15:00Z",
-   "tags": [
-    "cloud-identity"
-   ]
   }
  ],
  "kev": [
@@ -6283,7 +6233,7 @@
    "type": "news",
    "home": "https://krebsonsecurity.com",
    "status": "ok",
-   "count": 2
+   "count": 3
   },
   {
    "name": "SecurityWeek",
@@ -6297,7 +6247,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 40
+   "count": 36
   },
   {
    "name": "The Record",
@@ -6318,7 +6268,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Microsoft Security Response Center",
@@ -6375,9 +6325,8 @@
    "name": "Securelist (Kaspersky)",
    "type": "vendor-research",
    "home": "https://securelist.com",
-   "status": "error",
-   "count": 0,
-   "error": "HTTPSConnectionPool(host='securelist.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='securelist.com"
+   "status": "ok",
+   "count": 8
   },
   {
    "name": "ESET WeLiveSecurity",
@@ -6434,7 +6383,7 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 17
+   "count": 18
   },
   {
    "name": "NCSC UK",
@@ -6456,7 +6405,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:00:10Z",
+ "generated_at": "2026-12-30T14:59:23Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,187 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T07:00:04Z",
+   "published": "2026-12-30T14:59:19Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "a4f8d29166492b51",
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "published": "2026-12-30T14:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "27f49003ddfe24d7",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "published": "2026-12-30T13:58:29Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "2508678e311dd68f",
+   "title": "Slovakia confirms cyberattack on government systems",
+   "link": "https://therecord.media/slovakia-cyberattack-government-office",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Slovakia’s Government Office — a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "published": "2026-12-30T13:15:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "a690f010197c6b66",
+   "title": "5 hard lessons in cybersecurity from 2026",
+   "link": "https://www.malwarebytes.com/blog/ai/2026/12/5-hard-lessons-in-cybersecurity-from-2026",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "Five lessons from a year that challenged our trust in technology and changed how cybercriminals operate.",
+   "published": "2026-12-30T13:11:00Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "dfe322c000693ff5",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "published": "2026-12-30T13:10:18Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "74686739578c15d9",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "link": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "source": "The Record",
+   "type": "news",
+   "summary": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "published": "2026-12-30T13:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "c054d645650f3b24",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "published": "2026-12-30T12:51:52Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "1f9dbd873b931ea4",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords,…",
+   "published": "2026-12-30T11:42:48Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "b31abb41083e3eaa",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "published": "2026-12-30T09:16:32Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "dcb2e3b1a51e7d89",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "link": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+   "published": "2026-12-30T09:06:43Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "459b36c1aa6ebbbd",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "link": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first on SecurityWeek .",
+   "published": "2026-12-30T09:03:21Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "1974534ce2f27fb1",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "published": "2026-12-30T08:22:42Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "cd451cd0776cef7f",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
+   "published": "2026-12-30T08:14:11Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4881809690097577",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7, is…",
+   "published": "2026-12-30T07:57:59Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "984e0f749f6ff3ea",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "link": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "published": "2026-12-30T07:23:20Z",
    "tags": [
     "general"
    ]
@@ -579,6 +759,18 @@
    "tags": [
     "vulnerabilities",
     "threat-actors"
+   ]
+  },
+  {
+   "id": "e111ba7830585b66",
+   "title": "What is a data breach? Costs, causes and how to respond",
+   "link": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/",
+   "source": "ESET WeLiveSecurity",
+   "type": "vendor-research",
+   "summary": "A data breach can expose sensitive information, disrupt business operations, and undermine years of customer trust. Understanding how breaches happen, what they cost, and how to prevent and respond to them is essential to protecting your organization.",
+   "published": "2026-12-29T10:08:44Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -5658,385 +5850,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "f8741f9382425553",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "published": "2026-12-16T14:46:24Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "077d449a00e8b2bd",
-   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-   "link": "https://therecord.media/czech-republic-cyberattack-babis",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-   "published": "2026-12-16T14:45:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c267cac1c7987e90",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-   "published": "2026-12-16T14:22:28Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a3e0bbdd0ad48e91",
-   "title": "LABScon26 Replay | Cybermaxxing Models: Why Flexing Offensive Muscles Teaches Us How To Defend In The Age Of AI",
-   "link": "https://www.sentinelone.com/labs/labscon26-replay-cybermaxxing-models-why-flexing-offensive-muscles-teaches-us-how-to-defend-in-the-age-of-ai/",
-   "source": "SentinelOne Labs",
-   "type": "vendor-research",
-   "summary": "AI benchmarks measure what models could do at their best. Martin Wendiggensen asks what attacks look like when threat actors pick cheap open-weights AI.",
-   "published": "2026-12-16T14:00:00Z",
-   "tags": [
-    "malware",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "358afb00df00b022",
-   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-   "link": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
-   "published": "2026-12-16T13:30:00Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "49379f800c979e13",
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "link": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-   "published": "2026-12-16T13:05:45Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "795c2344da1972c6",
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-   "published": "2026-12-16T13:01:09Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "99032686521e8b12",
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "link": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .",
-   "published": "2026-12-16T13:00:23Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d0b6930b6246aa5a",
-   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system…",
-   "published": "2026-12-16T12:54:08Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "24a5919027842596",
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-   "published": "2026-12-16T12:30:20Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8294e25a963afdfa",
-   "title": "Hacking the Law",
-   "link": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of…",
-   "published": "2026-12-16T12:02:57Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "00eb7cdb90fb56fc",
-   "title": "Supporting the UK through the migration to post-quantum cryptography",
-   "link": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
-   "source": "NCSC UK",
-   "type": "government",
-   "summary": "How the NCSC will help organisations renew focus on PQC migration.",
-   "published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "5699739de2726f27",
-   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write…",
-   "published": "2026-12-16T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9e1d96fb13ee9f4b",
-   "title": "Chrome update fixes 236 security flaws, 22 of them critical",
-   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/chrome-update-fixes-236-security-flaws-22-of-them-critical",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Chrome’s December 15 update fixes 236 security flaws, some of which could let attackers run malicious code on your computer when you visit a malicious website.",
-   "published": "2026-12-16T11:53:19Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "0c4016648d8053a9",
-   "title": "Rebuild the planet",
-   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at…",
-   "published": "2026-12-16T11:46:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "022f09b65baf030b",
-   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
-   "link": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .",
-   "published": "2026-12-16T11:31:30Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "bcce8936e7bfc936",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool…",
-   "published": "2026-12-16T11:24:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "dfdd22e584bcb5c4",
-   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "published": "2026-12-16T11:18:31Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "55f7efff60576107",
-   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-   "link": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .",
-   "published": "2026-12-16T11:08:31Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f52831b73035f5d5",
-   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
-   "link": "https://therecord.media/nemesiis-autohunt",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
-   "published": "2026-12-16T11:02:00Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "25eedb6c57e1f916",
-   "title": "Bridging PR and cyber research with Blake Thompson Heuer",
-   "link": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-   "source": "Cisco Talos",
-   "type": "vendor-research",
-   "summary": "PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.",
-   "published": "2026-12-16T11:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "caa85775738d75e6",
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-   "published": "2026-12-16T10:54:04Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "3749dfefdf536ce4",
-   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
-   "link": "https://therecord.media/trend-micro-nemesiis-breach",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
-   "published": "2026-12-16T10:32:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "33b1db43646da4ac",
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing…",
-   "published": "2026-12-16T10:24:02Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "a8fd15d0d40951bc",
-   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-   "published": "2026-12-16T09:34:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "5f79b1219512982b",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-   "published": "2026-12-16T09:30:43Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "cebddd228adceee1",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-   "published": "2026-12-16T08:29:14Z",
-   "tags": [
-    "ransomware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f48f74f09b9e82d1",
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "link": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek .",
-   "published": "2026-12-16T08:18:44Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "39cbf1f1454c3e31",
-   "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-   "link": "https://securelist.com/python-pickle-exploitation/122317/",
-   "source": "Securelist (Kaspersky)",
-   "type": "vendor-research",
-   "summary": "How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.",
-   "published": "2026-12-16T08:00:30Z",
-   "tags": [
-    "malware",
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "1a7483ef2441f018",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-   "published": "2026-12-16T07:19:18Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "c8ae27052736d6ae",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the…",
-   "published": "2026-12-16T07:14:09Z",
-   "tags": [
-    "malware"
-   ]
   }
  ],
  "kev": [
@@ -6225,7 +6038,7 @@
    "type": "news",
    "home": "https://www.schneier.com",
    "status": "ok",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Microsoft Security Blog",
@@ -6276,28 +6089,28 @@
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 2
+   "count": 1
   },
   {
    "name": "SentinelOne Labs",
    "type": "vendor-research",
    "home": "https://www.sentinelone.com",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "Securelist (Kaspersky)",
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "ESET WeLiveSecurity",
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Check Point Research",
@@ -6347,14 +6160,14 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 18
+   "count": 17
   },
   {
    "name": "NCSC UK",
    "type": "government",
    "home": "https://www.ncsc.gov.uk",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "SANS Internet Storm Center",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:59:23Z",
+ "generated_at": "2026-12-30T21:13:17Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,130 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T14:59:19Z",
+   "published": "2026-12-30T21:13:13Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "45dff08e7cdfad2c",
+   "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits. The post Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails appeared first on Unit 42 .",
+   "published": "2026-12-30T21:00:43Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "9328bc3880f9dc3f",
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "link": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "source": "The Record",
+   "type": "news",
+   "summary": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+   "published": "2026-12-30T20:52:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "a0d692c8718f3b2b",
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "link": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "published": "2026-12-30T19:55:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "11bc0e57f9964bf1",
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "link": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "source": "The Record",
+   "type": "news",
+   "summary": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+   "published": "2026-12-30T18:30:00Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "ac44a25a3f5027e5",
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "link": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared first on SecurityWeek .",
+   "published": "2026-12-30T17:34:33Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "78977cfc8bbdc75a",
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "published": "2026-12-30T16:31:42Z",
+   "tags": [
+    "phishing"
+   ]
+  },
+  {
+   "id": "d2d023ae069f8f80",
+   "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+   "link": "https://isc.sans.edu/diary/rss/33662",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J!",
+   "published": "2026-12-30T15:45:03Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "4002a00eb67f5a86",
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "published": "2026-12-30T15:26:18Z",
+   "tags": [
+    "malware",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "88041659ff8a19bd",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints…",
+   "published": "2026-12-30T15:18:58Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d134f9abde12c7ea",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) -…",
+   "published": "2026-12-30T15:07:26Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -214,6 +335,18 @@
    "type": "news",
    "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
    "published": "2026-12-30T12:51:52Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "bb6d18169a654a91",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability…",
+   "published": "2026-12-30T12:00:00Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -5559,300 +5692,81 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "404e8f36cebfb045",
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "link": "https://therecord.media/warner-senate-intelligence-ai",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
-   "published": "2026-12-16T21:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ab60c85c03ff18a4",
-   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-   "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-   "published": "2026-12-16T20:52:00Z",
-   "tags": [
-    "ransomware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "15568c30b1427a15",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "published": "2026-12-16T20:46:03Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "341b9d0a6d95b099",
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "source": "The Record",
-   "type": "news",
-   "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
-   "published": "2026-12-16T20:43:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "05223b703a89e957",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "published": "2026-12-16T20:42:34Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "548c8e1007f2fd37",
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "published": "2026-12-16T20:38:20Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "69f115acb15eaa53",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as…",
-   "published": "2026-12-16T19:26:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "b8d645fae3361806",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-   "published": "2026-12-16T19:04:36Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d6014188e611e5ae",
-   "title": "States sue AI giants to halt development of new models",
-   "link": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial…",
-   "published": "2026-12-16T18:54:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "259df4aa0e7287fc",
-   "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
-   "link": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "ESET blocks millions of attempts to exploit the critical flaw as cybercriminals and state-aligned actors alike race to compromise vulnerable IIS servers.",
-   "published": "2026-12-16T18:51:30Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "85e7263061ac3e81",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in…",
-   "published": "2026-12-16T18:49:03Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d48dfdfb3e97620c",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-   "published": "2026-12-16T18:15:05Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d98356197d2bf37d",
-   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-   "link": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-   "source": "The Record",
-   "type": "news",
-   "summary": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
-   "published": "2026-12-16T17:24:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "9aeecdebea99c6ef",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to…",
-   "published": "2026-12-16T17:00:55Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "6d181fbae6884077",
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the…",
-   "published": "2026-12-16T16:56:17Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "b11e4ef71bd8d2d6",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-   "published": "2026-12-16T16:46:07Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "e4df2e47d58da60e",
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "published": "2026-12-16T15:48:55Z",
-   "tags": [
-    "phishing"
-   ]
-  },
-  {
-   "id": "e5dc704f4f3c51af",
-   "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "link": "https://isc.sans.edu/diary/rss/33632",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.",
-   "published": "2026-12-16T15:38:20Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e9304a479178c617",
-   "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat",
-   "link": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
-   "published": "2026-12-16T15:30:00Z",
-   "tags": [
-    "threat-hunting",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "bded8154ecec102d",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-   "published": "2026-12-16T15:28:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "ccc2aaea09618814",
-   "title": "Unpatched iPhone flaw “Hotd0g” lets apps spy on other apps",
-   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/unpatched-iphone-flaw-hotd0g-lets-apps-spy-on-other-apps",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "A researcher has published a way for malicious iPhone and iPad apps to access other apps’ private data. Apple has not yet confirmed a fix.",
-   "published": "2026-12-16T15:20:08Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "e6870311d610386d",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was…",
-   "published": "2026-12-16T15:16:11Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "1a1c31b7003c4d9b",
-   "title": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
-   "link": "https://research.checkpoint.com/2026/one-exploit-many-actors-inside-the-first-34-hours-of-cve-2026-142748-attacks-on-iis/",
-   "source": "Check Point Research",
-   "type": "vendor-research",
-   "summary": "Key Findings The Vulnerability CVE-2026-142748 lets an unauthenticated attacker run code on an IIS server that hosts ASP.NET Framework applications. A single GET request combines a cookieless session token with path traversal to reach a built-in ASP.NET page. The attacker’s…",
-   "published": "2026-12-16T15:07:30Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d258602b7feeb718",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize…",
-   "published": "2026-12-16T15:00:10Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-107105",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-149566",
+   "vendor": "Broadcom",
+   "product": "VMware vCenter",
+   "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-13403",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-107101",
+   "vendor": "Trellix",
+   "product": "Trellix HX Console",
+   "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-94182",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "vendor": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "vendor": "PaperCut",
+   "product": "NG/MF",
+   "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-13",
+   "ransomware": false
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "vendor": "PaperCut",
+   "product": "MF",
+   "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "added": "2026-12-30",
+   "due": "2027-01-02",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-161211",
    "vendor": "Validator",
@@ -5915,78 +5829,6 @@
    "added": "2026-12-28",
    "due": "2026-12-31",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-156442",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-156441",
-   "vendor": "Quantum",
-   "product": "CatDV",
-   "name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-125615",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type OS Command Injection Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-144980",
-   "vendor": "Six Apart",
-   "product": "Movable Type",
-   "name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
-   "added": "2026-12-23",
-   "due": "2026-12-26",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-138442",
-   "vendor": "ServiceNow",
-   "product": "ServiceNow AI Platform",
-   "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-145459",
-   "vendor": "Apple",
-   "product": "iOS and iPadOS",
-   "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-   "added": "2026-12-22",
-   "due": "2026-12-25",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-152070",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup Improper Authorization Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-152079",
-   "vendor": "Acronis",
-   "product": "Acronis Backup",
-   "name": "Acronis Backup OS Command Injection Vulnerability",
-   "added": "2026-12-18",
-   "due": "2027-01-01",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -6024,7 +5866,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 36
+   "count": 34
   },
   {
    "name": "The Record",
@@ -6082,7 +5924,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 6
+   "count": 7
   },
   {
    "name": "Cisco Talos",
@@ -6110,21 +5952,21 @@
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Check Point Research",
    "type": "vendor-research",
    "home": "https://research.checkpoint.com",
    "status": "ok",
-   "count": 3
+   "count": 2
   },
   {
    "name": "Elastic Security Labs",
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 5
+   "count": 4
   },
   {
    "name": "Sophos News",
@@ -6160,7 +6002,7 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 17
+   "count": 18
   },
   {
    "name": "NCSC UK",

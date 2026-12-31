@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:01:20Z",
+ "generated_at": "2026-12-31T17:26:50Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,228 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T09:01:15Z",
+   "published": "2026-12-31T17:26:46Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "f5263fca1208be00",
+   "title": "Dutch Court Bans Meta Smart Glasses",
+   "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+   "published": "2026-12-31T17:03:09Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8270ffa0d3eaf86a",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "published": "2026-12-31T16:14:11Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "278b500f7ddd10f9",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "published": "2026-12-31T15:49:47Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "96396d344e9c6004",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22,…",
+   "published": "2026-12-31T15:17:26Z",
+   "tags": [
+    "vulnerabilities",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "5cb83b5e52860afb",
+   "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "link": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+   "source": "Unit 42 (Palo Alto Networks)",
+   "type": "vendor-research",
+   "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
+   "published": "2026-12-31T15:00:31Z",
+   "tags": [
+    "threat-actors",
+    "malware"
+   ]
+  },
+  {
+   "id": "59d1c9ef5fba9ffa",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "published": "2026-12-31T14:45:30Z",
+   "tags": [
+    "phishing"
+   ]
+  },
+  {
+   "id": "d5f6fd2bba180c2a",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "link": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "published": "2026-12-31T14:37:00Z",
+   "tags": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "d00067abeba31e51",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "",
+   "published": "2026-12-31T14:30:54Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "c2f91f5b1a53cf92",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "link": "https://therecord.media/france-cyberattacks-website-offline",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+   "published": "2026-12-31T14:15:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "48e72d6236434646",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "source": "Dark Reading",
+   "type": "news",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "published": "2026-12-31T14:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d16b2ade6a70e3ac",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "link": "https://therecord.media/spain-football-rfef-cyberattack",
+   "source": "The Record",
+   "type": "news",
+   "summary": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
+   "published": "2026-12-31T13:15:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "22b9a9a99438cb67",
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "link": "https://isc.sans.edu/diary/rss/33664",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "As I announced a few weeks ago on the podcast, my tenure as Director of the Internet Storm Center and Dean of Research for the SANS.edu college will end at the end of the year. I would like to take a moment to explain why and how the Internet Storm Center will move forward.",
+   "published": "2026-12-31T12:39:55Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "c925fe82a2abeb49",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise…",
+   "published": "2026-12-31T11:54:01Z",
+   "tags": [
+    "threat-actors"
+   ]
+  },
+  {
+   "id": "419584889c105b17",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "link": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "source": "The Record",
+   "type": "news",
+   "summary": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches, others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+   "published": "2026-12-31T11:00:00Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "9de55f857dcec9a4",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor…",
+   "published": "2026-12-31T10:47:21Z",
+   "tags": [
+    "malware",
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d3b684888db88531",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+   "published": "2026-12-31T10:30:44Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "e539d5c89f970747",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "published": "2026-12-31T10:11:07Z",
+   "tags": [
+    "phishing"
+   ]
+  },
+  {
+   "id": "7c4f6c5015d42e0c",
+   "title": "Encryption in 2027: How safe is your data?",
+   "link": "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "AI discoveries and advances in quantum computing are speeding up encryption upgrades. Here's what you can expect in 2027.",
+   "published": "2026-12-31T09:50:20Z",
+   "tags": [
+    "malware"
    ]
   },
   {
@@ -184,7 +403,7 @@
   },
   {
    "id": "eec837a818cc70c6",
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "source": "BleepingComputer",
    "type": "news",
@@ -5070,592 +5289,18 @@
    "tags": [
     "malware"
    ]
-  },
-  {
-   "id": "e1f36b6bb6504fd7",
-   "title": "Agentic telemetry is evolving; are your security detections keeping up?",
-   "link": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
-   "published": "2026-12-17T16:39:46Z",
-   "tags": [
-    "threat-hunting"
-   ]
-  },
-  {
-   "id": "4c405e0a3b38b9bd",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "published": "2026-12-17T16:38:25Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "b73aa0bbd20fcc56",
-   "title": "US states sue AI giants to force stronger safety measures",
-   "link": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Four US states want OpenAI, Anthropic, Google, Meta, and SpaceX to stop developing high-risk AI models until independent experts deem them safe.",
-   "published": "2026-12-17T15:38:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "9620e9e43540e5d5",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "published": "2026-12-17T15:29:51Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "0a2deefea7204723",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of…",
-   "published": "2026-12-17T15:01:11Z",
-   "tags": [
-    "ransomware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "eb8595599a0a3341",
-   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-   "link": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
-   "published": "2026-12-17T14:59:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "a82e564db209e945",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows…",
-   "published": "2026-12-17T14:55:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d5942b39bff049f3",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single…",
-   "published": "2026-12-17T14:49:19Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8b06de24739f252f",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-   "published": "2026-12-17T14:41:17Z",
-   "tags": [
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "b386514133bf9aeb",
-   "title": "Google agrees to $1 billion fine for requiring AI search for children",
-   "link": "https://therecord.media/google-ai-overview-ftc",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
-   "published": "2026-12-17T14:30:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "47e946e8474111da",
-   "title": "Threat landscape for industrial automation systems. Q3 2026",
-   "link": "https://securelist.com/industrial-threat-report-q3-2026/122383/",
-   "source": "Securelist (Kaspersky)",
-   "type": "vendor-research",
-   "summary": "The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.",
-   "published": "2026-12-17T14:28:47Z",
-   "tags": [
-    "malware",
-    "ransomware",
-    "phishing"
-   ]
-  },
-  {
-   "id": "20121af2d2fe63d0",
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "link": "https://therecord.media/belarus-silver-fox-china-malware",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
-   "published": "2026-12-17T14:28:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "4c83a0ad4a3da12a",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "published": "2026-12-17T14:27:54Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f585c5791cb60ecd",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also…",
-   "published": "2026-12-17T14:24:20Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "83d6fe601a0834a0",
-   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-   "link": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
-   "published": "2026-12-17T14:15:00Z",
-   "tags": [
-    "ransomware"
-   ]
-  },
-  {
-   "id": "7df030751b5ec488",
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the…",
-   "published": "2026-12-17T13:51:19Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "4778ca22b3a94776",
-   "title": "Holiday shopping? Don’t let scammers spoil the fun",
-   "link": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Malwarebytes Browser Guard blocks malicious ads and protects your card details at checkout.",
-   "published": "2026-12-17T13:45:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "6183de788c54d1c2",
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-   "published": "2026-12-17T13:24:48Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ea27dcd337a51427",
-   "title": "Germany commandeers Android malware to alert victims to device infections",
-   "link": "https://therecord.media/germany-android-malware-infection",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
-   "published": "2026-12-17T13:00:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "f0b359787748b7df",
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security…",
-   "published": "2026-12-17T12:57:41Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "a763161b979a82d4",
-   "title": "Warning: Scammers plan a wave of fake bank calls this Christmas",
-   "link": "https://www.malwarebytes.com/blog/scams/2026/12/scammers-are-planning-a-wave-of-fake-bank-calls-this-christmas",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Even if caller ID shows your bank’s name and real phone number, it could be a scam. Experts are warning of a wave of fake bank calls this Christmas.",
-   "published": "2026-12-17T12:40:14Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "09daa46bdf04485b",
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.…",
-   "published": "2026-12-17T12:40:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "4181c01c2849daff",
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "link": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-   "published": "2026-12-17T12:34:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d38ef773975dc9b6",
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "published": "2026-12-17T12:21:42Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f1f2690fdbd5b8c4",
-   "title": "New Cryptanalytic Results Against ECC",
-   "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The…",
-   "published": "2026-12-17T12:06:30Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "5947cea23992d20f",
-   "title": "Inductive Automation Ignition",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0| CVSS Vendor Equipment v3 6.5…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f55ad5cd998fa802",
-   "title": "Lantronix Inc. EDS5000",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected:…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "ea5b4978a794cbec",
-   "title": "DPS Telecom NetGuardian832-G5",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B| CVSS Vendor Equipment v3 9.8 DPS Telecom…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "58e0f1a22027ed87",
-   "title": "Crebri Technologies ERP",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "1dee270ca712a07d",
-   "title": "Tenda Technology Co. HG15",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "bb877131d17d087f",
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router CVSS Vendor…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "2953cf3dbc3396bf",
-   "title": "Tycon Systems TPDIN-SC48-20",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "b361d2655869deac",
-   "title": "OFFIS DCMTK",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0f2ed5b9666dd614",
-   "title": "Netis Systems MW5360",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "cbc26c00e41a1c54",
-   "title": "Oxford Instruments Imaris Viewer",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer CVSS Vendor Equipment v3 7.8 Oxford…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0b45e1f95ce7d1d2",
-   "title": "LPD-MAX LPD-503",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor…",
-   "published": "2026-12-17T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0187562893802501",
-   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-   "link": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeared first on SecurityWeek .",
-   "published": "2026-12-17T11:53:15Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "71069232b5ad7073",
-   "title": "WhatsApp scammers exploit stolen Hostelworld booking details",
-   "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Following a data breach at Hostelworld, affected customers report receiving scam WhatsApp messages containing their booking details.",
-   "published": "2026-12-17T11:51:00Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f2212cad88c05953",
-   "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33596",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]",
-   "published": "2026-12-17T11:41:08Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ec7ab52d85d4e791",
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of…",
-   "published": "2026-12-17T11:30:39Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "86e2ac86d492a5e8",
-   "title": "Your private conversation could end up on someone else’s Apple Watch",
-   "link": "https://www.malwarebytes.com/blog/privacy/2026/12/your-private-conversation-could-end-up-on-someone-elses-apple-watch",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Two AI-powered listening features are on pause after beta tests showed they could capture and summarize strangers’ private conversations.",
-   "published": "2026-12-17T11:21:02Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "f5301bb035a0cab9",
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "published": "2026-12-17T11:19:46Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8d05e35d6bc5176e",
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "link": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWeek .",
-   "published": "2026-12-17T10:54:33Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "399e2435fe2b3336",
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "link": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
-   "published": "2026-12-17T10:37:49Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "94b0f5e33b2f4b61",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "published": "2026-12-17T10:00:00Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "9d9cf3cfc7c30464",
-   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
-   "link": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
-   "published": "2026-12-17T10:00:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "fe3df64b6b2b4fbe",
-   "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
-   "link": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "ESET researchers have discovered Android malware that bundles 133 exploit profiles to root devices, live-stream victim’s screens, and enable remote control, alongside iOS malware that targets keychain and cryptocurrency wallet data.",
-   "published": "2026-12-17T09:45:00Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a39d8acc9e29341a",
-   "title": "Inside the AI deepfake tool that turns your photos into nudes",
-   "link": "https://www.malwarebytes.com/blog/threat-intel/2026/12/inside-the-ai-deepfake-tool-that-turns-your-photos-into-nudes",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "Scammers and extortionists are using AI tools on the dark web to create fake nudes and pornographic videos from a single photo.",
-   "published": "2026-12-17T09:25:03Z",
-   "tags": [
-    "malware",
-    "ransomware"
-   ]
   }
  ],
  "kev": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
+   "ransomware": false
+  },
   {
    "cve": "CVE-2026-107105",
    "vendor": "Trellix",
@@ -5781,15 +5426,6 @@
    "added": "2026-12-28",
    "due": "2026-12-31",
    "ransomware": false
-  },
-  {
-   "cve": "CVE-2026-155261",
-   "vendor": "Rocket Software",
-   "product": "Rocket Terminal Emulator",
-   "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-   "added": "2026-12-28",
-   "due": "2026-12-31",
-   "ransomware": false
   }
  ],
  "iocs": [],
@@ -5827,7 +5463,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 32
+   "count": 34
   },
   {
    "name": "The Record",
@@ -5885,7 +5521,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 6
+   "count": 7
   },
   {
    "name": "Cisco Talos",
@@ -5906,14 +5542,14 @@
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   {
    "name": "ESET WeLiveSecurity",
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Check Point Research",
@@ -5927,7 +5563,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 4
+   "count": 3
   },
   {
    "name": "Sophos News",
@@ -5942,7 +5578,7 @@
    "type": "vendor-research",
    "home": "https://www.malwarebytes.com",
    "status": "ok",
-   "count": 20
+   "count": 16
   },
   {
    "name": "Red Canary",
@@ -5963,7 +5599,7 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 18
+   "count": 6
   },
   {
    "name": "NCSC UK",
@@ -5985,7 +5621,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -5993,7 +5629,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

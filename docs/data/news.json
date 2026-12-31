@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T01:51:06Z",
+ "generated_at": "2026-12-31T09:01:20Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,93 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T01:51:01Z",
+   "published": "2026-12-31T09:01:15Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "e18599940cbb95dc",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar…",
+   "published": "2026-12-31T08:51:31Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "1ac00fd234086660",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
+   "published": "2026-12-31T08:48:35Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "b0f0f1532c1e61d3",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs…",
+   "published": "2026-12-31T08:34:19Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d5d62ae2917e83a3",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "source": "SecurityWeek",
+   "type": "news",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "published": "2026-12-31T08:33:19Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "eec837a818cc70c6",
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "published": "2026-12-31T08:15:23Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d5dcffe004b1997e",
+   "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight…",
+   "published": "2026-12-31T02:17:50Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "f4e48ab6d466988a",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords…",
+   "published": "2026-12-31T01:18:44Z",
+   "tags": [
+    "phishing"
    ]
   },
   {
@@ -5569,128 +5653,6 @@
     "malware",
     "ransomware"
    ]
-  },
-  {
-   "id": "7852360d63cf3c33",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security…",
-   "published": "2026-12-17T08:47:35Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7829509fb294d566",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a…",
-   "published": "2026-12-17T08:36:28Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f999c1ba40bf221c",
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory…",
-   "published": "2026-12-17T08:30:11Z",
-   "tags": [
-    "threat-actors",
-    "phishing"
-   ]
-  },
-  {
-   "id": "13cb8a387c28fb83",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text…",
-   "published": "2026-12-17T08:01:26Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3b48333c6fea5a89",
-   "title": "What to do if your email is hacked",
-   "link": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "Your email account holds the keys to your digital life. But what happens when those keys fall into the wrong hands?",
-   "published": "2026-12-17T08:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d8320cc8fccaf298",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed…",
-   "published": "2026-12-17T07:14:15Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "abbda4a40d39b147",
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "published": "2026-12-17T06:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "e46542bc369e9b53",
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-   "published": "2026-12-17T05:31:30Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "bd106659f970e724",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote…",
-   "published": "2026-12-17T05:16:22Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "a4ba195124906db2",
-   "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-   "link": "https://isc.sans.edu/diary/rss/33634",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-17T02:55:12Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -5865,7 +5827,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 33
+   "count": 32
   },
   {
    "name": "The Record",
@@ -5951,7 +5913,7 @@
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Check Point Research",
@@ -6023,7 +5985,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -6031,7 +5993,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

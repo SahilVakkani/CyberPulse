@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T21:13:17Z",
+ "generated_at": "2026-12-31T01:51:06Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,151 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-30T21:13:13Z",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8f1de172c96b3178",
+   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "896552123e668020",
+   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "ddd1c90d53036937",
+   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "57a353dc444aa1ff",
+   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "0bbe5a7f6c920055",
+   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "7df29f131ed70119",
+   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+   "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "19e1d2c0c17a5528",
+   "title": "ARTEX Has Called In Your Access Debt",
+   "link": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "b398dcfe7d7632d3",
+   "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management",
+   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "eb75369efe28b5e5",
+   "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
+   "link": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
+   "source": "CrowdStrike Blog",
+   "type": "vendor-research",
+   "summary": "",
+   "published": "2026-12-31T01:51:01Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "928245ecb2eb8dae",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to…",
+   "published": "2026-12-31T01:14:13Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "22494c23da082e3b",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+   "published": "2026-12-30T22:47:28Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "baa8130d8f5e7424",
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "source": "The Record",
+   "type": "news",
+   "summary": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "published": "2026-12-30T22:00:00Z",
    "tags": [
     "general"
    ]
@@ -39,102 +183,6 @@
    ]
   },
   {
-   "id": "8f1de172c96b3178",
-   "title": "CrowdStrike Named a Market Shaper in the Gartner® Emerging Market Quadrant for AI TRiSM Services as of November 2026",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-named-market-shaper-gartner-emerging-market-quadrant-ai-trism-services/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "896552123e668020",
-   "title": "CrowdStrike’s OpenClaw Research Exposes the Limits of LLM Self-Enforced Security",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-openclaw-research-exposes-llm-self-enforced-security-limitations/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "ddd1c90d53036937",
-   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
-   "link": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "57a353dc444aa1ff",
-   "title": "How the Falcon Platform Defends Against CVE-2026-142748 (NemesIIS)",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-falcon-platform-defends-against-nemesiis/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0bbe5a7f6c920055",
-   "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7df29f131ed70119",
-   "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
-   "link": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "19e1d2c0c17a5528",
-   "title": "ARTEX Has Called In Your Access Debt",
-   "link": "https://www.crowdstrike.com/en-us/blog/artex-has-called-in-your-access-debt/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "b398dcfe7d7632d3",
-   "title": "CrowdStrike Named a Visionary Leader in Two 2026 Frost Radar™ Reports for Exposure Management",
-   "link": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-frost-radar-exposure-management/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-30T21:13:13Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
    "id": "45dff08e7cdfad2c",
    "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
    "link": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
@@ -144,6 +192,18 @@
    "published": "2026-12-30T21:00:43Z",
    "tags": [
     "threat-actors"
+   ]
+  },
+  {
+   "id": "5a0d4f04878480ca",
+   "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week. The post Turning threat intelligence…",
+   "published": "2026-12-30T21:00:00Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -349,6 +409,18 @@
    "published": "2026-12-30T12:00:00Z",
    "tags": [
     "vulnerabilities"
+   ]
+  },
+  {
+   "id": "d2a7108498454bba",
+   "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "link": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "source": "NCSC UK",
+   "type": "government",
+   "summary": "NCSC CEO Richard Horne reinforces the importance of urgent action on post-quantum cryptography migration following an update from US advisory.",
+   "published": "2026-12-30T12:00:00Z",
+   "tags": [
+    "general"
    ]
   },
   {
@@ -5619,79 +5691,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "25817a02b56c0938",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "published": "2026-12-17T01:34:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "36f091734c97c5b4",
-   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-   "link": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
-   "published": "2026-12-17T00:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3ac01d71b079942d",
-   "title": "The Future of OAuth Threats",
-   "link": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent. The post The Future of OAuth Threats appeared first on Unit 42 .",
-   "published": "2026-12-16T23:00:45Z",
-   "tags": [
-    "threat-actors",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "fe64bcefc279755e",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "published": "2026-12-16T22:32:21Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0254b078945f9157",
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-   "published": "2026-12-16T22:23:17Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "0e570f4b2e8a199a",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "published": "2026-12-16T21:37:40Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -5866,7 +5865,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 34
+   "count": 33
   },
   {
    "name": "The Record",
@@ -5887,7 +5886,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Microsoft Security Response Center",
@@ -5924,7 +5923,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   {
    "name": "Cisco Talos",
@@ -6009,7 +6008,7 @@
    "type": "government",
    "home": "https://www.ncsc.gov.uk",
    "status": "ok",
-   "count": 0
+   "count": 1
   },
   {
    "name": "SANS Internet Storm Center",
@@ -6024,7 +6023,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -6032,7 +6031,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

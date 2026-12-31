@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:26:50Z",
+ "generated_at": "2026-12-31T22:48:02Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,33 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T17:26:46Z",
+   "published": "2026-12-31T22:47:57Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "11193879d5025729",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "published": "2026-12-31T20:56:54Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "d8e15388f7396912",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "source": "Microsoft Security Blog",
+   "type": "vendor-research",
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+   "published": "2026-12-31T20:00:00Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -278,6 +302,18 @@
    "published": "2026-12-31T12:39:55Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "051f01863b5e8939",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "source": "CISA Cybersecurity Advisories",
+   "type": "government",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability…",
+   "published": "2026-12-31T12:00:00Z",
+   "tags": [
+    "vulnerabilities"
    ]
   },
   {
@@ -5144,151 +5180,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "45b9ec9960f02c63",
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "published": "2026-12-17T22:35:32Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "166f2de1005adfa4",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-   "published": "2026-12-17T21:30:07Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "0c6ccb3ec7624d7b",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .",
-   "published": "2026-12-17T21:07:16Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "03ae1b5cd9473d93",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "published": "2026-12-17T20:19:23Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "abc6c2fe5d52cfc4",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.…",
-   "published": "2026-12-17T19:48:21Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "06bbc34dee48f38c",
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-   "published": "2026-12-17T19:33:00Z",
-   "tags": [
-    "malware",
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "2dd4c3192c332eab",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "published": "2026-12-17T19:24:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f743e2a9e982c985",
-   "title": "Pour one out for our incident response friends",
-   "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-   "source": "Cisco Talos",
-   "type": "vendor-research",
-   "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-   "published": "2026-12-17T19:00:00Z",
-   "tags": [
-    "dfir"
-   ]
-  },
-  {
-   "id": "dc804eb1f524e344",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.…",
-   "published": "2026-12-17T18:55:47Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "1f016bd4d8b27df1",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-   "published": "2026-12-17T18:35:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "1fb003b9e78fd3a0",
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "link": "https://therecord.media/canada-alberta-cyberattack-data",
-   "source": "The Record",
-   "type": "news",
-   "summary": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-   "published": "2026-12-17T17:45:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "099115c88672f3f0",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "published": "2026-12-17T17:32:37Z",
-   "tags": [
-    "malware"
-   ]
   }
  ],
  "kev": [
@@ -5463,7 +5354,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 34
+   "count": 32
   },
   {
    "name": "The Record",
@@ -5528,7 +5419,7 @@
    "type": "vendor-research",
    "home": "https://blog.talosintelligence.com",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "SentinelOne Labs",
@@ -5599,7 +5490,7 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 6
+   "count": 7
   },
   {
    "name": "NCSC UK",
@@ -5621,7 +5512,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -5629,7 +5520,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

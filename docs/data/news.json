@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T12:16:36Z",
+ "generated_at": "2027-01-01T20:17:01Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,45 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T12:16:30Z",
+   "published": "2027-01-01T20:16:54Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "639d5646de2aa9cf",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "source": "BleepingComputer",
+   "type": "news",
+   "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "published": "2027-01-01T13:31:39Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "24307db3be0a6132",
+   "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "link": "https://isc.sans.edu/diary/rss/33666",
+   "source": "SANS Internet Storm Center",
+   "type": "community",
+   "summary": "Introduction",
+   "published": "2027-01-01T13:20:57Z",
+   "tags": [
+    "malware"
+   ]
+  },
+  {
+   "id": "90990907817160f5",
+   "title": "The 30-minute New Year security reset",
+   "link": "https://www.malwarebytes.com/blog/how-to/2027/01/the-30-minute-new-year-security-reset",
+   "source": "Malwarebytes Labs",
+   "type": "vendor-research",
+   "summary": "Seven steps you can start in half an hour to help you stay safer online in the new year.",
+   "published": "2027-01-01T12:10:00Z",
+   "tags": [
+    "malware"
    ]
   },
   {
@@ -4648,275 +4684,6 @@
    "tags": [
     "cloud-identity"
    ]
-  },
-  {
-   "id": "8e65929329f3caa9",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-   "published": "2026-12-18T20:12:09Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "d01a38becf658f0f",
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-   "published": "2026-12-18T20:11:56Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "80944e86e4239b54",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "published": "2026-12-18T19:54:51Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "60eaf6ccf8c83ea7",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-   "published": "2026-12-18T18:38:26Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "842f889b3c367a9f",
-   "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-   "link": "https://therecord.media/italy-social-media-ban-children",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-   "published": "2026-12-18T18:32:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3f7cfb7c7d371236",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts,…",
-   "published": "2026-12-18T17:45:31Z",
-   "tags": [
-    "malware",
-    "phishing"
-   ]
-  },
-  {
-   "id": "76687b0fff96a887",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited…",
-   "published": "2026-12-18T17:44:35Z",
-   "tags": [
-    "vulnerabilities",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "4dcd881bb007ca8e",
-   "title": "A not-so-secret key exposed every Govee smart device on the planet",
-   "link": "https://www.malwarebytes.com/blog/bugs/2026/12/a-not-so-secret-key-exposed-every-govee-smart-device-on-the-planet",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "From smart lights to kettles and water timers, 37.6 million Govee devices were vulnerable to remote takeover.",
-   "published": "2026-12-18T17:10:47Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "715f3b40e6acdd1c",
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
-   "published": "2026-12-18T17:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "479426669976b6dd",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "source": "Microsoft Security Blog",
-   "type": "vendor-research",
-   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security…",
-   "published": "2026-12-18T17:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "92642746f4c04ccb",
-   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
-   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-   "source": "The Record",
-   "type": "news",
-   "summary": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
-   "published": "2026-12-18T15:22:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "cd999295a3b50938",
-   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
-   "link": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
-   "published": "2026-12-18T15:21:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "fd38e892b9e51bb8",
-   "title": "Booking.com data breach puts customers’ passports and IDs at risk",
-   "link": "https://www.malwarebytes.com/blog/data-breaches/2026/12/booking-com-data-breach-puts-customers-passports-and-ids-at-risk",
-   "source": "Malwarebytes Labs",
-   "type": "vendor-research",
-   "summary": "A breach at an identity verification provider used by Booking.com may have exposed customers’ identity documents and photos.",
-   "published": "2026-12-18T15:02:26Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "c5f88e5ab233bb87",
-   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
-   "link": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
-   "source": "Unit 42 (Palo Alto Networks)",
-   "type": "vendor-research",
-   "summary": "Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .",
-   "published": "2026-12-18T15:00:21Z",
-   "tags": [
-    "threat-actors",
-    "ransomware",
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "21ab7510fabbc415",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot…",
-   "published": "2026-12-18T15:00:10Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6538180a1b239eab",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "If your team can't report time to ownership, you need to build that metric.",
-   "published": "2026-12-18T15:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "890f0950b3438343",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
-   "published": "2026-12-18T14:36:17Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "4c319c4a75e37a72",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-   "published": "2026-12-18T14:31:09Z",
-   "tags": [
-    "cloud-identity",
-    "threat-actors"
-   ]
-  },
-  {
-   "id": "f0c924e34cbdbc7f",
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "link": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "source": "The Record",
-   "type": "news",
-   "summary": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-   "published": "2026-12-18T14:20:00Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "24098f0ad5561f3f",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "published": "2026-12-18T14:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "f055506286166982",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
-   "published": "2026-12-18T12:53:57Z",
-   "tags": [
-    "cloud-identity"
-   ]
-  },
-  {
-   "id": "9616900b4a35fef0",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
-   "published": "2026-12-18T12:20:42Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -5091,7 +4858,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 31
+   "count": 27
   },
   {
    "name": "The Record",
@@ -5112,7 +4879,7 @@
    "type": "vendor-research",
    "home": "https://www.microsoft.com",
    "status": "ok",
-   "count": 9
+   "count": 7
   },
   {
    "name": "Microsoft Security Response Center",
@@ -5149,7 +4916,7 @@
    "type": "vendor-research",
    "home": "https://unit42.paloaltonetworks.com",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   {
    "name": "Cisco Talos",
@@ -5206,7 +4973,7 @@
    "type": "vendor-research",
    "home": "https://www.malwarebytes.com",
    "status": "ok",
-   "count": 16
+   "count": 15
   },
   {
    "name": "Red Canary",
@@ -5249,7 +5016,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -5257,7 +5024,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

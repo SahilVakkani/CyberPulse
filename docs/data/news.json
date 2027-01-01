@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:48:02Z",
+ "generated_at": "2027-01-01T03:34:15Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,21 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2026-12-31T22:47:57Z",
+   "published": "2027-01-01T03:34:08Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "888326b900ea602f",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up…",
+   "published": "2027-01-01T02:03:26Z",
+   "tags": [
+    "ransomware"
    ]
   },
   {
@@ -5143,43 +5155,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "acf205766f61cb3f",
-   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
-   "link": "https://isc.sans.edu/diary/rss/33640",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "",
-   "published": "2026-12-18T03:05:10Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "231abe09ebeb70a0",
-   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
-   "link": "https://isc.sans.edu/diary/rss/33636",
-   "source": "SANS Internet Storm Center",
-   "type": "community",
-   "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your…",
-   "published": "2026-12-18T01:04:20Z",
-   "tags": [
-    "vulnerabilities",
-    "dfir"
-   ]
-  },
-  {
-   "id": "3818f5121552a717",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "published": "2026-12-17T22:55:02Z",
-   "tags": [
-    "general"
-   ]
   }
  ],
  "kev": [
@@ -5354,7 +5329,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 32
+   "count": 31
   },
   {
    "name": "The Record",
@@ -5512,7 +5487,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/netsec/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/netsec/.rss"
   },
   {
    "name": "Reddit r/blueteamsec",
@@ -5520,7 +5495,7 @@
    "home": "https://www.reddit.com",
    "status": "error",
    "count": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/blueteamsec/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/blueteamsec/.rss"
   },
   {
    "name": "CISA Known Exploited Vulnerabilities",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:34:15Z",
+ "generated_at": "2027-01-01T12:16:36Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,83 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T03:34:08Z",
+   "published": "2027-01-01T12:16:30Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "7eb745acd84690a1",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly…",
+   "published": "2027-01-01T11:30:00Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "90eb99858eda7d6b",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push…",
+   "published": "2027-01-01T11:20:28Z",
+   "tags": [
+    "vulnerabilities"
+   ]
+  },
+  {
+   "id": "0897eed15c39174d",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent…",
+   "published": "2027-01-01T10:32:44Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "e11e4fb4ad53867b",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
+   "published": "2027-01-01T07:02:29Z",
+   "tags": [
+    "vulnerabilities",
+    "cloud-identity"
+   ]
+  },
+  {
+   "id": "2d88ff376e3e4e68",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its…",
+   "published": "2027-01-01T06:54:38Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "8b38d9f6c3104150",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to…",
+   "published": "2027-01-01T05:47:13Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
    ]
   },
   {
@@ -4843,318 +4917,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "3ae866dfddc080fb",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an…",
-   "published": "2026-12-18T12:02:23Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2328275b7d044f19",
-   "title": "AI Used to Recover Shredded Documents",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior…",
-   "published": "2026-12-18T12:01:55Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "a9ddf10af16b9918",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Cybersecurity Advisories",
-   "type": "government",
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868…",
-   "published": "2026-12-18T12:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "52eb28b41ea437e9",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "published": "2026-12-18T11:41:57Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "12db1dfe5357769f",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and…",
-   "published": "2026-12-18T11:37:38Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "da5dc26b98a40bde",
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "link": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "source": "The Record",
-   "type": "news",
-   "summary": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
-   "published": "2026-12-18T11:26:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8a086d7abc3495e4",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into…",
-   "published": "2026-12-18T11:25:19Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "6536eaddc32dd109",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "published": "2026-12-18T11:24:48Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e1dc9bae8138cb85",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip…",
-   "published": "2026-12-18T11:13:35Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "c738d75e21f66357",
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-   "published": "2026-12-18T11:04:15Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8daa1e09a84edc67",
-   "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
-   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "The answer may often depend as much on the cost of interrupting a business operation as on the severity of the vulnerability itself.",
-   "published": "2026-12-18T10:30:30Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "f23de44869f1aeda",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "published": "2026-12-18T10:20:40Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "0521ad76d947cd04",
-   "title": "Vibe coding: When AI code works but isn’t secure",
-   "link": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/",
-   "source": "ESET WeLiveSecurity",
-   "type": "vendor-research",
-   "summary": "Thanks to artificial intelligence, almost anyone can easily develop software on their own today. However, there is a big difference between an application that works and one that is secure.",
-   "published": "2026-12-18T10:00:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "8f64ba1416ff1ce7",
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "link": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "source": "The Record",
-   "type": "news",
-   "summary": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "published": "2026-12-18T09:17:00Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "3a41d3cb0e15f7b3",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-   "published": "2026-12-18T09:16:32Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "ad4e33f9e9d76f03",
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
-   "published": "2026-12-18T09:12:30Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "8dd5a2defac949e1",
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "source": "SecurityWeek",
-   "type": "news",
-   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
-   "published": "2026-12-18T09:06:31Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "73d77e45cf9bd7fb",
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
-   "published": "2026-12-18T08:56:08Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "d188e5713effe4b4",
-   "title": "1Password links November security breach to fake job interview",
-   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-   "published": "2026-12-18T08:13:51Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "1817df35820351f1",
-   "title": "A new Rekoobe variant seen in the wild",
-   "link": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/",
-   "source": "Securelist (Kaspersky)",
-   "type": "vendor-research",
-   "summary": "Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.",
-   "published": "2026-12-18T08:00:20Z",
-   "tags": [
-    "malware"
-   ]
-  },
-  {
-   "id": "088f77620a6084c5",
-   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
-   "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
-   "source": "Google Project Zero",
-   "type": "vendor-research",
-   "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes…",
-   "published": "2026-12-18T08:00:00Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "1cd8a463c6b19422",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
-   "published": "2026-12-18T06:04:58Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2621a255233d0a9a",
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a…",
-   "published": "2026-12-18T06:00:54Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "e20f692d93d667d9",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape…",
-   "published": "2026-12-18T05:21:43Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "7ad7d1ad5b679869",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of…",
-   "published": "2026-12-18T05:21:26Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "559a1aa04ff3deee",
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13…",
-   "published": "2026-12-18T05:18:19Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -5343,7 +5105,7 @@
    "type": "news",
    "home": "https://www.schneier.com",
    "status": "ok",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Microsoft Security Blog",
@@ -5373,7 +5135,7 @@
    "type": "vendor-research",
    "home": "https://googleprojectzero.blogspot.com",
    "status": "ok",
-   "count": 1
+   "count": 0
   },
   {
    "name": "CrowdStrike Blog",
@@ -5408,14 +5170,14 @@
    "type": "vendor-research",
    "home": "https://securelist.com",
    "status": "ok",
-   "count": 6
+   "count": 5
   },
   {
    "name": "ESET WeLiveSecurity",
    "type": "vendor-research",
    "home": "https://www.welivesecurity.com",
    "status": "ok",
-   "count": 7
+   "count": 5
   },
   {
    "name": "Check Point Research",
@@ -5465,7 +5227,7 @@
    "type": "government",
    "home": "https://www.cisa.gov",
    "status": "ok",
-   "count": 7
+   "count": 6
   },
   {
    "name": "NCSC UK",

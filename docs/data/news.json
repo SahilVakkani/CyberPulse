@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:27:41Z",
+ "generated_at": "2027-01-02T08:20:00Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
    ]
@@ -129,9 +129,22 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-02T01:27:37Z",
+   "published": "2027-01-02T08:19:56Z",
    "tags": [
     "general"
+   ]
+  },
+  {
+   "id": "6f107b622ae4a9c3",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "type": "news",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit…",
+   "published": "2027-01-02T01:52:58Z",
+   "tags": [
+    "vulnerabilities",
+    "threat-actors"
    ]
   },
   {
@@ -4587,42 +4600,6 @@
    "tags": [
     "general"
    ]
-  },
-  {
-   "id": "a325a7c33da245ba",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is…",
-   "published": "2026-12-19T07:23:54Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "2bccd793874989e3",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content,…",
-   "published": "2026-12-19T06:57:04Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "fb7a1aeafc6003be",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "source": "The Hacker News",
-   "type": "news",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports…",
-   "published": "2026-12-19T06:49:06Z",
-   "tags": [
-    "vulnerabilities"
-   ]
   }
  ],
  "kev": [
@@ -4905,7 +4882,7 @@
    "home": "https://news.sophos.com",
    "status": "error",
    "count": 0,
-   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed"
+   "error": "404 Client Error: Not Found for url: https://www.sophos.com/en-us/blog/en-us/feed?cat=647533221&mc-rss-cache-bypass=2027010106&mc-rss-cache-bypass=2027010106%3F"
   },
   {
    "name": "Malwarebytes Labs",

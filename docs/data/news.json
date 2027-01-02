@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T20:17:01Z",
+ "generated_at": "2027-01-02T01:27:41Z",
  "demo": false,
  "items": [
   {
@@ -21,7 +21,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -33,7 +33,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -45,7 +45,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -57,7 +57,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -69,7 +69,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "vulnerabilities"
    ]
@@ -81,7 +81,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -93,7 +93,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -105,7 +105,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -117,7 +117,7 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
    "tags": [
     "general"
    ]
@@ -129,7 +129,19 @@
    "source": "CrowdStrike Blog",
    "type": "vendor-research",
    "summary": "",
-   "published": "2027-01-01T20:16:54Z",
+   "published": "2027-01-02T01:27:37Z",
+   "tags": [
+    "general"
+   ]
+  },
+  {
+   "id": "5183465130d03851",
+   "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+   "link": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+   "source": "Schneier on Security",
+   "type": "news",
+   "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "published": "2027-01-01T22:01:41Z",
    "tags": [
     "general"
    ]
@@ -4611,79 +4623,6 @@
    "tags": [
     "vulnerabilities"
    ]
-  },
-  {
-   "id": "1045c03d79c0d49e",
-   "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
-   "link": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/",
-   "source": "CrowdStrike Blog",
-   "type": "vendor-research",
-   "summary": "",
-   "published": "2026-12-18T23:49:34Z",
-   "tags": [
-    "vulnerabilities"
-   ]
-  },
-  {
-   "id": "55dd4f5142613a95",
-   "title": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
-   "link": "https://www.elastic.co/security-labs/threat-command/suomirat-rust-backdoor-clickfix-kongtuke",
-   "source": "Elastic Security Labs",
-   "type": "vendor-research",
-   "summary": "Elastic Security Labs Threat Command tracks SUOMIRAT, a new Rust-based backdoor delivered via ClickFix lures using the traffic distribution system, KongTuke, in REF1732.",
-   "published": "2026-12-18T23:42:23Z",
-   "tags": [
-    "threat-hunting",
-    "malware"
-   ]
-  },
-  {
-   "id": "f2bf7c7ca86faf41",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
-   "published": "2026-12-18T22:41:27Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "488f7b79062cb857",
-   "title": "Friday Squid Blogging: Two Hours of Squid",
-   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-   "source": "Schneier on Security",
-   "type": "news",
-   "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security…",
-   "published": "2026-12-18T22:03:46Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "7174ad189a4027eb",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "source": "Dark Reading",
-   "type": "news",
-   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "published": "2026-12-18T21:36:22Z",
-   "tags": [
-    "general"
-   ]
-  },
-  {
-   "id": "96d4e41f6a10f0a7",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "source": "BleepingComputer",
-   "type": "news",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "published": "2026-12-18T21:11:31Z",
-   "tags": [
-    "cloud-identity"
-   ]
   }
  ],
  "kev": [
@@ -4858,7 +4797,7 @@
    "type": "news",
    "home": "https://www.darkreading.com",
    "status": "ok",
-   "count": 27
+   "count": 26
   },
   {
    "name": "The Record",
@@ -4958,7 +4897,7 @@
    "type": "vendor-research",
    "home": "https://www.elastic.co",
    "status": "ok",
-   "count": 3
+   "count": 2
   },
   {
    "name": "Sophos News",
